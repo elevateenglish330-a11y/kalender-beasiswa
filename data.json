@@ -25,24 +25,40 @@
         "harga": "Rp 400.000",
         "per": "/ bulan",
         "fitur": [
-          "8x pertemuan",
-          "1,5 jam per pertemuan"
+          "8x pertemuan, 1,5 jam per pertemuan",
+          "Semua skill: Listening, Reading, Writing, Speaking",
+          "Kelas kecil, maksimal 5 orang",
+          "Gratis materi IELTS dan Grammar",
+          "Prediction test IELTS + mock Speaking dan Writing",
+          "Feedback tertulis untuk setiap Writing",
+          "Rekaman setiap pertemuan",
+          "Gratis akses Library IELTS di Notion",
+          "Bonus diskusi aplikasi beasiswa dan jalur kampus S1 sampai S3"
         ],
         "unggulan": false,
-        "link": "https://lynk.id/elevateenglish"
+        "link": "https://lynk.id/elevateenglish",
+        "wa_pesan": "Halo Elevate English, aku mau daftar IELTS Basic (Rp 400.000/bulan). Aku lihat dari Kalender Beasiswa."
       },
       {
         "nama": "IELTS Advanced",
-        "tag": "Untuk kejar band 6.5+",
+        "tag": "Untuk kejar band 7+",
         "harga": "Rp 500.000",
         "per": "/ bulan",
         "fitur": [
-          "8x pertemuan",
-          "1,5 jam per pertemuan"
+          "8x pertemuan, 1,5 jam per pertemuan",
+          "Semua skill: Listening, Reading, Writing, Speaking",
+          "Kelas kecil, maksimal 5 orang",
+          "Gratis materi IELTS dan Grammar",
+          "Prediction test IELTS + mock Speaking dan Writing",
+          "Feedback tertulis untuk setiap Writing",
+          "Rekaman setiap pertemuan",
+          "Gratis akses Library IELTS di Notion",
+          "Bonus diskusi aplikasi beasiswa dan jalur kampus S1 sampai S3"
         ],
         "unggulan": true,
         "label_unggulan": "Paling diminati",
-        "link": "https://lynk.id/elevateenglish"
+        "link": "https://lynk.id/elevateenglish",
+        "wa_pesan": "Halo Elevate English, aku mau daftar IELTS Advanced (Rp 500.000/bulan). Aku lihat dari Kalender Beasiswa."
       }
     ],
     "produk": [
@@ -61,7 +77,8 @@
         "link": "https://lynk.id/elevateenglish"
       }
     ],
-    "wa_pesan": "Halo Elevate English, aku lihat Kalender Beasiswa. Aku mau tanya soal kelas IELTS."
+    "wa_pesan": "Halo Elevate English, aku lihat Kalender Beasiswa. Aku mau tanya soal kelas IELTS.",
+    "tutor": "Tutor lulusan kampus top 10 UK, penerima beasiswa penuh, IELTS 7.5 sampai 8.0"
   },
   "items": [
     {

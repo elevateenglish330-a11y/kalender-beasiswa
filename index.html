@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Source+Code+Pro:wght@500&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..24,400,0..1,0&icon_names=alternate_email,arrow_forward,auto_fix_high,calendar_view_month,check,check_circle,chevron_left,chevron_right,close,edit,error,expand_more,library_books,lock,open_in_new,public,restart_alt,schedule,search,tune,update,view_list&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..24,400,0..1,0&icon_names=alternate_email,arrow_forward,auto_fix_high,calendar_view_month,chat,check,check_circle,chevron_left,chevron_right,close,edit,error,expand_more,library_books,lock,open_in_new,public,restart_alt,schedule,search,tune,update,view_list&display=block">
 <style>
 /* Desain dari Google Stitch (Des 2026), dijalankan di atas data.json yang sama. */
 :root{
@@ -25,7 +25,7 @@
   --ink:#0E1626; --ink-2:#454E5E; --outline:#6B7485; --line:#CBD2DE;
   --gold:#F0B01E; --pc:#DBE2F9; --on-pc:#141B2C;
   --open:#15803D; --open-bg:#DCFCE7; --open-ink:#14532D;
-  --soon:#B45309; --soon-bg:#FEF3C7; --soon-ink:#78350F;
+  --soon:#1D4ED8; --soon-bg:#DBEAFE; --soon-ink:#1E3A8A;
   --closing:#B91C1C; --closing-bg:#FEE2E2; --closing-ink:#7F1D1D;
   --closed:#475569; --closed-bg:#E2E8F0; --closed-ink:#1E293B;
   --serif:"Source Serif 4",Georgia,serif;
@@ -81,7 +81,7 @@ a{color:inherit}
 /* edit band */
 .eband{background:#FFF8E6;border-bottom:1px solid #EBD9A8}
 .eband .wrap{padding-top:12px;padding-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.eband p{margin:0 8px 0 0;font-size:13px;color:var(--soon-ink);flex:1 1 280px}
+.eband p{margin:0 8px 0 0;font-size:13px;color:#78350F;flex:1 1 280px}
 .toast{margin:12px auto 0;max-width:1312px;padding:10px 14px;border-radius:var(--r);font-size:13px;background:var(--s-cont);border:1px solid var(--line)}
 .toast.good{background:var(--open-bg);border-color:#A7E3BC;color:var(--open-ink)}
 .toast.bad{background:var(--closing-bg);border-color:#F5C2C2;color:var(--closing-ink)}
@@ -184,7 +184,8 @@ mark{background:#FDE68A;color:inherit;border-radius:2px;padding:0 1px}
 .legend .keys{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--ink-2)}
 .legend .keys span{display:inline-flex;align-items:center;gap:5px}
 .legend .keys i{display:inline-block;width:10px;height:10px;border-radius:3px}
-.legend .keys i.dash{width:16px;border:1px dashed var(--outline);background:var(--surface)}
+.legend .keys i.dash{width:18px;background:var(--outline) repeating-linear-gradient(135deg,rgba(255,255,255,.45) 0 3px,transparent 3px 6px)}
+.legend .keys .sep{width:1px;height:14px;background:var(--line)}
 .tl{overflow-x:auto}
 .tl-in{min-width:820px;position:relative}
 .tl-head{display:flex;border-bottom:1px solid var(--line);background:var(--surface);position:relative;z-index:2}
@@ -215,7 +216,7 @@ mark{background:#FDE68A;color:inherit;border-radius:2px;padding:0 1px}
 .barx{position:absolute;top:50%;transform:translateY(-50%);height:22px;border-radius:5px;background:var(--c);color:#fff;
   display:flex;align-items:center;justify-content:space-between;gap:4px;padding:0 6px;min-width:8px;overflow:hidden;font-size:11px;font-weight:600;white-space:nowrap}
 .barx .ms{font-size:14px}
-.barx.est{background:var(--cb);color:var(--ci);border:1.5px dashed var(--c)}
+.barx.est{background-image:repeating-linear-gradient(135deg,rgba(255,255,255,.28) 0 5px,transparent 5px 10px)}
 .barx.cutl{border-top-left-radius:0;border-bottom-left-radius:0}
 .barx.cutr{border-top-right-radius:0;border-bottom-right-radius:0}
 .tl-row[aria-current="true"] .barx{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--gold)}
@@ -223,7 +224,7 @@ mark{background:#FDE68A;color:inherit;border-radius:2px;padding:0 1px}
 .tl-note{padding:10px 20px;border-top:1px solid var(--line);background:var(--s-low);font-size:12.5px;color:var(--ink-2)}
 
 /* detail */
-.detail{position:sticky;top:92px}
+.detail{position:sticky;top:92px;max-height:calc(100vh - 104px);overflow-y:auto;overscroll-behavior:contain;border-radius:var(--r-md);scrollbar-width:thin}
 .dcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:20px;display:grid;gap:16px}
 .dhead{display:grid;gap:8px;padding-bottom:16px;border-bottom:1px solid var(--line)}
 .dtop{display:flex;justify-content:space-between;align-items:center;gap:8px}
@@ -325,6 +326,8 @@ mark{background:#FDE68A;color:inherit;border-radius:2px;padding:0 1px}
 .promo header .cap{color:var(--ink-2);letter-spacing:.8px}
 .promo h2{margin:0;font:700 24px/30px var(--serif);letter-spacing:-.25px}
 .promo header p{margin:0;color:var(--ink-2)}
+.promo header p.tutor{display:flex;align-items:center;gap:6px;margin-top:6px;color:var(--ink);font-weight:600;font-size:13px}
+.promo header p.tutor .ms{color:var(--open)}
 .g2{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
 .pk{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
 .pk.best{border:2px solid var(--gold)}
@@ -367,7 +370,7 @@ mark{background:#FDE68A;color:inherit;border-radius:2px;padding:0 1px}
 }
 @media (max-width:1023px){
   .vk{grid-template-columns:1fr}
-  .detail{position:static}
+  .detail{position:static;max-height:none;overflow:visible}
 }
 @media (max-width:720px){
   .wrap{padding:0 16px}
@@ -779,11 +782,12 @@ mark{background:#FDE68A;color:inherit;border-radius:2px;padding:0 1px}
       + '<button class="wide" data-geser="0">Hari ini</button>'
       + '<button data-geser="3" aria-label="Maju 3 bulan">' + ic("chevron_right") + "</button></span></div>"
       + '<div class="keys">'
-      + '<span><i style="background:var(--open)"></i>Dibuka</span>'
+      + '<span class="cap" style="margin-right:-6px">Warna = status</span><span><i style="background:var(--open)"></i>Dibuka</span>'
       + '<span><i style="background:var(--closing)"></i>Tutup ≤14 hari</span>'
       + '<span><i style="background:var(--soon)"></i>Belum dibuka</span>'
       + '<span><i style="background:var(--closed)"></i>Sudah tutup</span>'
-      + '<span><i class="dash"></i>Tanggal perkiraan</span></div></div>';
+      + '<span class="sep"></span><span>' + ic("check") + 'tanggal resmi</span>'
+      + '<span><i class="dash"></i>bergaris = tanggal perkiraan</span></div></div>';
 
     if (!dalam.length){
       h += list.length
@@ -822,8 +826,8 @@ mark{background:#FDE68A;color:inherit;border-radius:2px;padding:0 1px}
         + '<span class="tl-name"><b>' + hl(it.nama) + "</b><span>" + flag(it.negara) + esc(it.negara) + " · " + esc((it.jenjang || []).join("/")) + "</span></span>"
         + '<span class="tl-track"><span class="barx st-' + s + (kira ? " est" : "") + (cutl ? " cutl" : "") + (cutr ? " cutr" : "")
         + '" style="left:' + l.toFixed(3) + "%;width:" + w.toFixed(3) + '%">'
-        + (w > 4 ? ic(ST_ICON[s]) : "") + (label ? "<span>" + esc(label) + "</span>" : "")
-        + (w > 6 && !kira ? ic("check") : "") + "</span></span></button>";
+        + (label ? "<span>" + esc(label) + "</span>" : "<span></span>")
+        + (w > 6 && !kira ? ic("check") : "") + (w > 6 && kira && !label ? "<span>~</span>" : "") + "</span></span></button>";
     });
     h += "</div></div></div>";
     if (dalam.length > CAL_BATAS)
@@ -1075,15 +1079,18 @@ mark{background:#FDE68A;color:inherit;border-radius:2px;padding:0 1px}
     var p = state.penawaran;
     if (!p || !p.paket) return "";
     var h = '<div class="in"><header>' + (p.eyebrow ? '<span class="cap">' + esc(p.eyebrow) + "</span>" : "")
-      + "<h2>" + esc(p.judul) + "</h2>" + (p.sub ? "<p>" + esc(p.sub) + "</p>" : "") + "</header>";
+      + "<h2>" + esc(p.judul) + "</h2>" + (p.sub ? "<p>" + esc(p.sub) + "</p>" : "")
+      + (p.tutor ? '<p class="tutor">' + ic("check_circle") + esc(p.tutor) + "</p>" : "") + "</header>";
     h += '<div class="g2">';
     p.paket.forEach(function(k){
-      var url = safeUrl(k.link || p.link);
+      var wa = String((state.kontak && state.kontak.wa) || "").replace(/[^0-9]/g, "");
+      var pesan = k.wa_pesan || ("Halo Elevate English, aku mau daftar " + k.nama + ". Aku lihat dari Kalender Beasiswa.");
+      var url = wa ? "https://wa.me/" + wa + "?text=" + encodeURIComponent(pesan) : safeUrl(k.link || p.link);
       h += '<article class="pk' + (k.unggulan ? " best" : "") + '"><div><div class="tg">' + (k.tag ? "<span>" + esc(k.tag) + "</span>" : "<i></i>")
         + (k.unggulan ? '<span class="g">' + esc(k.label_unggulan || "Paling diminati") + "</span>" : "") + "</div>"
         + "<h3>" + esc(k.nama) + '</h3><div class="hrg"><b>' + esc(k.harga) + "</b><span>" + esc(k.per || "") + "</span></div><ul>";
       (k.fitur || []).forEach(function(f){ h += "<li>" + ic("check") + "<span>" + esc(f) + "</span></li>"; });
-      h += "</ul></div>" + (url ? '<a class="btn full ' + (k.unggulan ? "dark" : "line") + '" href="' + esc(url) + '" target="_blank" rel="noopener">Daftar sekarang' + ic("open_in_new") + "</a>" : "") + "</article>";
+      h += "</ul></div>" + (url ? '<a class="btn full ' + (k.unggulan ? "dark" : "line") + '" href="' + esc(url) + '" target="_blank" rel="noopener">' + ic("chat") + (wa ? "Daftar via WhatsApp" : "Daftar sekarang") + "</a>" : "") + "</article>";
     });
     h += "</div>";
     if (p.produk && p.produk.length){
