@@ -4,374 +4,495 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kalender Beasiswa Terupdate dan Terlengkap | Jadwal Beasiswa Luar Negeri 2027</title>
-<meta name="description" content="Kalender beasiswa luar negeri untuk pelamar Indonesia: jadwal dan tenggat pendaftaran Chevening, LPDP, Fulbright, Australia Awards, Erasmus Mundus, MEXT, GKS, Stipendium Hungaricum dan lainnya. Klik tanggal untuk melihat syaratnya.">
+<meta name="description" content="Kalender beasiswa luar negeri untuk pelamar Indonesia: jadwal dan tenggat pendaftaran Chevening, LPDP, Fulbright, Australia Awards, Erasmus Mundus, MEXT, GKS, Stipendium Hungaricum dan lainnya. Lengkap dengan syarat ringkas dan peta negara tujuan.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="./">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Kalender Beasiswa Terupdate dan Terlengkap">
-<meta property="og:description" content="Jadwal dan tenggat pendaftaran beasiswa luar negeri untuk pelamar Indonesia, diurutkan dari yang paling dekat. Klik tanggal untuk melihat syaratnya.">
+<meta property="og:description" content="Jadwal dan tenggat pendaftaran beasiswa luar negeri untuk pelamar Indonesia, diurutkan dari yang paling dekat.">
 <meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230E1626'/%3E%3Crect x='6' y='9' width='20' height='17' rx='2' fill='%23F0B01E'/%3E%3Crect x='6' y='9' width='20' height='5' fill='%23ffffff' opacity='.28'/%3E%3Crect x='10' y='5' width='3' height='7' rx='1.5' fill='%23F0B01E'/%3E%3Crect x='19' y='5' width='3' height='7' rx='1.5' fill='%23F0B01E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Source+Code+Pro:wght@500&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..24,400,0..1,0&icon_names=alternate_email,arrow_forward,auto_fix_high,calendar_view_month,check,check_circle,chevron_left,chevron_right,close,edit,error,expand_more,library_books,lock,open_in_new,public,restart_alt,schedule,search,tune,update,view_list&display=block">
 <style>
-/* Layout: a wall calendar for deadlines. Month grid on top, the selected day's dossier underneath; an agenda view for scanning across months. */
+/* Desain dari Google Stitch (Des 2026), dijalankan di atas data.json yang sama. */
 :root{
   color-scheme:light;
-  padding-top:env(safe-area-inset-top,0px);
-  padding-bottom:env(safe-area-inset-bottom,0px);
-  --bg:#E9ECF1; --surface:#FFFFFF; --surface-2:#F4F6F9; --surface-3:#DFE4EC;
-  --ink:#0E1626; --ink-2:#4C5A70; --ink-3:#78869A;
-  --line:#D3DAE4; --line-strong:#B6C0CE;
-  --accent:#8A5E05; --accent-bright:#F0B01E;
-  --urgent:#A82A1F; --urgent-bg:#FAE7E4;
-  --soon:#845A05; --soon-bg:#FBF1D9;
-  --open:#15654A; --open-bg:#E0F1EA;
-  --closed:#66748A; --closed-bg:#E7EBF1;
-  --r-uk:#1E4FA3; --r-eropa:#6A3FA0; --r-amerika:#B0302F; --r-oseania:#0D7A72;
-  --r-asiatimur:#C25C0A; --r-asiatenggara:#2E7D32; --r-turki:#B52A5B; --r-indonesia:#9A7000;
-  --brand:#1B3B8B; --brand-2:#F0B01E; --teal:#0E9E9B; --lime:#5E8C00; --ungu:#8E3FAE;
-  --ocean:#D7E7F6; --landfill:#F4F1EB; --landline:#AEB7C4; --bubtext:#ffffff;
-  --font-display:"IBM Plex Sans Condensed","Arial Narrow",system-ui,sans-serif;
-  --font-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --font-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0B111C; --surface:#141C2B; --surface-2:#1B2434; --surface-3:#222D40;
-    --ink:#E7ECF4; --ink-2:#9AA8BD; --ink-3:#73819A;
-    --line:#283347; --line-strong:#3A4761;
-    --accent:#F0B01E; --accent-bright:#F0B01E;
-    --urgent:#FF8276; --urgent-bg:#381916;
-    --soon:#F0B01E; --soon-bg:#312509;
-    --open:#4FD7A0; --open-bg:#0F271E;
-    --closed:#8695AB; --closed-bg:#1A2231;
-    --r-uk:#84ACF2; --r-eropa:#BD9BEC; --r-amerika:#FF9089; --r-oseania:#4FD3C7;
-    --r-asiatimur:#FFA85C; --r-asiatenggara:#74D882; --r-turki:#FF8CB4; --r-indonesia:#EBC452;
-    --brand:#7FA8F0; --brand-2:#F0B01E; --teal:#44D2CF; --lime:#A8DB3C; --ungu:#C58BE0;
-    --ocean:#08131F; --landfill:#273142; --landline:#45566F; --bubtext:#0B111C;
-    color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0B111C; --surface:#141C2B; --surface-2:#1B2434; --surface-3:#222D40;
-  --ink:#E7ECF4; --ink-2:#9AA8BD; --ink-3:#73819A;
-  --line:#283347; --line-strong:#3A4761;
-  --accent:#F0B01E; --accent-bright:#F0B01E;
-  --urgent:#FF8276; --urgent-bg:#381916;
-  --soon:#F0B01E; --soon-bg:#312509;
-  --open:#4FD7A0; --open-bg:#0F271E;
-  --closed:#8695AB; --closed-bg:#1A2231;
-  --r-uk:#84ACF2; --r-eropa:#BD9BEC; --r-amerika:#FF9089; --r-oseania:#4FD3C7;
-  --r-asiatimur:#FFA85C; --r-asiatenggara:#74D882; --r-turki:#FF8CB4; --r-indonesia:#EBC452;
-  --brand:#7FA8F0; --brand-2:#F0B01E; --teal:#44D2CF; --lime:#A8DB3C; --ungu:#C58BE0;
-  --ocean:#08131F; --landfill:#273142; --landline:#45566F; --bubtext:#0B111C;
-  color-scheme:dark;
+  --bg:#E9ECF1; --surface:#FFFFFF; --s-low:#F5F7FA; --s-cont:#EEF1F6; --s-high:#E2E6EE;
+  --ink:#0E1626; --ink-2:#454E5E; --outline:#6B7485; --line:#CBD2DE;
+  --gold:#F0B01E; --pc:#DBE2F9; --on-pc:#141B2C;
+  --open:#15803D; --open-bg:#DCFCE7; --open-ink:#14532D;
+  --soon:#B45309; --soon-bg:#FEF3C7; --soon-ink:#78350F;
+  --closing:#B91C1C; --closing-bg:#FEE2E2; --closing-ink:#7F1D1D;
+  --closed:#475569; --closed-bg:#E2E8F0; --closed-ink:#1E293B;
+  --serif:"Source Serif 4",Georgia,serif;
+  --sans:"Open Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --mono:"Source Code Pro",ui-monospace,Consolas,monospace;
+  --r:8px; --r-md:12px;
+  --labelw:232px;
 }
 *{box-sizing:border-box}
-html,body{margin:0}
-img{max-width:100%}
-[hidden]{display:none!important}
-body{background:var(--bg);color:var(--ink);font-family:var(--font-body);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
-#app{max-width:900px;margin:0 auto;padding-inline:16px;padding-block:28px 56px}
-h1,h2,h3,h4{margin:0;text-wrap:balance}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 var(--sans);-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
 a{color:inherit}
-button{font:inherit;cursor:pointer}
-.mono{font-family:var(--font-mono);font-variant-numeric:tabular-nums}
-:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+[hidden]{display:none!important}
+.wrap{max-width:1360px;margin:0 auto;padding:0 24px}
+.ms{font-family:"Material Symbols Outlined";font-weight:normal;font-style:normal;font-size:18px;line-height:1;
+  display:inline-block;width:1em;height:1em;overflow:hidden;white-space:nowrap;direction:ltr;vertical-align:middle;
+  -webkit-font-feature-settings:"liga";font-feature-settings:"liga";flex:0 0 auto}
+.ms.f{font-variation-settings:"FILL" 1}
+.num{font-variant-numeric:tabular-nums}
+.mono{font-family:var(--mono);font-size:12px;font-weight:500}
+.cap{font-size:11px;line-height:14px;letter-spacing:.2px;font-weight:600;text-transform:uppercase;color:var(--outline)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 
-.mast{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;padding-bottom:18px;border-bottom:2px solid var(--ink)}
-.mast-l{min-width:0}
-.eyebrow{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-3);margin-bottom:6px}
-h1{font-family:var(--font-display);font-size:clamp(32px,8vw,46px);font-weight:700;letter-spacing:-.015em;line-height:1}
-.strap{font-family:var(--font-display);font-size:clamp(12.5px,3vw,16px);font-weight:600;letter-spacing:.17em;text-transform:uppercase;color:var(--accent);margin:8px 0 0;line-height:1.2}
-.sub{color:var(--ink-2);font-size:13.5px;margin-top:8px;max-width:48ch}
-.mast-r{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
-.stamp{font-family:var(--font-mono);font-size:11px;color:var(--ink-2);border:1px solid var(--line-strong);border-radius:2px;padding:5px 9px;background:var(--surface);white-space:nowrap}
-.stamp b{color:var(--ink);font-weight:600}
+/* header + hero */
+.top{background:var(--surface);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding-top:16px;padding-bottom:16px}
+.brand{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+.brand h1{margin:0;display:flex;align-items:center;gap:8px;font:700 19px/24px var(--serif);letter-spacing:-.1px}
+.brand h1 i{display:inline-block;width:10px;height:20px;border-radius:4px;background:var(--gold)}
+.brand span{font-size:13px;color:var(--ink-2)}
+.brand span+span{color:var(--outline)}
+.upd{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-2)}
+.upd .ms{font-size:16px;color:var(--outline)}
+.hero{background:var(--surface);border-bottom:1px solid var(--line)}
+.hero .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 32px;padding-top:24px;padding-bottom:24px}
+.stats{display:flex;flex-wrap:wrap;gap:12px 0}
+.stat{display:flex;align-items:baseline;gap:8px;padding:0 32px}
+.stat:first-child{padding-left:0}
+.stat+.stat{border-left:1px solid var(--line)}
+.stat.go{border-left:2px solid var(--gold)}
+.stat b{font:700 40px/44px var(--serif);letter-spacing:-.75px;font-variant-numeric:tabular-nums}
+.stat.go b{color:var(--open)}
+.stat span{font-size:14px;color:var(--ink-2)}
+.stat.go span{color:var(--ink)}
+.nearest{display:flex;align-items:center;gap:10px;max-width:460px;padding:10px 14px;border-radius:var(--r);
+  background:var(--closing-bg);color:var(--closing-ink);font-size:13px;border:1px solid #F5C2C2}
+.nearest .ms{color:var(--closing)}
+.nearest b{font-weight:700}
+.nearest button{all:unset;cursor:pointer;text-decoration:underline;font-weight:600;white-space:nowrap}
 
-.alert{display:flex;gap:11px;align-items:flex-start;margin-top:18px;padding:12px 14px;background:var(--urgent-bg);border-left:3px solid var(--urgent);border-radius:0 3px 3px 0}
-.alert-k{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--urgent);font-weight:600;padding-top:1px;white-space:nowrap}
-.alert-t{font-size:13.5px;min-width:0}
+/* edit band */
+.eband{background:#FFF8E6;border-bottom:1px solid #EBD9A8}
+.eband .wrap{padding-top:12px;padding-bottom:12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.eband p{margin:0 8px 0 0;font-size:13px;color:var(--soon-ink);flex:1 1 280px}
+.toast{margin:12px auto 0;max-width:1312px;padding:10px 14px;border-radius:var(--r);font-size:13px;background:var(--s-cont);border:1px solid var(--line)}
+.toast.good{background:var(--open-bg);border-color:#A7E3BC;color:var(--open-ink)}
+.toast.bad{background:var(--closing-bg);border-color:#F5C2C2;color:var(--closing-ink)}
+.jsonbox textarea{width:100%;min-height:180px;margin-top:10px;font:12px/1.5 var(--mono);padding:10px;border:1px solid var(--line);border-radius:var(--r)}
 
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;margin-top:18px;background:var(--line);border:1px solid var(--line);border-radius:3px;overflow:hidden}
-.stat{background:var(--surface);padding:12px 14px;min-width:0}
-.stat-n{font-family:var(--font-mono);font-size:25px;font-weight:600;line-height:1;letter-spacing:-.02em}
-.stat-l{font-size:11px;color:var(--ink-2);margin-top:5px;line-height:1.3}
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;padding:7px 14px;border-radius:var(--r);
+  border:1px solid var(--line);background:var(--surface);font-size:13px;font-weight:600;line-height:18px;text-decoration:none;white-space:nowrap;
+  transition:background-color .12s ease-out,border-color .12s ease-out}
+.btn:hover{background:var(--s-cont)}
+.btn.dark{background:var(--ink);border-color:var(--ink);color:#fff}
+.btn.dark:hover{background:#2A3447}
+.btn.line{border-color:var(--ink)}
+.btn.line:hover{background:var(--ink);color:#fff}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.btn.gold:hover{filter:brightness(.95)}
+.btn.sm{padding:4px 10px;font-size:12px}
+.btn.dgr{color:var(--closing);border-color:#F5C2C2}
+.btn.full{width:100%}
+.btn .ms{font-size:16px}
 
-.views{display:flex;gap:6px;margin-top:20px}
-.vbtn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-2);border-radius:3px;padding:7px 15px;font-size:13px}
-.vbtn[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:500}
+/* toolbar */
+.bar{position:sticky;top:0;z-index:500;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 16px;padding-top:14px;padding-bottom:14px}
+.barl{display:flex;align-items:center;gap:8px;flex:1 1 420px;min-width:0}
+.search{position:relative;flex:1 1 auto;max-width:384px;min-width:0}
+.search .ms{position:absolute;left:11px;top:50%;transform:translateY(-50%);color:var(--outline);pointer-events:none}
+.search input{width:100%;padding:8px 34px 8px 36px;border-radius:var(--r);background:var(--s-low);border:1px solid var(--line);font-size:13px}
+.search input:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.search input::-webkit-search-cancel-button{display:none}
+.search .clr{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;padding:4px;color:var(--outline);display:flex}
+.fwrap{position:relative}
+.fbtn{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:var(--r);border:1px solid var(--line);background:var(--surface);font-size:13px;font-weight:600}
+.fbtn:hover,.fbtn[aria-expanded="true"]{background:var(--s-cont)}
+.fbtn .cnt{font:500 11px/1 var(--mono);background:var(--ink);color:#fff;border-radius:999px;padding:3px 6px}
+.reset{border:0;background:none;display:inline-flex;align-items:center;gap:4px;font-size:13px;font-weight:600;color:var(--ink-2);padding:6px 8px;border-radius:var(--r)}
+.reset:hover{background:var(--s-cont);color:var(--ink)}
+.pop{position:absolute;left:0;top:calc(100% + 8px);width:560px;max-width:calc(100vw - 32px);z-index:600;background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--r-md);box-shadow:0 12px 32px rgba(14,22,38,.14);padding:20px;display:grid;gap:16px}
+.pop .row2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.pop .grp{display:grid;gap:6px;align-content:start}
+.pop .sep{border-top:1px solid var(--line);padding-top:14px}
+.pop select{width:100%;padding:8px 10px;border-radius:var(--r);background:var(--s-low);border:1px solid var(--line);font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);background:var(--surface);
+  font-size:12px;font-weight:600;line-height:16px}
+.chip .n{font:500 11px/1 var(--mono);color:var(--outline)}
+.chip:hover{border-color:var(--outline)}
+.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.chip[aria-pressed="true"] .n{color:#C9D1E0}
+.chip:disabled{opacity:.4;cursor:default}
+.pop .foot{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:14px}
+.tabs{display:inline-flex;gap:4px;padding:4px;border-radius:var(--r);background:var(--s-cont);border:1px solid var(--line)}
+.tab{display:inline-flex;align-items:center;gap:6px;border:0;background:none;padding:6px 16px;border-radius:5px;font-size:13px;font-weight:600;color:var(--ink-2)}
+.tab .ms{font-size:16px}
+.tab:hover{color:var(--ink)}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff}
+.hasil{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;padding-top:14px;font-size:13px;color:var(--ink-2)}
+.hasil b{color:var(--ink)}
+.hasil .pisah{color:var(--outline)}
 
-.cal{margin-top:14px;background:var(--surface);border:1px solid var(--line);border-radius:4px;overflow:hidden}
-.calnav{display:flex;align-items:center;gap:8px;padding:11px 12px;border-bottom:1px solid var(--line);background:var(--surface-2)}
-.calnav h2{font-family:var(--font-display);font-size:20px;font-weight:600;flex:1;min-width:0}
-.nbtn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:3px;width:30px;height:30px;line-height:1;padding:0;font-size:15px;display:grid;place-items:center}
-.nbtn.wide{width:auto;padding:0 11px;font-size:12.5px}
-.dow{display:grid;grid-template-columns:repeat(7,1fr);background:var(--line);gap:1px;border-bottom:1px solid var(--line)}
-.dow span{background:var(--surface-2);text-align:center;padding:7px 2px;font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3)}
-.grid7{display:grid;grid-template-columns:repeat(7,1fr);gap:1px;background:var(--line)}
-.cell{background:var(--surface);min-height:86px;padding:5px 5px 6px;text-align:left;border:0;display:flex;flex-direction:column;gap:3px;min-width:0;color:inherit;font:inherit}
-.cell.pad{background:var(--surface-2)}
-.cell.has{cursor:pointer}
-.cell:not(.has){cursor:default}
-.cell.sel{background:var(--surface-3);box-shadow:inset 0 0 0 2px var(--ink)}
-.dnum{font-family:var(--font-mono);font-size:12px;color:var(--ink-2);line-height:1.4;flex:0 0 auto}
-.cell.today .dnum{background:var(--ink);color:var(--bg);border-radius:999px;width:21px;height:21px;display:grid;place-items:center;font-weight:600}
-.cell.wk .dnum{color:var(--ink-3)}
-.ev{display:block;width:100%;font-size:10.5px;line-height:1.25;padding:2px 4px;border-radius:2px;text-align:left;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;background:var(--surface-2);color:var(--ink-2);border-left:2px solid currentColor}
-.ev.lebih{background:var(--closed-bg);color:var(--closed);border-left-color:var(--closed)}
-.dots{display:none;gap:3px;flex-wrap:wrap;align-items:center;margin-top:1px}
-.dotwrap{display:inline-flex;color:var(--region,var(--ink-3))}
-.dotwrap.kosong .dot{background:none;border:1.5px solid currentColor}
-.dot{width:6px;height:6px;border-radius:999px;background:currentColor;display:block}
-.lebihdot{font-family:var(--font-mono);font-size:9px;color:var(--ink-3);line-height:1}
-.months{display:flex;flex-wrap:wrap;gap:6px;padding:11px 12px;border-top:1px solid var(--line);background:var(--surface-2)}
-.months b{font-family:var(--font-mono);font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-3);align-self:center;margin-right:2px}
-.mjump{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-2);border-radius:999px;padding:3px 10px;font-size:11.5px;font-family:var(--font-mono)}
-.mjump[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+/* main */
+main{padding-top:14px;padding-bottom:40px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden}
+.vk{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+.empty{padding:40px 24px;text-align:center}
+.empty h3{margin:0 0 4px;font-size:15px}
+.empty p{margin:0 0 12px;font-size:13px;color:var(--ink-2)}
 
-.detail{margin-top:14px}
-.dhead{display:flex;flex-wrap:wrap;gap:8px;align-items:baseline;justify-content:space-between;margin-bottom:10px}
-.dhead h3{font-family:var(--font-display);font-size:19px;font-weight:600}
-.dhead span{font-family:var(--font-mono);font-size:11.5px;color:var(--ink-3)}
+/* flags + badges */
+.flag{width:20px;height:14px;border-radius:2px;object-fit:cover;box-shadow:0 0 0 1px var(--line);flex:0 0 auto;vertical-align:-2px;background:var(--s-cont)}
+.flag.globe{box-shadow:none;background:none;color:var(--outline);font-size:15px;width:20px;height:15px;text-align:center}
+.neg{display:inline-flex;align-items:center;gap:6px;min-width:0}
+.rel{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:600;line-height:14px;white-space:nowrap}
+.rel.ok{color:var(--open)}
+.rel.ok .ms{font-size:15px}
+.rel.est{color:var(--ink-2);border:1px dashed var(--outline);border-radius:999px;padding:2px 8px}
+.tag{display:inline-flex;align-items:center;padding:2px 7px;border-radius:4px;font-size:11px;font-weight:600;line-height:14px;
+  background:var(--s-low);border:1px solid var(--line);white-space:nowrap}
+.tag.pc{background:var(--pc);border-color:var(--pc);color:var(--on-pc)}
+.tag.pl{background:var(--s-cont)}
+.pill{display:inline-flex;align-items:center;gap:4px;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:600;line-height:16px;white-space:nowrap;border:1px solid}
+.pill .ms{font-size:14px}
+.st-open{--c:var(--open);--cb:var(--open-bg);--ci:var(--open-ink)}
+.st-soon{--c:var(--soon);--cb:var(--soon-bg);--ci:var(--soon-ink)}
+.st-closing{--c:var(--closing);--cb:var(--closing-bg);--ci:var(--closing-ink)}
+.st-closed{--c:var(--closed);--cb:var(--closed-bg);--ci:var(--closed-ink)}
+.pill{color:var(--c);border-color:var(--c);background:var(--cb)}
+.pill.est{border-style:dashed}
+mark{background:#FDE68A;color:inherit;border-radius:2px;padding:0 1px}
 
-.list{display:flex;flex-direction:column;gap:10px;margin-top:14px}
-.row{display:grid;grid-template-columns:4px 1fr auto;gap:0 15px;background:var(--surface);border:1px solid var(--line);border-radius:4px;overflow:hidden}
-.stripe{background:var(--closed)}
-.body{padding:14px 0;min-width:0}
-.ttl{display:flex;flex-wrap:wrap;align-items:baseline;gap:7px}
-.ttl h3{font-family:var(--font-display);font-size:20px;font-weight:600;line-height:1.15}
-.org{font-size:12px;color:var(--ink-3)}
-.tags{display:flex;flex-wrap:wrap;align-items:center;gap:5px;margin-top:8px}
-.tag{display:inline-flex;align-items:center;font-family:var(--font-mono);font-size:10px;line-height:1;letter-spacing:.06em;text-transform:uppercase;border:1px solid var(--line-strong);color:var(--ink-2);border-radius:2px;padding:4px 7px;background:var(--surface-2);white-space:nowrap}
-.tag.est{border-style:dashed;border-color:var(--soon);color:var(--soon);background:var(--soon-bg)}
-.tag.penuh{border-color:var(--open);color:var(--open);background:var(--open-bg);font-weight:600}
-.tag.parsial{border-color:var(--closed);color:var(--closed);background:var(--closed-bg);font-weight:600}
-.dates{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:11px;font-family:var(--font-mono);font-size:12px;color:var(--ink-2)}
-.dates b{color:var(--ink);font-weight:500}
-.syarat{margin:12px 0 0;padding:11px 13px;background:var(--surface-2);border:1px solid var(--line);border-radius:3px}
-.syarat h4{font-family:var(--font-mono);font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);margin-bottom:7px}
-.syarat ul{margin:0;padding-left:17px;display:flex;flex-direction:column;gap:4px}
-.syarat li{font-size:13px;color:var(--ink-2)}
-.syarat p{margin:8px 0 0;font-size:11.5px;color:var(--ink-3);font-style:italic}
-.note{font-size:13px;color:var(--ink-2);margin:10px 0 0;max-width:62ch}
-.lnk{display:inline-block;margin-top:10px;font-size:12.5px;color:var(--accent);font-weight:500;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:1px}
-.cd{padding:14px 15px 14px 0;display:flex;flex-direction:column;align-items:flex-end;gap:5px;white-space:nowrap}
-.cd-n{font-family:var(--font-mono);font-size:29px;font-weight:600;line-height:1;letter-spacing:-.03em;color:var(--closed)}
-.row.s-urgent .cd-n{color:var(--urgent)}
-.row.s-soon .cd-n{color:var(--soon)}
-.row.s-open .cd-n{color:var(--open)}
-.cd-u{font-family:var(--font-mono);font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3)}
-.pill{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.09em;text-transform:uppercase;font-weight:600;border-radius:2px;padding:3px 7px;background:var(--closed-bg);color:var(--closed)}
-.row.s-urgent .pill{background:var(--urgent-bg);color:var(--urgent)}
-.row.s-soon .pill{background:var(--soon-bg);color:var(--soon)}
-.row.s-open .pill{background:var(--open-bg);color:var(--open)}
-.row.closed{opacity:.62}
-.empty{padding:34px 18px;text-align:center;color:var(--ink-3);font-size:13.5px;border:1px dashed var(--line-strong);border-radius:4px;background:var(--surface)}
+/* kalender (timeline) */
+.legend{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 16px;padding:10px 20px;background:var(--s-low);border-bottom:1px solid var(--line)}
+.legend .l{display:flex;align-items:center;gap:8px}
+.legend h2{margin:0;font-size:15px;font-weight:600}
+.legend .nav{display:inline-flex;gap:2px}
+.legend .nav button{border:1px solid var(--line);background:var(--surface);border-radius:6px;padding:3px 6px;display:flex;align-items:center}
+.legend .nav button.wide{padding:3px 10px;font-size:12px;font-weight:600}
+.legend .nav button:hover{background:var(--s-cont)}
+.legend .keys{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:11.5px;color:var(--ink-2)}
+.legend .keys span{display:inline-flex;align-items:center;gap:5px}
+.legend .keys i{display:inline-block;width:10px;height:10px;border-radius:3px}
+.legend .keys i.dash{width:16px;border:1px dashed var(--outline);background:var(--surface)}
+.tl{overflow-x:auto}
+.tl-in{min-width:820px;position:relative}
+.tl-head{display:flex;border-bottom:1px solid var(--line);background:var(--surface);position:relative;z-index:2}
+.tl-lab{width:var(--labelw);flex:0 0 var(--labelw);padding:8px 16px;border-right:1px solid var(--line);display:flex;align-items:center}
+.tl-months{flex:1;display:flex;position:relative}
+.today-h{position:absolute;bottom:-8px;z-index:3;transform:translateX(-50%);font:600 9.5px/1 var(--sans);color:var(--ink);background:var(--gold);padding:2px 4px;border-radius:3px;white-space:nowrap;pointer-events:none}
+.tl-months div{flex-basis:0;border-right:1px solid var(--line);text-align:center;padding:8px 0;font-size:11.5px;font-weight:600;color:var(--ink-2);line-height:14px}
+.tl-months div:last-child{border-right:0}
+.tl-months div.now{background:var(--s-low);color:var(--ink)}
+.tl-months small{display:block;font:500 10px/12px var(--mono);color:var(--outline)}
+.tl-body{position:relative}
+.tl-grid{position:absolute;top:0;bottom:0;left:var(--labelw);right:0;display:flex;pointer-events:none;z-index:0}
+.tl-grid div{flex-basis:0;border-right:1px solid #E4E8EF}
+.tl-grid div:last-child{border-right:0}
+.tl-grid div.now{background:rgba(245,247,250,.8)}
+.today{position:absolute;top:0;bottom:0;width:0;border-left:2px solid var(--gold);z-index:1}
+.tl-row{display:flex;align-items:stretch;width:100%;border:0;border-bottom:1px solid var(--line);background:transparent;padding:0;text-align:left;position:relative;z-index:1;min-height:49px}
+.tl-row:last-child{border-bottom:0}
+.tl-row:hover{background:rgba(238,241,246,.55)}
+.tl-row[aria-current="true"]{background:rgba(219,226,249,.45)}
+.tl-row[aria-current="true"] .tl-name{box-shadow:inset 3px 0 0 var(--gold)}
+.tl-name{width:var(--labelw);flex:0 0 var(--labelw);padding:7px 16px;border-right:1px solid var(--line);min-width:0;display:flex;flex-direction:column;justify-content:center;background:var(--surface)}
+.tl-row:hover .tl-name{background:var(--s-low)}
+.tl-row[aria-current="true"] .tl-name{background:#EEF2FC}
+.tl-name b{font-size:13px;font-weight:600;line-height:18px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tl-name span{font-size:11.5px;color:var(--ink-2);display:flex;align-items:center;gap:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:16px}
+.tl-track{flex:1;position:relative}
+.barx{position:absolute;top:50%;transform:translateY(-50%);height:22px;border-radius:5px;background:var(--c);color:#fff;
+  display:flex;align-items:center;justify-content:space-between;gap:4px;padding:0 6px;min-width:8px;overflow:hidden;font-size:11px;font-weight:600;white-space:nowrap}
+.barx .ms{font-size:14px}
+.barx.est{background:var(--cb);color:var(--ci);border:1.5px dashed var(--c)}
+.barx.cutl{border-top-left-radius:0;border-bottom-left-radius:0}
+.barx.cutr{border-top-right-radius:0;border-bottom-right-radius:0}
+.tl-row[aria-current="true"] .barx{box-shadow:0 0 0 2px var(--surface),0 0 0 4px var(--gold)}
+.tl-more{padding:12px 20px;border-top:1px solid var(--line);text-align:center}
+.tl-note{padding:10px 20px;border-top:1px solid var(--line);background:var(--s-low);font-size:12.5px;color:var(--ink-2)}
 
-/* bilah cari, urutkan, saring */
-.tools{margin-top:18px;background:var(--surface);border:1px solid var(--line);border-radius:5px;overflow:hidden}
-.tools-top{display:flex;flex-wrap:wrap;gap:10px;padding:12px;border-bottom:1px solid var(--line);background:var(--surface-2)}
-.cari{position:relative;flex:1 1 230px;min-width:0}
-.cari input{width:100%;font:inherit;font-size:14px;background:var(--surface);color:var(--ink);
-  border:1px solid var(--line-strong);border-radius:4px;padding:9px 34px 9px 12px}
-.cari svg{position:absolute;right:11px;top:50%;transform:translateY(-50%);width:15px;height:15px;
-  stroke:var(--ink-3);fill:none;stroke-width:2;pointer-events:none}
-.cari button{position:absolute;right:7px;top:50%;transform:translateY(-50%);border:0;background:var(--line);
-  color:var(--ink-2);border-radius:999px;width:19px;height:19px;line-height:1;padding:0;font-size:12px}
-.urut{display:flex;align-items:center;gap:7px;flex:0 1 auto}
-.urut label{font-family:var(--font-mono);font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3);white-space:nowrap}
-.urut select{font:inherit;font-size:13.5px;background:var(--surface);color:var(--ink);
-  border:1px solid var(--line-strong);border-radius:4px;padding:8px 9px;max-width:100%}
-.facets{padding:4px 12px 12px}
-.fgrp{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding-top:9px}
-.fgrp > b{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--ink-3);flex:0 0 92px;font-weight:400}
-.chip .n{font-family:var(--font-mono);font-size:10px;opacity:.6;margin-left:5px}
-.chip[disabled]{opacity:.38;cursor:not-allowed}
-.hasil{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:11px 12px;
-  border-top:1px solid var(--line);background:var(--surface-2);font-size:13px;color:var(--ink-2)}
-.hasil b{color:var(--ink);font-family:var(--font-mono);font-weight:600}
-.hasil .pisah{font-family:var(--font-mono);font-size:11.5px;color:var(--ink-3);
-  border-left:1px solid var(--line-strong);padding-left:10px}
-.hasil button{margin-left:auto}
-mark{background:color-mix(in srgb,var(--brand-2) 55%,transparent);color:inherit;border-radius:2px;padding:0 1px}
+/* detail */
+.detail{position:sticky;top:92px}
+.dcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:20px;display:grid;gap:16px}
+.dhead{display:grid;gap:8px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.dtop{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.dtop .neg{font-size:13px;font-weight:600;color:var(--ink-2)}
+.dname{margin:0;font:700 19px/25px var(--serif);text-wrap:balance}
+.dorg{font-size:12.5px;color:var(--ink-2);margin-top:-4px}
+.cdbox{border-radius:var(--r);border:1px solid var(--c);background:var(--cb);color:var(--ci);padding:14px 16px;display:grid;gap:4px}
+.cdbox.est{border-style:dashed}
+.cdtop{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.cdtop .cap{color:var(--ci)}
+.cdtop .s{display:inline-flex;align-items:center;gap:4px;font-size:11.5px;font-weight:600}
+.cdtop .s .ms{font-size:15px}
+.cdbig{font:700 24px/30px var(--serif);letter-spacing:-.25px;font-variant-numeric:tabular-nums}
+.cdper{font:500 12px/16px var(--mono)}
+.cdnote{font-size:12px;line-height:17px;margin-top:4px}
+.dsec h3{margin:0 0 6px}
+.dsec ul{margin:0;padding-left:18px;display:grid;gap:4px;font-size:13.5px;color:var(--ink-2)}
+.fine{margin:8px 0 0;font-size:11.5px;color:var(--outline)}
+.dnote{margin:0;font-size:12.5px;color:var(--ink-2);background:var(--s-low);border-radius:var(--r);padding:10px 12px}
+.dfoot{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:8px}
+.acts{display:flex;gap:6px;flex-wrap:wrap}
 
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px}
-.chip{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-2);border-radius:999px;padding:5px 12px;font-size:12.5px;line-height:1.3}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:500}
-.sep{width:1px;background:var(--line-strong);margin-inline:4px;align-self:stretch}
-
-.ebar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:18px;padding:12px 14px;background:var(--surface-2);border:1px solid var(--line);border-radius:4px}
-.ebar p{margin:0;font-size:12.5px;color:var(--ink-2);flex:1;min-width:180px}
-.btn{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink);border-radius:3px;padding:7px 13px;font-size:13px;font-weight:500}
-.btn.pri{background:var(--ink);border-color:var(--ink);color:var(--bg)}
-.btn.pri[disabled]{opacity:.4;cursor:not-allowed}
-.btn.sm{padding:4px 9px;font-size:11.5px}
-.btn.dgr{color:var(--urgent);border-color:var(--urgent)}
-.rowacts{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.form{background:var(--surface);border:1px solid var(--line-strong);border-radius:4px;padding:16px;margin-top:12px}
-.form h3{font-family:var(--font-display);font-size:17px;margin-bottom:14px}
-.fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
-.fld{display:flex;flex-direction:column;gap:5px;min-width:0}
-.fld.wide{grid-column:1/-1}
-.fld label{font-family:var(--font-mono);font-size:10px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-3)}
-.fld input,.fld select,.fld textarea{font:inherit;font-size:13.5px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line-strong);border-radius:3px;padding:7px 9px;width:100%;min-width:0}
-.fld textarea{resize:vertical;min-height:62px}
-.hint{font-size:11.5px;color:var(--ink-3);margin:12px 0 0}
-.formacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.toast{margin-top:12px;padding:10px 13px;border-radius:3px;font-size:13px;border-left:3px solid var(--accent);background:var(--soon-bg)}
-.toast.bad{border-left-color:var(--urgent);background:var(--urgent-bg)}
-.toast.good{border-left-color:var(--open);background:var(--open-bg)}
-.jsonbox{margin-top:12px}
-.jsonbox textarea{width:100%;min-height:150px;font-family:var(--font-mono);font-size:11.5px;background:var(--surface-2);color:var(--ink);border:1px solid var(--line-strong);border-radius:3px;padding:9px}
-
-.foot{margin-top:36px;padding-top:20px;border-top:2px solid var(--ink);display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
-.foot-l{min-width:0;max-width:46ch}
-.foot h2{font-family:var(--font-display);font-size:19px;font-weight:600}
-.foot p{margin:7px 0 0;font-size:13px;color:var(--ink-2)}
-.contact{display:flex;flex-direction:column;gap:7px}
-.cline{font-family:var(--font-mono);font-size:12.5px;color:var(--ink-2)}
-.cline b{color:var(--ink);font-weight:500}
-.disc{margin-top:24px;font-size:11.5px;color:var(--ink-3);line-height:1.55;max-width:70ch}
-.boot{padding:50px 18px;text-align:center;color:var(--ink-3);font-family:var(--font-mono);font-size:12.5px}
-
-/* warna region */
-.r-uk{--region:var(--r-uk)} .r-eropa{--region:var(--r-eropa)} .r-amerika{--region:var(--r-amerika)}
-.r-oseania{--region:var(--r-oseania)} .r-asiatimur{--region:var(--r-asiatimur)}
-.r-asiatenggara{--region:var(--r-asiatenggara)} .r-turki{--region:var(--r-turki)}
-.r-indonesia{--region:var(--r-indonesia)} .r-lain{--region:var(--ink-3)}
-.row .stripe{background:var(--region,var(--closed))}
-.tag.negara{border-color:var(--region);color:var(--region);background:color-mix(in srgb,var(--region) 10%,transparent);font-weight:600}
-.ev{border-left:3px solid var(--urg,var(--region));background:color-mix(in srgb,var(--region) 14%,var(--surface));color:var(--region);font-weight:500}
-.ev.u-urgent{--urg:var(--urgent)} .ev.u-soon{--urg:var(--soon)} .ev.u-open{--urg:var(--open)}
-.ev.u-closed{--urg:var(--closed);opacity:.55} .ev.u-nanti{--urg:var(--line-strong)}
-.ev.buka{background:none;color:var(--ink-3);border-left-style:dotted}
-.legend{display:flex;flex-wrap:wrap;gap:4px 12px;padding:10px 12px;border-top:1px solid var(--line);background:var(--surface)}
-.lg{display:inline-flex;align-items:center;gap:5px;font-size:10.5px;color:var(--ink-2);font-family:var(--font-mono)}
-.lg i{width:9px;height:9px;border-radius:2px;background:var(--region);display:inline-block}
-.lg i.bulat{border-radius:999px;background:var(--ink-2)}
-.lg i.bulat.rongga{background:none;border:1.5px solid var(--ink-2)}
-.lg.hponly{display:none}
+/* daftar */
+.dl-head{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:14px 20px;border-bottom:1px solid var(--line);background:var(--s-low)}
+.dl-head h2{margin:0;display:flex;align-items:center;gap:10px;font:700 18px/24px var(--serif)}
+.cntb{font:500 11px/1 var(--mono);border:1px solid var(--line);border-radius:999px;padding:4px 8px;background:var(--surface);color:var(--ink-2)}
+.sort{display:flex;align-items:center;gap:8px}
+.sort select{padding:6px 10px;border-radius:var(--r);border:1px solid var(--line);background:var(--surface);font-size:13px}
+.dl-cols,.dl-row{display:grid;grid-template-columns:minmax(200px,2.2fr) .8fr .8fr .9fr 1fr 1.5fr 1fr 28px;gap:12px;align-items:center;padding:12px 20px}
+.dl-cols{padding-top:10px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.dl-item{border-bottom:1px solid var(--line)}
+.dl-item:last-child{border-bottom:0}
+.dl-row{width:100%;border:0;background:none;text-align:left;font-size:13px}
+.dl-row:hover{background:var(--s-low)}
+.dl-row .nm b{display:block;font-size:13.5px;font-weight:600;line-height:19px}
+.dl-row .nm .neg{font-size:12.5px;color:var(--ink-2);margin-top:2px}
+.dl-row .chev{color:var(--outline);transition:transform .2s}
+.dl-item.open .chev{transform:rotate(180deg)}
+.dl-item.open{background:var(--s-low)}
+.dl-item.open .dl-row{background:none}
+.dl-x{padding:4px 20px 18px 20px;margin-left:20px;border-left:3px solid var(--gold);display:grid;grid-template-columns:1fr auto;gap:12px 24px;align-items:start}
+.dl-x .meta{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center;margin-bottom:8px}
+.dl-x ul{margin:0;padding-left:18px;display:grid;gap:3px;font-size:13px;color:var(--ink-2)}
+.dl-x .side{display:grid;gap:8px;justify-items:end}
+.lbl-m{display:none}
 
 /* peta */
-.map{margin-top:14px;background:var(--surface);border:1px solid var(--line);border-radius:4px;overflow:hidden}
-.mapwrap{padding:0;background:var(--surface)}
-.mapwrap svg{display:block;width:100%;height:auto}
-.ocean{fill:var(--ocean)}
-.land{fill:var(--landfill);stroke:var(--landline);stroke-width:calc(.3 / var(--z,1));stroke-linejoin:round}
-.grat{stroke:var(--ink);stroke-width:calc(.2 / var(--z,1));fill:none;opacity:.13}
-.eqline{stroke:var(--ink);stroke-width:calc(.35 / var(--z,1));stroke-dasharray:2.5 2.5;opacity:.3}
-.bub{fill:var(--region);fill-opacity:.7;stroke:var(--surface);stroke-width:calc(.7 / var(--z,1));cursor:pointer;transition:fill-opacity .12s}
-.bub:hover{fill-opacity:1}
-.bub.on{fill-opacity:1;stroke:var(--ink);stroke-width:calc(1.4 / var(--z,1))}
-.bub.mati{fill:var(--closed);fill-opacity:.3}
-.bubn{fill:var(--bubtext);font-size:calc(3.4px / var(--z,1));font-family:var(--font-mono);font-weight:600;text-anchor:middle;pointer-events:none}
-.bubl{fill:var(--ink);font-size:calc(3.3px / var(--z,1));font-family:var(--font-mono);font-weight:500;text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:var(--surface);stroke-width:calc(1.1 / var(--z,1))}
-.mapctl{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:11px 12px;border-bottom:1px solid var(--line);background:var(--surface-2)}
-.mapctl b{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-3);font-weight:400;margin-right:2px}
-.zb{border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-2);border-radius:999px;padding:4px 11px;font-size:11.5px;line-height:1.3}
-.zb[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--bg);font-weight:500}
-.zb.ikon{width:28px;padding:0;height:26px;border-radius:4px;font-size:15px;display:grid;place-items:center}
-.mapctl .kanan{margin-left:auto;display:flex;gap:5px}
-.mapwrap{position:relative}
-.mapwrap.bisageser svg{cursor:grab;touch-action:none}
-.mapwrap.bisageser.geser svg{cursor:grabbing}
-.zoomtip{position:absolute;right:10px;bottom:8px;font-family:var(--font-mono);font-size:10px;color:var(--ink-3);
-  background:color-mix(in srgb,var(--surface) 85%,transparent);padding:3px 8px;border-radius:3px;pointer-events:none}
-.mapkey{display:flex;flex-wrap:wrap;gap:6px 16px;padding:0 14px 12px;font-family:var(--font-mono);font-size:10.5px;color:var(--ink-3)}
-.negs{display:grid;grid-template-columns:repeat(auto-fill,minmax(158px,1fr));gap:1px;background:var(--line);border-top:1px solid var(--line)}
-.neg{background:var(--surface);padding:10px 12px;text-align:left;border:0;border-left:3px solid var(--region,var(--line));color:inherit;font:inherit;cursor:pointer;min-width:0}
-.neg:hover{background:var(--surface-2)}
-.neg[aria-pressed="true"]{background:var(--surface-3)}
-.neg b{display:block;font-size:13px;font-weight:600;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.neg span{display:block;font-family:var(--font-mono);font-size:10.5px;color:var(--ink-3);margin-top:3px}
-.neg em{font-style:normal;color:var(--open);font-weight:600}
-.mapsel{display:flex;flex-wrap:wrap;gap:9px;align-items:baseline;margin-top:16px}
-.mapsel h3{font-family:var(--font-display);font-size:19px;font-weight:600}
-.mapsel span{font-family:var(--font-mono);font-size:11.5px;color:var(--ink-3)}
-.mapsel button{margin-left:auto}
+.mapcard .mh{padding:16px 20px;border-bottom:1px solid var(--line);display:grid;gap:10px}
+.mh .t{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.mh h2{margin:0;font:700 18px/24px var(--serif)}
+.mh p{margin:0;font-size:12.5px;color:var(--ink-2)}
+.mh .row{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 16px;align-items:center}
+.bins{display:flex;flex-wrap:wrap;align-items:center;gap:4px 12px;font-size:11.5px;color:var(--ink-2)}
+.bins span{display:inline-flex;align-items:center;gap:5px}
+.bins i{width:14px;height:10px;border-radius:2px;display:inline-block;box-shadow:inset 0 0 0 1px rgba(14,22,38,.12)}
+.zona{display:flex;flex-wrap:wrap;gap:4px}
+.zona button{border:1px solid var(--line);background:var(--surface);border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600}
+.zona button:hover{background:var(--s-cont)}
+#map{height:460px;background:#DCE3EC;z-index:0}
+.mapmsg{height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:20px;font-size:13px;color:var(--ink-2)}
+.mf{padding:12px 20px;border-top:1px solid var(--line);background:var(--s-low);display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;font-size:12.5px;color:var(--ink-2)}
+.cnt-ic{background:none;border:0}
+.cnt-ic span{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:999px;background:var(--ink);color:#fff;
+  font:600 11px/1 var(--sans);box-shadow:0 0 0 2px #fff;cursor:pointer}
+.cnt-ic.on span{background:var(--gold);color:var(--ink)}
+.leaflet-tooltip.tip{font:13px/1.4 var(--sans);color:var(--ink);border:1px solid var(--line);border-radius:6px;box-shadow:0 4px 14px rgba(14,22,38,.15);padding:6px 10px}
+.leaflet-tooltip.tip b{font-weight:700}
+.leaflet-container{font-family:var(--sans)}
+.leaflet-control-attribution{font-size:10px}
+.selbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:24px 0 12px}
+.selbar h2{margin:0;font:700 18px/24px var(--serif);display:flex;align-items:center;gap:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.pcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:16px;display:flex;flex-direction:column;gap:10px}
+.pcard .dtop .neg{font-size:12.5px;color:var(--ink-2)}
+.pcard h3{margin:0;font:700 16px/21px var(--serif)}
+.pcard .org{font-size:12px;color:var(--ink-2);margin-top:-6px}
+.pcard p{margin:0;font-size:12.5px;color:var(--ink-2);line-height:18px}
+.pcard .bot{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:8px;border-top:1px solid var(--line);padding-top:10px}
+.pcard .bot a{display:inline-flex;align-items:center;gap:4px;font-size:12.5px;font-weight:600;text-decoration:none}
+.pcard .bot a:hover{text-decoration:underline}
+.pcard .bot a .ms{font-size:15px}
 
-/* aksen masthead */
-.rule{height:5px;border-radius:3px;margin-top:14px;background:linear-gradient(90deg,var(--r-uk),var(--r-eropa),var(--r-turki),var(--r-amerika),var(--r-asiatimur),var(--r-asiatenggara),var(--r-oseania),var(--r-indonesia))}
-.stat:nth-child(1){border-top:3px solid var(--open)}
-.stat:nth-child(2){border-top:3px solid var(--soon)}
-.stat:nth-child(3){border-top:3px solid var(--r-uk)}
+/* form (mode edit) */
+.form{scroll-margin-top:96px;background:var(--surface);border:2px solid var(--gold);border-radius:var(--r-md);padding:20px;margin:14px 0}
+.form h3{margin:0 0 14px;font:700 18px/24px var(--serif)}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px}
+.fld{display:grid;gap:4px}
+.fld.wide{grid-column:1/-1}
+.fld label{font-size:12px;font-weight:600;color:var(--ink-2)}
+.fld input,.fld select,.fld textarea{width:100%;padding:8px 10px;border-radius:var(--r);border:1px solid var(--line);background:var(--s-low);font-size:13px}
+.fld textarea{min-height:70px;resize:vertical}
+.hint{font-size:12px;color:var(--ink-2);margin:12px 0}
+.formacts{display:flex;gap:8px}
 
 /* promo */
-.promo{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:16px;padding:12px 15px;border-radius:5px;
-  background:linear-gradient(100deg,var(--brand),var(--ungu));color:#fff;border:0}
-.promo b{font-family:var(--font-display);font-size:17px;letter-spacing:.01em}
-.promo span{font-size:13px;opacity:.95}
-.promo .sisa{margin-left:auto;font-family:var(--font-mono);font-size:11px;background:var(--brand-2);color:#1a1300;
-  padding:4px 10px;border-radius:999px;font-weight:600;white-space:nowrap}
+.promo{background:var(--s-high);border-top:2px solid var(--line);padding:40px 0}
+.promo .in{max-width:1040px;margin:0 auto;padding:0 24px;display:grid;gap:32px}
+.promo header{max-width:680px;display:grid;gap:4px}
+.promo header .cap{color:var(--ink-2);letter-spacing:.8px}
+.promo h2{margin:0;font:700 24px/30px var(--serif);letter-spacing:-.25px}
+.promo header p{margin:0;color:var(--ink-2)}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.pk{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:24px;display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.pk.best{border:2px solid var(--gold)}
+.pk .tg{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.pk .tg span{display:inline-flex;padding:2px 10px;border-radius:999px;background:var(--s-cont);border:1px solid var(--line);font-size:11px;font-weight:600;color:var(--ink-2)}
+.pk .tg span.g{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.pk h3{margin:16px 0 0;font:600 18px/24px var(--serif)}
+.pk .hrg{margin-top:4px;display:flex;align-items:baseline;gap:6px}
+.pk .hrg b{font:700 24px/30px var(--serif);font-variant-numeric:tabular-nums}
+.pk .hrg span{font-size:13px;color:var(--ink-2)}
+.pk ul{list-style:none;margin:16px 0 0;padding:12px 0 0;border-top:1px solid var(--line);display:grid;gap:6px}
+.pk li{display:flex;align-items:center;gap:8px}
+.pk li .ms{color:var(--ink-2)}
+.pk.best li .ms{color:var(--ink)}
+.pr{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:16px;display:flex;flex-direction:column;justify-content:space-between;gap:16px}
+.pr h3{margin:0;display:flex;align-items:center;gap:6px;font-size:15px;font-weight:600}
+.pr p{margin:4px 0 0;font-size:13px;color:var(--ink-2)}
+.pr .btn{align-self:flex-start;background:var(--s-cont)}
+.pr .btn:hover{border-color:var(--ink)}
+.pfoot{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding-top:16px}
+.pfoot .ig{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--ink-2);text-decoration:none}
+.pfoot .ig:hover{color:var(--ink)}
 
-/* penawaran */
-.sell{margin-top:40px;border-radius:7px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
-.sell-top{padding:24px 20px;background:linear-gradient(135deg,var(--brand) 0%,#102456 100%);color:#fff}
-.sell-top h2{font-family:var(--font-display);font-size:clamp(21px,4.6vw,29px);font-weight:700;line-height:1.15;max-width:22ch}
-.sell-top h2 em{font-style:normal;color:var(--brand-2)}
-.sell-top p{margin:10px 0 0;font-size:13.5px;opacity:.92;max-width:52ch}
-.sell-poin{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:7px}
-.sell-poin li{font-size:13px;padding-left:22px;position:relative;opacity:.96}
-.sell-poin li::before{content:"";position:absolute;left:0;top:7px;width:10px;height:10px;border-radius:2px;background:var(--brand-2)}
-.demo{display:inline-block;margin-top:16px;background:var(--brand-2);color:#1a1300;font-weight:700;
-  font-family:var(--font-display);font-size:14px;letter-spacing:.04em;text-transform:uppercase;padding:7px 14px;border-radius:3px}
-.paket{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:1px;background:var(--line)}
-.pk{background:var(--surface);padding:0 0 18px;display:flex;flex-direction:column;min-width:0}
-.pk-h{padding:11px 16px;font-family:var(--font-display);font-size:16px;font-weight:700;letter-spacing:.03em;
-  text-transform:uppercase;background:var(--pkc);color:#0c1220}
-.pk.teal{--pkc:var(--teal)} .pk.lime{--pkc:var(--lime)} .pk.ungu{--pkc:var(--ungu)}
-.pk-harga{padding:14px 16px 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:8px}
-.pk-harga b{font-family:var(--font-mono);font-size:23px;font-weight:600;letter-spacing:-.02em}
-.pk-harga s{font-family:var(--font-mono);font-size:13px;color:var(--urgent);text-decoration-thickness:2px}
-.pk-per{padding:3px 16px 0;font-size:11.5px;color:var(--ink-3);font-family:var(--font-mono)}
-.pk ul{margin:13px 0 0;padding:0 16px 0 32px;display:grid;gap:6px}
-.pk li{font-size:12.8px;color:var(--ink-2)}
-.pk .best{font-family:var(--font-mono);font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;
-  background:#0c1220;color:var(--brand-2);padding:2px 7px;border-radius:999px;margin-left:7px;vertical-align:2px}
-.sell-cta{padding:20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;
-  border-top:1px solid var(--line);background:var(--surface-2)}
-.sell-cta p{margin:0;font-size:13px;color:var(--ink-2);max-width:40ch}
-.wa{display:inline-flex;align-items:center;gap:9px;background:#1FA855;color:#fff;text-decoration:none;
-  font-weight:600;font-size:15px;padding:12px 22px;border-radius:5px;white-space:nowrap}
-.wa svg{width:19px;height:19px;fill:currentColor;flex:0 0 auto}
-.wa-num{font-family:var(--font-mono);font-size:12.5px;color:var(--ink-2);margin-top:7px}
-.wa-num b{color:var(--ink);font-weight:500}
+/* footer */
+.foot{padding:28px 0 40px;font-size:12.5px;color:var(--ink-2)}
+.foot .wrap{display:grid;gap:10px}
+.foot p{margin:0;max-width:820px}
+.foot .k{display:flex;flex-wrap:wrap;gap:6px 18px}
+.foot a{color:var(--ink);font-weight:600}
+.boot{padding:80px 24px;text-align:center;color:var(--ink-2)}
 
-@media (max-width:640px){
-  .sell-cta{flex-direction:column;align-items:stretch}
-  .wa{justify-content:center}
-  .promo .sisa{margin-left:0}
-  .cell{min-height:62px;padding:4px 3px 5px}
-  .ev{display:none}
-  .dots{display:flex}
-  .lg.hponly{display:inline-flex}
-  .stats{grid-template-columns:1fr}
-  .row{grid-template-columns:4px 1fr}
-  .cd{grid-column:2;padding:0 15px 14px 0;flex-direction:row;align-items:baseline;gap:9px}
-  .cd-n{font-size:23px}
-  .body{padding-bottom:11px}
-  .calnav h2{font-size:17px}
+@media (max-width:1100px){
+  .dl-cols{display:none}
+  .dl-row{grid-template-columns:1fr auto;gap:8px 12px}
+  .dl-row>*:not(.nm):not(.chev){grid-column:1}
+  .dl-row .nm{grid-column:1}
+  .dl-row .chev{grid-column:2;grid-row:1}
+  .dl-row .c-j,.dl-row .c-d,.dl-row .c-s{display:none}
+  .lbl-m{display:inline}
 }
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:1023px){
+  .vk{grid-template-columns:1fr}
+  .detail{position:static}
+}
+@media (max-width:720px){
+  .wrap{padding:0 16px}
+  :root{--labelw:150px}
+  .stat{padding:0 16px}
+  .stat b{font-size:30px;line-height:36px}
+  .barl{flex-basis:100%}
+  .tabs{width:100%}
+  .tab{flex:1;justify-content:center;padding:6px 8px}
+  .pop .row2{grid-template-columns:1fr}
+  .g2{grid-template-columns:1fr}
+  .fgrid{grid-template-columns:1fr}
+  .dl-x{grid-template-columns:1fr;margin-left:12px}
+  .dl-x .side{justify-items:start}
+  #map{height:380px}
+  .promo .in{padding:0 16px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
-<div id="app"><div class="boot">Memuat data beasiswa...</div></div>
+
+<header class="top"><div class="wrap">
+  <div class="brand">
+    <h1><i aria-hidden="true"></i>Kalender Beasiswa</h1>
+    <span>Terupdate dan Terlengkap</span>
+    <span id="oleh">oleh Elevate English</span>
+  </div>
+  <div class="upd"><span class="ms" aria-hidden="true">update</span><span id="upd" class="num"></span></div>
+</div></header>
+
+<section class="hero" aria-label="Ringkasan"><div class="wrap" id="hero"><div class="boot" style="padding:8px 0">Memuat data beasiswa...</div></div></section>
+
+<div id="eband"></div>
+
+<section class="bar" aria-label="Pencarian, filter, dan tampilan"><div class="wrap">
+  <div class="barl">
+    <div class="search">
+      <span class="ms" aria-hidden="true">search</span>
+      <input id="q" type="search" placeholder="Cari beasiswa, negara, syarat..." aria-label="Cari beasiswa, negara, atau syarat" autocomplete="off">
+      <button type="button" class="clr" id="qclr" aria-label="Hapus pencarian" hidden><span class="ms">close</span></button>
+    </div>
+    <div class="fwrap">
+      <button type="button" class="fbtn" id="fbtn" aria-expanded="false" aria-controls="pop">
+        <span class="ms" aria-hidden="true">tune</span>Filter<span class="cnt" id="fcnt" hidden></span>
+      </button>
+      <div class="pop" id="pop" role="dialog" aria-label="Filter beasiswa" hidden></div>
+    </div>
+    <button type="button" class="reset" data-act="reset" id="rst" hidden><span class="ms" aria-hidden="true">restart_alt</span>Reset</button>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Pilih tampilan">
+    <button class="tab" role="tab" data-view="kalender" aria-selected="true"><span class="ms" aria-hidden="true">calendar_view_month</span>Kalender</button>
+    <button class="tab" role="tab" data-view="daftar" aria-selected="false"><span class="ms" aria-hidden="true">view_list</span>Daftar</button>
+    <button class="tab" role="tab" data-view="peta" aria-selected="false"><span class="ms" aria-hidden="true">public</span>Peta</button>
+  </div>
+</div></section>
+
+<main class="wrap">
+  <div class="hasil" id="hasil" aria-live="polite"></div>
+  <div id="forms"></div>
+  <div class="vk" id="v-kalender">
+    <section class="card" id="cal" aria-label="Kalender 12 bulan"></section>
+    <aside class="detail" id="detail" aria-label="Detail beasiswa terpilih"></aside>
+  </div>
+  <div id="v-daftar" hidden><section class="card" id="tbl"></section></div>
+  <div id="v-peta" hidden>
+    <section class="card mapcard">
+      <div class="mh" id="mh"></div>
+      <div id="map"><div class="mapmsg">Memuat peta...</div></div>
+      <div class="mf" id="mf"></div>
+    </section>
+    <div id="pcards"></div>
+  </div>
+</main>
+
+<section class="promo" id="promo" aria-label="Persiapan IELTS bersama Elevate English" hidden></section>
+<footer class="foot" id="foot"></footer>
+
 <script>
 (function(){
   "use strict";
 
   var BULAN = ["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
-  var BLN_PENDEK = ["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
-  var DOW = ["Sen","Sel","Rab","Kam","Jum","Sab","Min"];
+  var BLN = ["Jan","Feb","Mar","Apr","Mei","Jun","Jul","Agu","Sep","Okt","Nov","Des"];
   var JENJANG = ["S1","S2","S3"];
+  var SUMBER = { pemerintah:"Pemerintah", kampus:"Kampus", yayasan:"Yayasan" };
+  var REGIONS = [["uk","Inggris"],["eropa","Eropa"],["amerika","Amerika"],["oseania","Australia & NZ"],
+                 ["asiatimur","Asia Timur"],["asiatenggara","Asia Tenggara"],["turki","Timur Tengah & Asia Tengah"],["indonesia","Indonesia"]];
+
+  /* Negara: [kode bendera ISO-2, kode ISO angka untuk peta, lintang, bujur].
+     Nama harus persis sama dengan kolom "negara" di data.json.
+     Negara yang tidak ada di sini tetap tampil di daftar, hanya tidak punya titik di peta. */
+  var NEG = {
+    "Inggris":["gb",826,54.0,-2.0], "Jerman":["de",276,51.0,10.5], "Belanda":["nl",528,52.2,5.3],
+    "Hungaria":["hu",348,47.2,19.5], "Swedia":["se",752,60.0,15.0], "Prancis":["fr",250,46.5,2.5],
+    "Italia":["it",380,42.8,12.5], "Spanyol":["es",724,40.2,-3.7], "Irlandia":["ie",372,53.3,-8.0],
+    "Norwegia":["no",578,61.0,9.0], "Finlandia":["fi",246,62.0,26.0], "Denmark":["dk",208,56.0,10.0],
+    "Austria":["at",40,47.6,14.1], "Swiss":["ch",756,46.8,8.2], "Belgia":["be",56,50.6,4.6],
+    "Polandia":["pl",616,52.0,19.4], "Ceko":["cz",203,49.8,15.5], "Rusia":["ru",643,56.0,40.0],
+    "Turki":["tr",792,39.0,35.0], "Latvia":["lv",428,56.9,24.6], "Serbia":["rs",688,44.0,21.0],
+    "Lebanon":["lb",422,33.9,35.8], "Mesir":["eg",818,26.8,30.8], "Kazakhstan":["kz",398,48.0,68.0],
+    "Romania":["ro",642,45.9,25.0], "Azerbaijan":["az",31,40.4,47.6], "Yunani":["gr",300,39.1,22.0],
+    "Portugal":["pt",620,39.5,-8.0], "Estonia":["ee",233,58.6,25.0], "Lituania":["lt",440,55.2,23.9],
+    "Slovakia":["sk",703,48.7,19.5], "Amerika Serikat":["us",840,39.5,-98.5], "Kanada":["ca",124,56.0,-106.0],
+    "Australia":["au",36,-25.0,134.0], "Selandia Baru":["nz",554,-41.0,174.0], "Jepang":["jp",392,36.5,138.0],
+    "Korea Selatan":["kr",410,36.5,127.8], "Taiwan":["tw",158,23.7,121.0], "China":["cn",156,35.0,104.0],
+    "Tiongkok":["cn",156,35.0,104.0], "Hong Kong":["hk",344,22.3,114.2], "Brunei":["bn",96,4.5,114.7],
+    "Singapura":["sg",702,1.35,103.8], "Malaysia":["my",458,4.2,102.0], "Thailand":["th",764,15.0,101.0],
+    "Vietnam":["vn",704,16.0,107.8], "Filipina":["ph",608,12.9,122.0], "India":["in",356,22.0,79.0],
+    "Arab Saudi":["sa",682,24.0,45.0], "Uni Emirat Arab":["ae",784,24.0,54.0], "Qatar":["qa",634,25.3,51.2],
+    "Maroko":["ma",504,31.8,-7.1], "Indonesia":["id",360,-2.5,118.0]
+  };
 
   var state = null;
-  var app = document.getElementById("app");
+  var TODAY = todayISO();
+  var view = hashView() || "kalender";
+  var canWrite = location.hash.indexOf("edit") > -1;
+  var editing = false, dirty = false, formFor = null, toast = null, showJson = false;
+  var filterStatus = "aktif", filterJenjang = "semua", filterDana = "semua", filterSumber = "semua";
+  var filterPasti = "semua", filterNegara = "semua", cari = "", urut = "dekat";
+  var selId = null, openId = null, mapNegara = null;
+  var CAL_BATAS = 30, calSemua = false;
+  var winY, winM;
+
+  function $(id){ return document.getElementById(id); }
   function hashView(){
     var x = location.hash.toLowerCase();
     if (x.indexOf("peta") > -1) return "peta";
@@ -379,16 +500,6 @@ mark{background:color-mix(in srgb,var(--brand-2) 55%,transparent);color:inherit;
     if (x.indexOf("kalender") > -1) return "kalender";
     return null;
   }
-  var canWrite = location.hash.indexOf("edit") > -1;
-  var editing = false, dirty = false;
-  var formFor = null, toast = null, showJson = false;
-  var view = hashView() || "kalender";
-  var filterStatus = "aktif", filterJenjang = "semua", filterDana = "semua", filterSumber = "semua";
-  var filterPasti = "semua", filterNegara = "semua", cari = "", urut = "dekat";
-  var mapNegara = null;
-  var fokusCari = false, caret = 0;
-  var curY, curM, selected = null;
-
   function pad(n){ return n < 10 ? "0" + n : "" + n; }
   function todayISO(){ var d = new Date(); return d.getFullYear() + "-" + pad(d.getMonth()+1) + "-" + pad(d.getDate()); }
   function valid(s){ return typeof s === "string" && /^\d{4}-\d{2}-\d{2}$/.test(s); }
@@ -401,475 +512,98 @@ mark{background:color-mix(in srgb,var(--brand-2) 55%,transparent);color:inherit;
     var p = iso.split("-"), bln = BULAN[parseInt(p[1],10) - 1];
     return presisi === "bulan" ? bln + " " + p[0] : parseInt(p[2],10) + " " + bln + " " + p[0];
   }
-  var TODAY = todayISO();
-
-  function statusOf(it){
-    var dt = days(TODAY, it.tutup), db = days(TODAY, it.buka);
-    if (dt !== null && dt < 0) return "tutup";
-    if (db !== null && db > 0) return "nanti";
-    return "buka";
+  function fmtS(iso, presisi, tanpaTahun){
+    if (!valid(iso)) return "?";
+    var p = iso.split("-"), b = BLN[parseInt(p[1],10) - 1];
+    var s = presisi === "bulan" ? b : parseInt(p[2],10) + " " + b;
+    return tanpaTahun ? s : s + " " + p[0];
   }
-  function urgensi(it){
-    var s = statusOf(it);
-    if (s === "tutup") return "closed";
-    if (s === "nanti") return "nanti";
-    var d = days(TODAY, it.tutup);
-    if (d === null) return "open";
-    if (d <= 7) return "urgent";
-    if (d <= 30) return "soon";
-    return "open";
-  }
-  function kelasRow(it){ var u = urgensi(it); return u === "closed" ? "closed" : "s-" + u; }
-  function urutan(it){
-    var s = statusOf(it), dt = days(TODAY, it.tutup), db = days(TODAY, it.buka);
-    if (s === "buka") return [0, dt === null ? 99999 : dt];
-    if (s === "nanti") return [1, db === null ? 99999 : db];
-    return [2, dt === null ? 99999 : -dt];
+  function periode(it){
+    if (!valid(it.buka) || !valid(it.tutup)) return "Tanggal belum ada";
+    var sama = it.buka.slice(0,4) === it.tutup.slice(0,4);
+    return fmtS(it.buka, it.presisi, sama) + " – " + fmtS(it.tutup, it.presisi);
   }
   function esc(s){
     return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;")
       .replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;");
   }
   function safeUrl(u){ return (typeof u === "string" && /^https:\/\//i.test(u)) ? u : ""; }
+  function ic(name, extra){ return '<span class="ms' + (extra ? " " + extra : "") + '" aria-hidden="true">' + name + "</span>"; }
 
-  function eventMap(list){
-    var m = {};
-    (list || state.items).forEach(function(it){
-      if (valid(it.tutup)) (m[it.tutup] = m[it.tutup] || []).push({ it: it, tipe: "tutup" });
-      if (valid(it.buka))  (m[it.buka]  = m[it.buka]  || []).push({ it: it, tipe: "buka"  });
-    });
-    return m;
+  /* ---------- status ---------- */
+  function statusOf(it){
+    var dt = days(TODAY, it.tutup), db = days(TODAY, it.buka);
+    if (dt !== null && dt < 0) return "tutup";
+    if (db !== null && db > 0) return "nanti";
+    return "buka";
   }
-  function defaultSelection(){
-    var buka = state.items.filter(function(i){ return statusOf(i) === "buka" && valid(i.tutup); })
-      .sort(function(a,b){ return days(TODAY,a.tutup) - days(TODAY,b.tutup); });
-    if (buka.length) return buka[0].tutup;
-    var next = state.items.filter(function(i){ return valid(i.tutup) && days(TODAY,i.tutup) >= 0; })
-      .sort(function(a,b){ return days(TODAY,a.tutup) - days(TODAY,b.tutup); });
-    return next.length ? next[0].tutup : TODAY;
+  /* open = dibuka, closing = tutup <=14 hari, soon = belum dibuka, closed = sudah tutup */
+  function st(it){
+    var s = statusOf(it);
+    if (s === "tutup") return "closed";
+    if (s === "nanti") return "soon";
+    var d = days(TODAY, it.tutup);
+    return (d !== null && d <= 14) ? "closing" : "open";
+  }
+  var ST_LABEL = { open:"Sedang dibuka", closing:"Segera tutup", soon:"Belum dibuka", closed:"Sudah tutup" };
+  var ST_ICON = { open:"check_circle", closing:"error", soon:"schedule", closed:"lock" };
+  function hitungMundur(it, pendek){
+    var s = statusOf(it), dt = days(TODAY, it.tutup), db = days(TODAY, it.buka);
+    var kira = !it.pasti || it.presisi === "bulan";
+    if (s === "buka"){
+      if (kira && pendek) return "Perkiraan tutup " + fmtS(it.tutup, it.presisi);
+      if (dt === 0) return "Tutup hari ini";
+      return "Tutup dalam " + (kira ? "±" : "") + dt + " hari";
+    }
+    if (s === "nanti"){
+      if (kira && pendek) return "Perkiraan buka " + fmtS(it.buka, it.presisi);
+      return "Buka dalam " + (kira ? "±" : "") + db + " hari";
+    }
+    return pendek ? "Sudah tutup" : "Sudah tutup";
+  }
+  function urutan(it){
+    var s = statusOf(it), dt = days(TODAY, it.tutup), db = days(TODAY, it.buka);
+    if (s === "buka") return [0, dt === null ? 99999 : dt];
+    if (s === "nanti") return [1, db === null ? 99999 : db];
+    return [2, dt === null ? 99999 : -dt];
   }
 
-  function render(){
-    if (!state) return;
-    var evs = eventMap();
-    var items = state.items.slice().sort(function(a,b){
-      var x = urutan(a), y = urutan(b); return x[0]-y[0] || x[1]-y[1];
-    });
-    var buka = items.filter(function(i){ return statusOf(i) === "buka"; });
-    var mendesak = buka.filter(function(i){ var d = days(TODAY,i.tutup); return d !== null && d <= 30; });
-    var nanti = items.filter(function(i){ return statusOf(i) === "nanti"; });
-    var paling = buka[0] || null;
-    var palingN = paling ? days(TODAY, paling.tutup) : null;
-
+  /* ---------- tampilan kecil ---------- */
+  function flag(negara){
+    var n = NEG[negara];
+    if (!n) return '<span class="flag globe ms" aria-hidden="true">public</span>';
+    return '<img class="flag" src="https://flagcdn.com/w40/' + n[0] + '.png" alt="" loading="lazy" width="20" height="14">';
+  }
+  function rel(it){
+    return it.pasti
+      ? '<span class="rel ok">' + ic("check_circle") + "Dikonfirmasi</span>"
+      : '<span class="rel est">Perkiraan</span>';
+  }
+  function tagsHtml(it, tanpaSumber){
     var h = "";
-    h += '<header class="mast"><div class="mast-l">'
-      + '<div class="eyebrow">Dipantau oleh ' + esc(state.kontak.nama) + '</div>'
-      + '<h1>Kalender Beasiswa</h1>'
-      + '<p class="strap">Terupdate dan Terlengkap</p>'
-      + '<p class="sub">Tenggat pendaftaran beasiswa luar negeri untuk pelamar Indonesia. Klik tanggal untuk melihat syaratnya.</p>'
-      + '</div><div class="mast-r">'
-      + '<div class="stamp">Diperbarui <b>' + esc(fmt(state.updated,"hari")) + '</b></div>'
-      + '<div class="stamp">Hari ini <b class="mono">' + esc(fmt(TODAY,"hari")) + '</b></div>'
-      + '</div></header><div class="rule"></div>';
-
-    if (paling && palingN !== null && palingN <= 14) {
-      h += '<div class="alert"><div class="alert-k">' + (palingN <= 0 ? "Hari ini" : palingN + " hari lagi") + '</div>'
-        + '<div class="alert-t"><b>' + esc(paling.nama) + '</b> tutup ' + esc(fmt(paling.tutup, paling.presisi))
-        + (paling.jam ? ", pukul " + esc(paling.jam) : "") + '.</div></div>';
-    }
-
-    h += promoHtml();
-
-    h += '<div class="stats">'
-      + '<div class="stat"><div class="stat-n">' + buka.length + '</div><div class="stat-l">sedang dibuka</div></div>'
-      + '<div class="stat"><div class="stat-n">' + mendesak.length + '</div><div class="stat-l">tutup dalam 30 hari</div></div>'
-      + '<div class="stat"><div class="stat-n">' + nanti.length + '</div><div class="stat-l">menunggu dibuka</div></div>'
-      + '</div>';
-
-    if (canWrite) {
-      h += '<div class="ebar"><p>' + (editing
-          ? (dirty ? "Ada perubahan. Klik Salin data.json lalu tempel ke GitHub supaya publik melihatnya." : "Mode edit aktif. Hanya kamu yang melihat panel ini, karena alamatnya diakhiri #edit.")
-          : "Mode edit tersedia. Pengunjung biasa tidak melihat tombol ini.") + '</p>'
-        + '<button class="btn" data-act="toggle-edit">' + (editing ? "Selesai" : "Edit kalender") + '</button>'
-        + (editing ? '<button class="btn" data-act="add">+ Tambah beasiswa</button>' : "")
-        + (editing ? '<button class="btn" data-act="kontak">Kontak</button>' : "")
-        + (editing ? '<button class="btn pri" data-act="salin">Salin data.json</button>' : "")
-        + (editing ? '<button class="btn" data-act="unduh">Unduh</button>' : "")
-        + '</div>';
-    }
-    if (toast) h += '<div class="toast ' + esc(toast.kind) + '">' + esc(toast.text) + '</div>';
-    if (showJson) h += '<div class="jsonbox"><textarea id="jsonout" readonly spellcheck="false">'
-      + esc(JSON.stringify(state, null, 2)) + '</textarea></div>';
-    if (editing && formFor === "__new__") h += formHtml(null);
-    if (editing && formFor === "__kontak__") h += kontakHtml();
-
-    h += '<div class="views">'
-      + '<button class="vbtn" aria-pressed="' + (view === "kalender") + '" data-view="kalender">Kalender</button>'
-      + '<button class="vbtn" aria-pressed="' + (view === "daftar") + '" data-view="daftar">Daftar</button>'
-      + '<button class="vbtn" aria-pressed="' + (view === "peta") + '" data-view="peta">Peta</button>'
-      + '</div>';
-
-    h += toolsHtml();
-
-    var pilihan = tersaring();
-    h += view === "peta" ? petaHtml(pilihan)
-       : (view === "kalender" ? calendarHtml(eventMap(pilihan), pilihan) : daftarHtml(pilihan));
-    h += penawaranHtml();
-
-    var wa = state.kontak.wa ? String(state.kontak.wa).replace(/[^0-9]/g,"") : "";
-    h += '<footer class="foot"><div class="foot-l"><h2>' + esc(state.kontak.nama) + '</h2>'
-      + '<p>' + esc(state.kontak.catatan) + '</p></div><div class="contact">';
-    if (state.kontak.ig) h += '<div class="cline">Instagram <b>@' + esc(state.kontak.ig) + '</b></div>';
-    if (wa) {
-      var pesan = (state.penawaran && state.penawaran.wa_pesan) ? "?text=" + encodeURIComponent(state.penawaran.wa_pesan) : "";
-      h += '<div class="cline">WhatsApp <b>+' + esc(wa) + '</b></div>'
-        + '<a class="lnk" href="https://wa.me/' + esc(wa) + esc(pesan) + '" target="_blank" rel="noopener">Buka chat WhatsApp</a>';
-    } else if (canWrite) {
-      h += '<div class="cline" style="color:var(--urgent)">Nomor WhatsApp belum diisi. Klik Edit kalender lalu Kontak.</div>';
-    }
-    h += '</div></footer>';
-
-    h += '<p class="disc">Tanggal dan syarat bertanda <b>Perkiraan</b> belum diumumkan resmi untuk siklus ini dan disusun dari pola sebelumnya. '
-      + 'Daftar syarat di halaman ini adalah ringkasan, bukan salinan resmi. Selalu buka situs penyelenggara sebelum mengandalkan apa pun di sini. '
-      + 'Halaman ini bukan afiliasi resmi dari penyelenggara beasiswa mana pun.</p>';
-
-    app.innerHTML = h;
-
-    if (fokusCari){
-      var q = document.getElementById("q");
-      if (q){ q.focus(); try { q.setSelectionRange(caret, caret); } catch(e){} }
-      fokusCari = false;
-    }
-  }
-
-  /* catatan: JANGAN beri nama parameter ini "list" — di dalam loop grid ada
-     "var list" yang akan menimpanya karena var itu function-scoped. */
-  function calendarHtml(evs, daftar){
-    var first = new Date(Date.UTC(curY, curM, 1));
-    var startDow = (first.getUTCDay() + 6) % 7;
-    var dim = new Date(Date.UTC(curY, curM + 1, 0)).getUTCDate();
-    var total = Math.ceil((startDow + dim) / 7) * 7;
-
-    var h = '<div class="cal"><div class="calnav">'
-      + '<h2>' + BULAN[curM] + " " + curY + '</h2>'
-      + '<button class="nbtn" data-nav="-1" aria-label="Bulan sebelumnya">&#8249;</button>'
-      + '<button class="nbtn wide" data-nav="0">Hari ini</button>'
-      + '<button class="nbtn" data-nav="1" aria-label="Bulan berikutnya">&#8250;</button>'
-      + '</div><div class="dow">';
-    DOW.forEach(function(d){ h += "<span>" + d + "</span>"; });
-    h += '</div><div class="grid7">';
-
-    for (var i = 0; i < total; i++){
-      var dnum = i - startDow + 1;
-      if (dnum < 1 || dnum > dim) { h += '<div class="cell pad"></div>'; continue; }
-      var iso = curY + "-" + pad(curM + 1) + "-" + pad(dnum);
-      var list = evs[iso] || [];
-      var cls = "cell";
-      if (list.length) cls += " has";
-      if (iso === TODAY) cls += " today";
-      if (iso === selected) cls += " sel";
-      if (i % 7 >= 5) cls += " wk";
-
-      var inner = '<span class="dnum">' + dnum + "</span>", dots = "";
-      /* layar lebar: chip teks. layar HP: titik warna (lihat media query) */
-      list.slice(0, 3).forEach(function(e){
-        var u = e.tipe === "buka" ? "nanti" : urgensi(e.it);
-        inner += '<span class="ev ' + regionCls(e.it) + " u-" + u + (e.tipe === "buka" ? " buka" : "") + '">'
-          + esc((e.tipe === "buka" ? "Buka " : "") + e.it.nama) + "</span>";
-      });
-      list.slice(0, 4).forEach(function(e){
-        dots += '<span class="dotwrap ' + regionCls(e.it) + (e.tipe === "buka" ? " kosong" : "") + '"><span class="dot"></span></span>';
-      });
-      if (list.length > 3) inner += '<span class="ev lebih">+' + (list.length - 3) + " lagi</span>";
-      if (list.length > 4) dots += '<span class="lebihdot">+' + (list.length - 4) + "</span>";
-      if (dots) inner += '<span class="dots">' + dots + "</span>";
-
-      h += list.length
-        ? '<button class="' + cls + '" data-date="' + iso + '">' + inner + "</button>"
-        : '<div class="' + cls + '">' + inner + "</div>";
-    }
-    h += "</div>";
-
-    var mset = {};
-    Object.keys(evs).forEach(function(iso){ mset[iso.slice(0,7)] = (mset[iso.slice(0,7)] || 0) + evs[iso].length; });
-    var keys = Object.keys(mset).sort();
-    if (keys.length){
-      h += '<div class="months"><b>Lompat ke</b>';
-      keys.forEach(function(k){
-        var y = parseInt(k.slice(0,4),10), m = parseInt(k.slice(5,7),10) - 1;
-        h += '<button class="mjump" aria-pressed="' + (y === curY && m === curM) + '" data-jump="' + k + '">'
-          + BLN_PENDEK[m] + " " + y + " (" + mset[k] + ")</button>";
-      });
-      h += "</div>";
-    }
-
-    var hadir = {};
-    (daftar || state.items).forEach(function(it){ hadir[it.region || "lain"] = 1; });
-    var lg = "";
-    REGIONS.forEach(function(r){ if (hadir[r[0]]) lg += '<span class="lg r-' + r[0] + '"><i></i>' + esc(r[1]) + "</span>"; });
-    if (lg) h += '<div class="legend">' + lg
-      + '<span class="lg hponly"><i class="bulat"></i>tenggat tutup</span>'
-      + '<span class="lg hponly"><i class="bulat rongga"></i>pendaftaran buka</span>'
-      + "</div>";
-    h += "</div>";
-
-    var sel = evs[selected] || [];
-    h += '<section class="detail"><div class="dhead"><h3>' + esc(fmt(selected, "hari")) + "</h3>"
-      + "<span>" + (sel.length ? sel.length + " agenda pada tanggal ini" : "tidak ada agenda") + "</span></div>";
-    if (!sel.length) h += '<div class="empty">Klik tanggal yang bertanda di kalender untuk melihat syarat dan detailnya.</div>';
-    else {
-      h += '<div class="list">';
-      sel.forEach(function(e){
-        h += rowHtml(e.it, e.tipe);
-        if (editing && formFor === e.it.id) h += formHtml(e.it);
-      });
-      h += "</div>";
-    }
-    return h + "</section>";
-  }
-
-  function kosongHtml(){
-    return '<div class="empty">Tidak ada beasiswa yang cocok.'
-      + (cari ? " Coba kata kunci yang lebih pendek" : " Coba longgarkan filternya")
-      + ', atau <button class="btn sm" data-act="reset">hapus semua filter</button>.</div>';
-  }
-
-  function daftarHtml(shown){
-    var h = '<div class="list">';
-    if (!shown.length) h += kosongHtml();
-    else shown.forEach(function(it){
-      h += rowHtml(it, "tutup");
-      if (editing && formFor === it.id) h += formHtml(it);
-    });
-    return h + "</div>";
-  }
-
-  var REGIONS = [["uk","Inggris"],["eropa","Eropa"],["amerika","Amerika"],["oseania","Australia & NZ"],
-                 ["asiatimur","Asia Timur"],["asiatenggara","Asia Tenggara"],["turki","Timur Tengah & Asia Tengah"],["indonesia","Indonesia"]];
-  function regionCls(it){
-    var r = it.region || "lain";
-    for (var i = 0; i < REGIONS.length; i++) if (REGIONS[i][0] === r) return "r-" + r;
-    return "r-lain";
-  }
-
-  function promoHtml(){
-    var p = state.promo;
-    if (!p || !p.aktif) return "";
-    if (valid(p.sampai) && days(TODAY, p.sampai) < 0) return "";
-    if (valid(p.mulai) && days(TODAY, p.mulai) > 0) return "";
-    var sisa = valid(p.sampai) ? days(TODAY, p.sampai) : null;
-    return '<div class="promo"><b>' + esc(p.judul) + "</b><span>" + esc(p.teks) + "</span>"
-      + (sisa !== null ? '<span class="sisa">' + (sisa === 0 ? "berakhir hari ini" : "sisa " + sisa + " hari") + "</span>" : "")
-      + "</div>";
-  }
-
-  function penawaranHtml(){
-    var p = state.penawaran;
-    if (!p) return "";
-    var wa = String(state.kontak.wa || "").replace(/[^0-9]/g, "");
-    var link = wa ? "https://wa.me/" + wa + (p.wa_pesan ? "?text=" + encodeURIComponent(p.wa_pesan) : "") : "";
-    var judul = esc(p.judul).replace("IELTS 6.5+", "<em>IELTS 6.5+</em>");
-
-    var h = '<section class="sell"><div class="sell-top"><h2>' + judul + "</h2>";
-    if (p.sub) h += "<p>" + esc(p.sub) + "</p>";
-    if (p.poin && p.poin.length){
-      h += '<ul class="sell-poin">';
-      p.poin.forEach(function(x){ h += "<li>" + esc(x) + "</li>"; });
-      h += "</ul>";
-    }
-    if (p.demo) h += '<div><span class="demo">' + esc(p.demo) + "</span></div>";
-    h += "</div>";
-
-    if (p.paket && p.paket.length){
-      h += '<div class="paket">';
-      p.paket.forEach(function(k){
-        var w = ["teal","lime","ungu"].indexOf(k.warna) > -1 ? k.warna : "teal";
-        h += '<div class="pk ' + w + '"><div class="pk-h">' + esc(k.nama)
-          + (k.unggulan ? '<span class="best">Terlaris</span>' : "") + "</div>"
-          + '<div class="pk-harga"><b>' + esc(k.harga) + "</b>"
-          + (k.coret ? "<s>" + esc(k.coret) + "</s>" : "") + "</div>"
-          + '<div class="pk-per">' + esc(k.per) + "</div><ul>";
-        (k.fitur || []).forEach(function(f){ h += "<li>" + esc(f) + "</li>"; });
-        h += "</ul></div>";
-      });
-      h += "</div>";
-    }
-
-    h += '<div class="sell-cta"><div><p>Ada tenggat yang mepet di kalender atas? Kirim tanggal targetmu, nanti kubuatkan rencana belajarnya.</p>';
-    if (wa) h += '<div class="wa-num">WhatsApp <b>+' + esc(wa) + "</b></div>";
-    h += "</div>";
-    if (link) {
-      h += '<a class="wa" href="' + esc(link) + '" target="_blank" rel="noopener">'
-        + '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.06 24l1.68-6.16A11.87 11.87 0 010 11.93C0 5.35 5.35 0 11.93 0a11.86 11.86 0 018.44 3.5 11.82 11.82 0 013.49 8.44c0 6.57-5.35 11.92-11.93 11.92a11.9 11.9 0 01-5.7-1.45L.06 24zm6.6-3.8c1.68.99 3.28 1.58 5.27 1.58 5.46 0 9.92-4.44 9.92-9.9a9.9 9.9 0 00-16.9-7.01 9.82 9.82 0 00-2.9 7 9.83 9.83 0 001.52 5.27l-.99 3.6 3.7-.97zm11.2-5.56c-.07-.12-.27-.2-.56-.35-.3-.15-1.76-.86-2.03-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.18.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.88-.79-1.48-1.76-1.66-2.06-.17-.3-.02-.46.13-.6.14-.14.3-.36.45-.53.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.42.25-.69.25-1.29.18-1.41z"/></svg>'
-        + "Hubungi lewat WhatsApp</a>";
-    }
-    h += "</div></section>";
+    (it.jenjang || []).forEach(function(j){ h += '<span class="tag">' + esc(j) + "</span>"; });
+    if (it.tipe === "penuh") h += '<span class="tag pc">Penuh</span>';
+    else if (it.tipe === "parsial") h += '<span class="tag pl">Parsial</span>';
+    if (!tanpaSumber && SUMBER[it.sumber]) h += '<span class="tag">' + SUMBER[it.sumber] + "</span>";
     return h;
   }
-
-  /* ---------- peta ---------- */
-  var KOORD = {
-    "Inggris":[54.0,-2.0], "Jerman":[51.0,10.5], "Belanda":[52.2,5.3], "Hungaria":[47.2,19.5],
-    "Swedia":[60.0,15.0], "Prancis":[46.5,2.5], "Italia":[42.8,12.5],
-    "Spanyol":[40.2,-3.7], "Irlandia":[53.3,-8.0], "Norwegia":[61.0,9.0], "Finlandia":[62.0,26.0],
-    "Denmark":[56.0,10.0], "Austria":[47.6,14.1], "Swiss":[46.8,8.2], "Belgia":[50.6,4.6],
-    "Polandia":[52.0,19.4], "Ceko":[49.8,15.5], "Rusia":[58.0,45.0], "Turki":[39.0,35.0],
-    "Latvia":[56.9,24.6], "Serbia":[44.0,21.0], "Lebanon":[33.9,35.5], "Mesir":[26.8,30.8], "Kazakhstan":[48.0,68.0], "Romania":[45.9,25.0], "Azerbaijan":[40.4,47.6], "Yunani":[39.1,22.0],
-    "Portugal":[39.5,-8.0], "Estonia":[58.6,25.0], "Lituania":[55.2,23.9], "Slovakia":[48.7,19.5],
-    "Amerika Serikat":[39.5,-98.5], "Amerika Serikat / Inggris":[39.5,-98.5], "Kanada":[56.0,-106.0],
-    "Australia":[-25.0,134.0], "Selandia Baru":[-41.0,174.0],
-    "Jepang":[36.5,138.0], "Korea Selatan":[36.5,127.8], "Taiwan":[23.7,121.0],
-    "China":[35.0,104.0], "Tiongkok":[35.0,104.0], "Hong Kong":[22.3,114.2],
-    "Brunei":[4.5,114.7], "Singapura":[1.35,103.8], "Malaysia":[4.2,102.0], "Thailand":[15.0,101.0],
-    "India":[22.0,79.0], "Arab Saudi":[24.0,45.0], "Uni Emirat Arab":[24.0,54.0], "Qatar":[25.3,51.2],
-    "Dalam & luar negeri":[-2.5,118.0], "Indonesia":[-2.5,118.0]
-  };
-  /* Daratan: Natural Earth 110m (domain publik), diproyeksikan equirectangular ke bingkai di bawah. */
-  var LAND = "M210.3 127.7L208.7 127.8L208.7 127.2L208.9 126.6L209.6 126.9L210.5 127.1L210.3 127.7ZM285.4 118.8L286.4 119.1L286.9 119.0L287.7 118.8L288.3 118.9L288.4 120.1L287.9 121.2L286.9 121.6L286.0 121.5L285.4 120.7L285.3 120.0L284.7 119.2L285.4 118.8ZM313.0 118.9L314.0 118.9L314.2 119.8L313.2 121.0L312.7 121.4L311.5 122.2L311.2 122.9L310.6 123.9L309.8 124.4L308.4 124.6L307.8 124.3L306.7 124.2L307.0 123.1L308.3 122.1L308.9 121.9L309.7 121.6L310.5 121.0L311.1 120.5L311.6 119.8L312.1 119.0L312.8 118.5ZM314.6 114.2L315.3 115.2L315.4 114.5L316.0 115.6L316.8 115.9L317.4 116.0L318.0 115.6L318.5 115.7L318.3 116.6L318.0 117.2L317.2 117.1L317.0 117.9L316.5 118.6L316.0 119.3L315.2 119.7L314.7 119.3L315.2 118.5L314.9 117.9L313.8 117.5L314.6 116.8L314.7 116.0L314.7 115.4L314.3 114.7L313.8 114.1L313.1 113.2L312.6 112.5L313.6 113.0L314.3 113.3L314.6 114.2ZM307.1 100.2L306.2 100.1L305.5 99.7L304.8 99.1L304.2 98.4L305.0 98.5L305.8 99.1L306.6 99.7L307.1 100.2ZM-40.0 94.6L319.4 94.8L318.7 95.0L319.1 94.4L-40.0 94.1ZM190.1 91.6L190.2 92.8L190.4 93.7L189.9 93.4L189.9 94.5L189.5 95.1L189.4 96.0L189.0 97.1L188.5 98.5L187.9 100.4L187.5 101.8L187.1 102.9L186.3 103.2L185.4 103.6L184.8 103.3L184.0 103.0L183.8 102.5L183.7 101.6L183.3 100.8L183.3 100.1L183.4 99.3L183.9 98.8L184.4 98.1L184.5 97.4L184.0 96.3L184.0 95.4L184.3 94.9L184.4 94.2L185.5 94.0L186.3 93.8L186.9 93.2L187.7 92.6L188.0 92.1L188.8 91.1L188.9 90.5L189.5 90.5L190.1 91.6ZM283.6 91.8L283.9 92.5L284.6 92.2L285.4 93.0L285.5 94.3L285.9 94.9L286.2 95.8L286.1 96.3L286.4 97.0L287.5 97.5L288.2 98.0L288.8 98.4L289.3 99.3L289.7 100.3L290.5 100.6L290.9 101.5L291.6 102.1L292.9 103.3L293.1 104.1L293.2 104.6L293.1 105.3L293.6 106.1L293.5 107.0L293.1 108.4L293.1 108.9L292.9 109.6L292.4 110.6L291.7 111.0L291.3 111.8L290.7 113.2L290.1 114.4L289.9 115.1L289.4 115.8L288.3 115.8L287.4 116.2L286.3 117.0L285.5 116.6L284.9 116.4L285.0 115.9L284.5 116.1L283.6 116.8L282.7 116.5L282.2 116.4L281.6 116.3L280.6 116.0L280.0 115.4L279.8 114.6L279.6 114.1L278.1 113.6L278.2 112.4L277.7 113.1L276.8 113.3L277.4 112.7L277.5 112.1L277.8 110.9L277.0 111.8L276.4 112.1L276.0 112.9L275.2 112.5L275.2 111.9L274.6 111.2L274.1 110.8L273.0 110.0L272.3 110.0L271.3 109.5L269.5 109.6L268.2 109.9L267.1 110.3L266.1 110.2L265.1 110.7L264.2 111.0L264.0 111.5L262.8 111.9L262.2 112.0L261.3 111.8L260.6 111.9L259.9 112.0L259.3 112.5L258.5 112.7L257.3 113.0L256.6 113.0L255.6 112.4L255.0 112.2L255.0 111.6L255.7 111.3L255.8 110.2L255.7 109.6L255.2 108.6L255.0 108.0L255.0 107.5L254.6 106.8L254.2 106.1L254.0 105.3L253.5 104.5L253.4 103.6L254.2 104.3L254.2 103.8L253.7 103.0L253.4 102.4L253.5 101.8L253.8 101.1L253.7 100.5L254.1 99.8L254.2 100.5L254.6 99.8L255.5 99.5L256.7 98.7L257.4 98.7L258.2 98.4L258.8 98.3L259.8 98.0L260.9 97.7L261.4 97.2L261.7 96.7L262.2 96.2L262.3 95.3L263.0 94.4L263.4 95.3L263.5 94.6L264.3 94.3L264.4 93.6L264.9 93.1L265.7 92.5L266.6 92.0L267.8 92.3L268.4 92.9L269.0 92.9L269.6 93.0L269.4 92.4L269.9 91.6L270.2 91.1L270.6 90.5L271.2 90.2L271.7 90.3L272.6 90.1L272.6 89.6L271.8 89.3L272.4 89.1L273.0 89.4L273.6 89.8L274.4 90.0L275.3 90.2L275.9 90.0L276.5 89.9L276.7 90.9L276.0 91.3L275.8 92.2L275.5 93.0L276.3 93.6L277.1 93.9L277.6 94.2L278.3 94.8L279.1 95.1L280.2 95.7L280.9 95.4L281.1 94.8L281.4 93.8L281.7 93.0L281.6 92.3L281.5 91.7L281.7 90.9L281.7 90.4L281.9 89.9L282.1 89.3L282.5 88.7L282.9 89.8L283.2 90.3L283.5 90.8L283.6 91.4ZM260.7 88.2L259.0 87.6L259.9 87.4L260.4 87.7L260.7 88.2ZM264.4 88.1L263.6 88.4L264.0 87.3L265.0 86.9L265.9 86.4L266.6 86.4L267.3 86.4L265.9 87.1L265.1 87.4L264.4 88.1ZM257.9 86.1L258.9 86.3L258.0 86.9L257.3 87.0L256.7 87.0L257.1 86.5L257.6 86.4ZM262.9 86.1L262.8 86.7L261.3 86.9L259.9 86.8L260.7 86.2L261.3 86.5L262.0 86.5L262.9 86.1ZM248.6 84.8L250.5 84.9L252.6 84.9L253.0 85.6L254.5 85.8L255.7 86.4L254.6 86.8L253.5 86.3L252.6 86.4L251.5 86.3L250.6 86.1L249.4 85.7L248.7 85.6L246.5 85.4L245.4 84.9L246.1 83.9L247.3 84.0L248.1 84.3L248.6 84.8ZM295.9 84.8L295.2 84.5L294.7 83.9L294.5 83.1L295.1 83.6L295.5 84.2L295.9 84.8ZM292.0 83.5L291.5 83.6L290.8 84.1L290.2 84.3L289.7 84.3L288.9 84.0L288.3 83.7L289.3 83.6L289.8 83.5L290.1 83.0L290.2 83.5L290.8 83.5L291.6 82.8L291.5 82.2L292.1 82.1L292.3 82.9L292.0 83.5ZM270.5 81.1L270.8 81.9L270.0 81.4L269.2 81.4L268.6 81.4L267.9 81.4L268.1 80.8L269.4 80.8L270.5 81.1ZM293.1 82.5L292.6 82.2L292.0 81.5L291.4 81.0L290.7 80.7L291.5 80.8L292.2 81.2L293.0 82.0L293.1 82.5ZM274.1 79.2L274.4 80.8L275.5 81.4L276.3 80.3L277.4 79.7L278.3 79.7L279.2 80.1L279.9 80.4L281.0 80.6L282.7 81.3L284.6 81.9L285.3 82.4L285.8 82.9L286.0 83.5L287.6 84.1L287.9 84.6L287.0 84.7L287.2 85.4L288.1 86.0L288.7 87.1L289.3 87.1L290.0 87.7L290.8 88.3L290.0 88.7L288.9 88.3L287.9 88.1L287.1 87.5L286.6 86.9L286.0 86.1L284.7 85.6L283.9 85.9L283.3 86.2L283.4 87.0L282.6 87.3L282.1 87.2L281.0 87.1L280.1 86.3L279.1 86.1L277.6 86.4L278.0 85.6L278.7 85.3L278.4 84.2L277.9 83.4L276.0 82.5L275.2 82.5L273.7 81.5L273.0 82.1L272.8 81.3L272.0 80.8L273.1 80.5L273.8 80.5L272.2 80.2L271.8 79.6L270.9 79.4L271.9 78.7L272.4 78.4L274.0 78.8ZM265.2 76.6L264.4 77.6L263.7 77.8L262.7 77.6L261.1 77.6L260.2 77.8L260.0 78.5L260.9 79.4L261.5 79.0L263.3 78.6L262.8 78.9L262.4 79.5L261.5 79.9L262.5 81.2L263.2 82.7L263.2 83.3L262.6 83.6L262.7 82.5L261.7 82.9L261.6 82.2L260.9 81.6L261.0 80.6L260.3 80.9L260.4 82.1L260.4 83.5L259.8 83.7L259.7 82.5L259.5 81.5L258.8 80.8L259.2 80.1L259.3 79.4L259.8 77.8L260.9 76.7L261.7 77.0L262.9 77.1L264.1 77.1L265.1 76.4ZM268.7 76.9L268.6 77.7L268.1 77.6L268.0 78.3L268.4 78.8L267.7 78.3L267.4 77.0L267.6 76.2L268.6 76.5ZM245.8 83.9L244.7 83.9L243.9 83.0L242.6 82.2L242.2 81.6L241.4 80.8L240.9 80.1L240.1 78.7L239.3 77.8L239.0 77.0L238.6 76.2L237.7 75.5L237.2 74.7L236.4 74.1L235.4 73.0L235.3 72.5L235.9 72.6L237.5 72.8L238.4 73.7L239.1 74.4L239.7 74.8L240.6 75.9L241.7 75.9L242.5 76.6L243.1 77.4L243.8 77.9L243.4 78.7L244.0 79.1L244.5 79.8L244.9 80.3L245.6 80.4L246.1 81.1L245.9 82.3L245.8 83.9ZM257.9 76.2L259.0 77.1L257.8 77.2L257.5 77.9L257.5 78.8L256.6 79.5L256.5 80.5L256.1 82.0L254.9 82.1L254.5 81.5L253.8 81.4L253.3 81.1L252.1 81.5L251.0 81.0L250.2 80.9L250.1 79.6L249.1 78.5L249.0 77.6L249.1 76.7L249.7 76.0L250.4 76.3L251.2 76.1L251.4 75.3L253.0 74.9L253.7 74.1L254.2 73.5L255.5 72.6L256.2 71.9L256.7 71.1L257.6 71.6L258.3 72.3L259.2 72.6L258.4 73.0L257.9 73.9L257.3 74.8L258.0 75.7ZM266.4 69.6L266.5 70.2L266.5 70.8L266.2 71.7L265.8 70.7L265.4 71.2L265.7 72.0L264.2 71.8L263.9 71.1L263.6 70.2L262.8 70.5L262.1 71.1L262.3 70.0L262.9 69.7L263.5 69.3L264.6 69.5L265.5 69.0L265.4 68.2L266.2 68.7L266.3 69.2ZM221.2 71.8L220.3 72.0L219.9 71.2L219.7 69.8L220.1 68.2L220.8 68.7L221.3 69.4L221.8 70.5L221.6 71.5ZM264.0 67.7L263.3 68.7L262.4 68.3L262.8 67.7L262.9 67.1L263.5 67.1L263.3 67.7L264.1 66.8L264.0 67.7ZM258.5 68.7L257.2 69.6L257.7 68.9L258.4 68.3L259.0 67.6L259.5 66.6L259.7 67.4L259.0 68.0L258.5 68.7ZM265.5 65.8L265.8 67.0L265.0 66.7L265.3 67.6L264.8 67.2L264.3 66.5L264.9 66.6L264.3 65.4L265.2 65.5ZM261.3 59.5L261.9 59.8L262.5 60.9L262.3 61.7L261.7 62.1L261.5 62.9L261.7 63.7L262.3 63.8L264.0 64.2L263.9 64.8L264.1 65.5L263.3 65.0L262.9 64.4L262.0 64.2L261.1 64.4L260.7 63.7L260.1 63.0L259.9 61.6L260.4 60.4L260.7 59.5L261.3 59.5ZM74.4 59.8L73.4 60.0L72.8 60.1L72.9 59.5L73.7 59.5L74.2 59.6ZM63.1 60.1L62.2 60.1L61.7 59.8L62.2 59.5L63.1 59.6L63.6 59.8L63.1 60.1ZM67.4 58.1L68.3 58.3L69.2 58.1L69.8 58.4L70.8 58.7L71.7 59.4L70.8 59.6L70.0 59.6L69.5 59.8L68.6 60.4L67.6 59.8L66.5 59.8L65.5 59.7L66.6 59.5L67.3 59.6L67.2 58.9L66.6 58.4L67.4 58.1ZM250.3 59.3L249.5 59.8L248.7 59.5L248.6 58.6L250.2 57.9L250.8 57.9L250.6 58.7L250.3 59.3ZM60.3 55.2L61.7 55.5L62.9 56.3L63.5 56.8L64.4 57.0L65.1 57.3L65.8 57.7L65.0 58.1L64.4 58.1L63.7 58.0L62.2 58.1L62.9 57.6L61.9 57.3L61.3 56.4L60.7 56.4L59.8 56.2L58.2 55.8L57.2 55.3L56.5 55.8L55.9 56.1L55.0 56.1L55.6 55.8L56.2 55.2L56.7 55.0L57.5 54.9L58.6 54.9L59.4 54.9L60.3 55.2ZM261.2 55.2L260.7 56.0L260.2 55.2L260.1 54.4L260.7 53.5L261.5 52.7L261.8 53.6L261.2 55.2ZM274.6 43.9L274.2 44.8L273.3 44.7L273.0 45.3L272.4 45.0L272.9 43.9L273.5 44.1L274.6 43.9ZM174.6 42.3L173.9 42.8L173.0 43.4L172.3 42.9L172.8 42.9L173.7 42.6L174.6 42.3ZM163.7 42.3L164.2 42.6L165.0 42.6L165.8 42.6L166.3 42.7L164.7 43.1L163.5 42.7ZM155.5 39.8L155.2 40.6L155.1 41.4L154.3 41.0L153.8 40.9L152.4 40.4L152.6 39.9L153.7 40.0L154.8 39.9L155.5 39.8ZM149.2 36.8L149.8 37.5L149.7 38.8L148.8 39.1L148.4 37.6L148.2 37.0L148.7 37.1L149.2 36.8ZM281.0 40.9L280.6 41.7L280.8 42.2L280.3 42.9L279.0 43.3L277.2 43.4L275.8 44.5L275.1 44.2L275.1 43.4L273.3 43.6L272.2 44.1L271.0 44.1L272.0 44.9L271.3 46.5L270.7 47.0L270.4 45.7L269.8 45.4L269.4 44.7L270.4 44.4L270.9 43.8L271.9 43.2L272.6 42.6L274.6 42.3L275.7 42.5L276.7 40.7L277.4 41.2L278.9 40.2L279.4 39.8L280.1 38.6L279.9 37.4L280.3 36.8L281.4 36.6L281.9 38.0L281.9 38.8L281.0 39.8L281.0 40.9ZM149.6 35.8L149.2 36.6L148.5 35.7L149.4 35.0L149.6 35.8ZM283.9 33.8L284.6 34.0L285.3 33.6L285.5 34.7L284.1 35.0L283.2 36.0L281.6 35.3L281.1 36.4L280.0 36.4L279.8 35.4L280.3 34.7L281.4 34.6L281.7 33.2L282.0 32.4L283.1 33.5L283.9 33.8ZM76.3 31.5L77.1 31.6L78.0 31.6L77.1 32.0L75.9 31.6L76.0 31.0ZM78.2 28.9L76.4 28.6L75.5 28.1L77.1 28.3L78.2 28.7ZM16.5 29.5L16.0 29.6L14.3 29.2L13.2 28.5L11.9 28.0L11.6 27.5L12.7 27.4L13.3 27.6L14.2 27.7L15.1 28.5L16.1 28.9L16.5 29.5ZM83.9 27.3L83.2 28.2L83.9 27.9L84.5 28.1L85.1 28.7L86.5 28.8L86.2 29.5L86.9 29.3L87.0 29.8L87.4 30.5L86.9 31.3L85.8 31.2L86.0 30.4L84.6 31.1L84.0 31.1L84.7 30.6L83.7 30.4L82.7 30.4L80.7 30.4L81.2 29.7L81.6 28.9L82.6 27.3L83.3 26.7L84.1 26.4L83.9 27.3ZM7.3 24.0L8.3 23.9L7.9 25.0L8.8 25.8L7.8 25.4L6.9 24.6L6.8 23.8ZM283.6 27.3L284.7 29.0L283.2 28.7L282.6 30.1L283.5 31.2L283.5 31.9L282.7 31.3L282.1 32.0L281.9 31.2L282.0 30.2L281.9 29.1L282.1 28.4L282.2 27.0L281.6 26.1L281.7 24.7L282.6 24.2L282.7 23.6L282.9 24.3L283.3 25.3L283.2 26.2L283.6 27.3ZM133.2 25.7L131.4 26.3L130.0 26.2L130.8 25.1L130.3 24.1L131.7 23.3L132.4 22.9L133.3 22.8L134.3 23.4L133.8 24.1L134.0 24.8L133.2 25.7ZM152.7 22.4L152.1 23.2L151.0 22.6L152.4 21.9L152.7 22.4ZM-13.0 20.9L-14.0 21.3L-14.5 21.0L-13.8 20.2L-13.2 20.0L-12.6 20.1L-13.0 20.9ZM137.0 19.4L135.9 20.4L136.9 20.3L138.0 20.3L137.8 21.1L136.9 22.0L137.9 22.1L138.9 23.4L139.6 23.5L140.2 24.7L141.7 25.3L141.6 25.9L141.0 26.2L141.4 26.7L140.5 27.2L139.2 27.2L137.5 27.5L136.4 27.8L135.5 27.7L134.8 28.0L134.2 27.8L135.7 26.8L136.6 26.6L135.0 26.4L135.8 25.7L135.2 25.2L135.4 24.5L136.9 24.6L137.1 24.0L136.4 23.4L135.2 23.2L135.3 22.5L134.4 22.7L134.4 21.7L133.8 21.2L134.2 20.2L135.0 19.4L135.8 19.4L137.0 19.4ZM-25.6 18.1L-26.2 18.2L-26.8 18.1L-27.5 17.8L-26.5 17.6L-25.7 17.7ZM58.1 15.3L56.9 15.8L56.2 15.8L56.8 15.1L58.1 15.1ZM-31.7 14.2L-31.1 14.4L-30.5 14.3L-29.7 14.6L-28.7 14.7L-29.5 15.0L-30.3 14.8L-31.6 14.7ZM54.8 12.3L55.5 12.6L56.1 12.9L57.2 13.2L58.4 13.5L59.2 13.9L59.9 14.3L59.0 14.6L57.5 14.3L56.9 13.9L55.9 14.4L54.5 14.9L54.1 14.4L52.8 14.5L53.6 14.0L53.8 13.2L54.1 12.3L54.8 12.3ZM125.5 11.5L125.3 12.2L126.4 12.9L125.1 13.6L122.2 14.3L121.3 14.5L120.0 14.4L117.2 14.0L118.2 13.6L116.0 13.1L117.8 12.9L115.7 12.4L116.3 11.7L117.9 11.6L119.4 12.3L120.9 11.7L122.2 12.0L123.8 11.5L125.5 11.5ZM64.1 10.9L63.0 10.9L63.2 9.9L64.1 9.7L64.9 10.0L64.8 10.6L64.1 10.9ZM-40.0 9.0L-37.5 9.8L-34.9 10.8L-35.0 11.4L-34.3 11.7L-34.6 10.9L-31.9 11.1L-29.9 12.0L-30.9 12.5L-32.5 12.6L-32.6 13.5L-33.9 13.7L-34.7 13.4L-36.0 13.1L-37.2 12.5L-38.4 12.6L-38.9 12.3L-39.9 12.1L-40.0 13.0L320.0 13.0L318.7 13.5L317.4 13.4L318.3 13.9L318.9 14.7L319.5 15.4L317.4 15.5L314.6 16.2L313.7 16.3L312.1 17.1L310.7 17.7L308.9 17.4L306.3 18.2L304.9 18.3L303.5 18.1L303.2 18.8L302.0 19.8L303.2 20.4L303.1 21.8L302.1 21.9L301.7 22.7L300.4 23.7L300.0 24.8L298.5 25.0L298.2 26.1L296.8 27.0L296.4 26.3L296.0 24.8L295.4 22.6L295.9 21.2L296.8 20.6L298.4 19.9L300.1 18.7L301.9 17.7L303.7 16.9L304.5 15.4L303.3 15.5L302.7 16.4L300.1 17.5L299.3 16.2L296.7 16.6L294.2 18.2L295.0 18.9L292.8 19.1L291.3 19.2L291.3 18.5L289.8 18.3L288.5 18.8L285.5 18.7L282.2 19.0L279.0 20.9L275.1 23.3L276.7 23.4L277.2 24.0L278.2 24.2L278.8 23.7L279.9 23.8L281.3 24.9L281.4 25.8L280.6 26.8L280.5 28.0L280.1 29.6L278.6 31.0L278.2 31.7L276.9 32.9L275.5 34.0L274.9 34.6L273.5 35.2L272.9 35.2L272.3 34.7L270.9 35.4L270.4 35.7L269.7 36.4L269.7 37.1L269.2 37.3L268.6 37.8L268.0 38.0L267.5 38.7L268.4 39.4L269.2 40.6L269.5 41.2L269.5 42.4L269.1 42.9L268.2 43.1L267.4 43.5L266.5 43.6L266.4 43.1L266.6 42.3L266.1 41.3L266.9 41.1L266.2 40.3L265.6 40.2L265.0 40.1L265.0 39.5L265.4 38.6L264.7 38.3L262.9 38.4L262.1 38.8L261.1 39.1L261.6 38.6L262.2 37.6L261.6 37.1L260.8 37.4L259.6 38.1L259.0 38.7L258.0 38.8L257.5 39.3L258.1 39.9L258.9 40.1L259.7 40.8L260.8 40.1L261.7 40.5L262.4 40.5L262.5 41.1L261.1 41.3L260.6 41.9L259.7 42.4L259.2 43.1L260.2 43.6L260.6 44.6L261.2 45.5L261.9 46.3L261.9 47.1L261.3 47.3L261.5 47.9L262.1 48.2L261.9 49.0L261.7 49.8L261.1 49.9L260.4 50.9L259.6 52.3L258.7 53.5L257.3 54.4L255.9 55.2L254.8 55.3L254.2 55.8L253.2 55.9L251.8 56.4L250.8 56.6L250.4 57.7L249.9 57.7L249.6 57.0L248.5 56.3L246.7 57.3L245.9 58.2L245.7 58.9L246.4 60.0L247.4 61.3L248.3 61.9L248.9 62.7L249.3 64.6L249.2 66.3L248.4 67.0L247.2 67.6L246.4 68.5L245.2 69.4L244.8 68.8L245.1 68.1L244.3 67.5L243.5 67.4L243.1 66.8L242.6 65.8L241.7 65.4L240.8 65.4L241.0 64.6L240.1 64.6L240.0 65.7L239.5 67.2L239.2 68.0L239.2 68.8L239.9 68.8L240.3 69.7L240.5 70.6L241.0 71.1L241.6 71.3L242.1 71.8L243.0 72.5L243.4 73.1L243.4 73.8L243.4 74.6L243.5 75.2L244.2 76.4L243.5 76.8L242.6 76.0L241.4 75.2L241.3 74.7L240.7 74.1L240.6 73.2L240.2 72.7L240.3 72.0L239.7 71.2L239.0 70.1L238.3 70.2L238.1 69.7L238.3 69.0L238.6 68.1L238.5 67.3L238.8 66.6L238.4 66.0L238.5 64.9L238.1 64.4L237.8 63.2L237.6 61.9L237.2 61.1L236.5 61.6L235.4 62.3L234.8 62.2L234.2 62.0L234.5 60.7L234.3 59.8L233.5 58.6L232.4 57.3L232.1 56.8L232.0 56.3L231.4 55.2L230.5 55.2L230.3 56.2L229.7 56.1L229.0 55.9L228.2 56.3L227.0 56.5L227.0 57.3L226.5 57.8L225.1 58.5L223.9 59.7L223.2 60.3L222.2 61.0L221.7 61.7L220.8 62.0L220.0 62.9L220.2 64.2L220.3 65.0L219.9 65.9L219.9 67.6L219.3 67.7L218.9 68.5L218.3 69.1L217.9 69.7L216.6 69.1L216.1 67.7L215.7 66.7L214.9 65.3L214.6 64.0L214.4 63.4L213.5 62.0L213.1 60.1L212.8 58.8L212.8 57.6L212.6 56.6L211.2 57.2L210.5 57.1L209.2 55.9L209.3 55.2L208.2 54.3L207.4 54.1L207.1 53.3L206.4 52.6L204.5 52.8L202.9 52.8L201.5 52.9L199.6 52.6L198.5 52.4L197.4 52.3L197.0 51.0L195.7 51.0L194.7 51.5L193.5 51.2L192.5 50.4L191.5 50.1L190.9 49.2L190.1 47.9L189.6 48.0L188.9 47.7L188.0 48.0L188.1 48.7L188.4 49.4L188.8 50.3L189.5 50.9L190.2 51.3L190.1 52.1L190.5 52.7L190.8 53.2L190.7 52.5L191.0 52.0L191.6 52.2L191.6 52.8L191.4 53.4L191.8 54.0L192.6 53.8L193.4 53.8L194.0 53.9L194.7 53.2L195.4 52.6L196.1 51.9L196.4 53.1L196.8 53.8L197.4 54.1L198.1 54.3L198.7 54.4L199.2 55.0L199.8 55.5L199.4 56.3L198.9 56.9L198.5 57.6L197.8 57.8L197.7 58.3L197.8 58.9L197.2 59.1L196.6 59.4L196.3 60.1L195.7 60.1L195.3 60.8L194.2 61.0L193.6 61.3L192.4 61.6L192.2 62.4L191.2 62.8L189.6 63.3L188.7 64.0L187.9 64.0L187.4 64.4L186.7 64.6L185.9 64.7L185.1 65.0L184.5 65.3L183.5 65.4L183.2 64.8L183.3 64.2L182.9 63.2L182.7 62.3L182.8 61.7L182.3 60.9L181.8 60.2L181.2 59.3L180.9 58.5L180.2 57.8L179.1 56.7L179.0 56.0L179.1 55.4L178.5 54.3L177.5 53.7L177.2 53.1L176.9 52.4L176.3 51.4L175.6 50.6L175.1 49.9L174.6 49.9L174.8 49.4L175.0 48.6L174.4 49.7L174.2 50.2L173.6 50.0L172.4 48.1L172.7 49.3L173.3 50.3L174.1 51.9L174.5 52.4L174.8 53.0L175.7 54.1L175.5 54.9L176.7 55.8L177.2 57.0L177.1 58.2L177.5 59.4L178.4 60.0L179.0 61.2L179.3 62.1L179.8 62.6L181.2 63.5L181.7 64.1L182.3 64.7L183.1 65.3L183.3 66.0L182.7 66.3L183.5 66.7L184.1 67.6L185.6 67.3L186.6 67.2L187.5 66.9L188.4 66.6L188.9 66.6L189.7 66.4L190.3 66.3L191.1 66.0L191.0 66.8L191.0 67.4L190.6 68.8L190.1 69.9L189.5 71.2L188.6 72.7L187.7 73.8L186.6 75.1L185.6 76.0L184.1 76.9L183.1 77.7L182.0 78.9L181.8 79.4L180.9 80.1L180.3 80.6L180.1 81.3L179.6 82.3L178.7 83.9L178.8 84.5L179.4 84.8L179.2 85.7L179.2 86.5L179.5 87.1L180.0 88.1L180.5 88.8L180.4 89.8L180.6 90.6L180.6 92.2L180.5 93.4L180.1 94.1L179.5 94.7L178.5 95.1L177.4 95.6L176.3 96.7L175.2 97.6L174.7 98.5L175.2 99.3L175.4 99.8L175.5 101.1L175.6 101.7L175.0 102.5L174.2 102.8L173.0 103.4L172.7 104.1L172.8 104.7L172.6 105.5L172.5 106.3L171.5 107.3L170.9 107.9L170.6 108.4L170.1 109.1L168.9 110.2L168.2 110.8L167.5 111.2L166.4 111.6L165.9 111.7L165.2 111.8L163.6 111.8L163.0 111.9L161.5 112.3L160.7 112.4L160.1 112.8L159.2 112.5L158.4 112.0L158.3 111.3L157.9 110.6L158.2 109.7L157.6 108.7L157.1 107.9L156.3 106.6L155.6 105.8L155.2 105.1L155.0 104.1L154.7 103.4L154.4 101.9L154.4 100.7L154.3 100.1L153.4 98.9L152.8 97.7L152.6 97.0L151.8 96.1L151.7 95.3L151.6 94.7L151.8 93.8L152.1 92.9L152.5 91.5L153.3 90.5L153.7 89.3L153.7 88.7L153.1 87.8L152.9 87.2L153.2 86.6L152.9 85.6L152.7 84.9L152.2 84.3L152.2 83.8L151.9 83.0L151.1 82.0L150.1 81.0L149.4 80.1L148.8 79.1L149.0 78.5L149.3 77.7L149.5 77.0L149.6 75.7L149.8 74.9L149.4 74.3L148.7 73.6L147.5 73.6L146.7 73.8L145.9 73.7L145.4 73.1L145.0 72.4L144.3 71.7L143.6 71.7L142.7 71.7L141.9 71.9L141.1 72.1L139.5 72.7L138.9 73.0L138.0 73.3L137.1 73.0L136.0 72.8L135.4 72.8L134.2 73.0L133.5 73.3L132.5 73.7L131.0 73.2L130.1 72.4L129.2 71.9L128.6 71.2L127.6 70.7L127.1 70.2L126.8 69.1L126.3 68.5L125.7 68.0L125.3 67.3L124.3 66.5L123.7 66.2L123.3 65.6L123.2 64.8L122.9 63.6L122.8 63.1L123.3 62.4L123.5 61.9L123.4 61.3L123.9 59.9L123.7 58.9L123.7 57.9L122.9 57.0L123.0 56.1L123.7 55.3L124.0 54.3L124.6 53.6L125.2 52.9L125.2 52.4L125.6 51.7L126.2 51.4L126.9 50.4L127.4 50.0L128.3 49.9L129.1 49.2L129.6 48.9L130.4 48.1L130.2 46.8L130.6 46.0L130.7 45.4L131.3 44.8L132.3 44.3L133.1 43.9L133.8 42.9L134.1 42.2L134.8 42.2L135.4 42.7L136.4 42.6L137.4 42.8L138.8 42.3L139.9 42.1L140.5 41.7L141.5 41.4L143.2 41.2L144.8 41.1L145.3 41.3L146.3 40.9L147.3 40.9L148.4 41.1L149.5 40.6L150.2 40.8L150.2 41.3L151.0 40.9L150.6 41.6L150.9 42.3L150.8 43.2L150.2 43.7L150.3 44.2L150.9 44.2L151.5 44.9L152.7 45.2L153.9 45.3L155.2 45.7L155.7 46.6L156.6 46.8L158.0 47.2L159.1 47.7L160.1 47.0L159.8 46.2L160.9 45.3L161.5 45.2L162.9 45.4L163.6 45.8L164.9 46.1L166.5 46.4L167.5 46.7L168.4 47.0L169.7 46.8L171.0 46.4L171.7 46.6L172.2 46.7L173.0 47.0L173.8 47.0L174.6 46.5L174.8 45.9L175.0 45.2L175.5 44.1L176.0 43.4L175.9 42.6L175.8 41.7L174.7 41.2L174.0 41.8L172.5 41.9L171.7 41.4L170.6 41.3L169.7 41.9L168.7 41.3L167.6 41.3L167.0 40.3L166.3 39.8L166.8 39.0L166.2 38.5L167.3 37.6L168.8 37.5L169.2 36.8L171.1 36.9L172.3 36.3L173.5 36.0L175.2 36.0L176.9 36.7L178.3 37.1L179.5 36.9L180.4 37.0L181.6 36.5L181.5 35.4L180.9 35.0L180.3 34.9L178.7 33.7L177.5 33.3L176.7 32.8L177.4 32.6L178.2 31.8L177.7 31.4L179.1 31.0L178.2 30.9L177.4 31.0L176.8 31.3L175.8 31.4L175.0 31.7L175.0 32.3L176.5 32.5L175.2 33.1L173.9 33.6L173.3 33.4L172.5 32.7L173.6 32.1L171.7 31.7L170.7 31.4L170.4 32.0L169.6 32.7L168.8 33.1L168.6 34.3L168.0 34.7L167.7 35.4L168.0 36.0L169.0 36.7L167.6 37.0L166.4 37.8L166.1 37.2L165.4 37.1L164.9 37.1L163.7 37.3L164.4 37.9L163.9 38.0L163.3 38.0L162.8 37.5L162.9 38.3L163.4 38.8L163.5 39.5L164.0 40.3L163.1 40.1L163.4 40.6L162.8 40.7L163.2 41.6L162.5 41.6L161.7 41.2L161.3 40.4L161.1 39.7L160.2 38.7L160.0 38.1L159.4 37.7L159.4 36.6L159.2 36.0L158.4 35.5L157.5 35.2L156.9 34.8L156.0 34.5L155.2 33.8L154.9 32.9L154.3 32.8L153.7 32.9L153.1 32.3L152.3 32.6L152.3 33.4L152.6 33.9L153.5 34.4L154.0 35.2L155.1 36.0L155.9 36.0L156.8 36.8L157.5 37.1L158.4 37.6L158.3 38.2L157.7 37.7L156.9 37.6L156.5 38.2L157.2 38.6L157.1 39.1L156.1 40.0L155.9 39.2L155.7 38.5L155.4 38.0L154.7 37.4L154.1 37.2L152.9 36.7L152.1 36.3L151.2 35.6L150.5 35.1L150.2 34.1L148.9 33.6L147.8 34.2L146.5 34.9L144.6 34.6L143.1 34.9L143.0 35.5L143.0 36.1L142.1 36.8L140.8 37.0L140.1 37.9L139.7 38.7L140.1 39.3L139.5 39.7L139.3 40.4L138.6 40.6L137.9 41.3L136.6 41.3L135.6 41.3L135.0 41.7L134.1 42.0L133.5 41.1L132.5 40.9L131.6 41.0L131.1 41.1L131.3 40.3L131.2 39.7L130.5 39.3L130.6 38.6L131.0 37.8L131.2 37.2L131.0 36.5L131.0 35.4L132.0 34.3L133.2 34.4L134.6 34.4L135.7 34.6L136.5 34.5L138.1 34.6L138.6 34.0L138.8 32.0L137.8 30.9L137.0 30.4L135.5 30.0L135.4 29.3L136.7 29.1L138.4 29.4L138.1 28.2L139.0 28.7L141.3 27.9L141.6 27.1L142.5 26.9L143.3 26.7L143.8 26.4L144.7 24.9L146.1 24.5L146.9 24.5L147.9 24.3L148.8 24.0L148.5 23.0L148.1 22.5L148.1 21.5L148.5 20.9L149.4 20.8L150.6 20.3L150.5 20.8L150.4 21.4L150.9 21.5L150.4 21.8L149.6 22.5L149.9 23.4L150.9 23.6L152.0 23.8L152.5 23.5L153.6 23.9L154.8 23.9L156.4 23.5L157.6 23.1L158.6 23.3L159.7 23.6L161.3 22.8L161.1 22.0L161.1 21.2L161.6 20.6L162.5 20.2L163.3 21.0L164.1 21.0L164.3 20.2L164.4 19.6L163.4 19.4L163.3 18.8L164.6 18.5L165.9 18.4L166.9 18.6L168.0 18.5L169.1 18.0L168.1 17.5L166.3 17.6L164.5 17.9L162.9 18.2L162.3 17.6L161.3 17.3L161.5 16.3L161.1 15.4L161.5 14.8L162.4 14.2L164.7 13.1L165.4 12.9L163.9 12.0L162.2 12.3L161.2 13.0L161.4 13.6L159.8 14.4L157.8 15.3L157.1 16.7L157.8 17.4L158.8 17.9L157.9 19.0L156.8 19.3L156.4 21.0L155.9 21.9L154.7 21.8L154.1 22.6L152.9 22.6L152.6 21.7L151.8 20.6L151.0 19.1L150.4 18.5L148.4 19.7L147.1 19.9L145.7 19.4L145.3 18.3L145.0 16.0L145.9 15.4L148.6 14.5L150.5 13.5L152.4 12.1L154.8 10.2L156.4 9.4L159.2 8.2L161.4 7.7L163.0 7.8L164.5 7.0L166.4 7.0L168.2 6.8L171.3 7.5L170.0 7.8L171.1 8.4L172.1 8.1L173.8 8.7L176.5 8.9L180.3 10.1L181.1 10.5L181.1 11.2L180.0 11.7L178.4 12.0L173.9 11.2L173.2 11.4L174.8 12.1L174.9 13.6L176.2 13.9L177.0 14.1L176.5 13.2L177.2 12.9L179.6 13.5L180.4 13.2L179.8 12.5L182.1 11.5L183.0 11.6L184.0 11.9L184.5 11.2L183.7 10.6L184.2 10.0L183.5 9.4L186.3 9.8L186.8 10.3L185.6 10.4L185.6 11.0L186.3 11.3L187.9 11.1L188.1 10.5L190.2 10.0L193.7 9.1L194.5 9.2L193.5 9.8L194.7 9.9L195.4 9.6L197.3 9.5L198.8 9.1L199.9 9.7L201.1 9.1L200.0 8.5L200.6 8.1L203.5 8.5L204.9 8.8L208.5 9.9L209.2 9.4L208.2 8.9L206.9 8.5L206.7 7.3L208.5 6.1L209.2 5.2L209.9 5.0L212.6 5.2L212.8 5.8L211.8 6.6L212.5 6.9L212.8 7.6L212.6 9.0L213.7 9.6L213.2 10.3L211.3 11.7L212.4 11.8L213.9 11.2L215.1 10.2L214.5 9.7L214.9 9.0L213.8 8.9L213.6 8.4L214.4 7.4L213.1 6.6L214.9 5.9L214.7 5.2L215.2 5.1L215.7 5.7L215.3 6.7L216.4 6.8L215.9 6.1L217.6 5.7L219.7 5.7L221.5 6.3L220.6 5.4L220.5 4.4L222.3 4.1L224.7 4.2L226.8 4.1L226.0 3.5L227.2 2.9L228.3 2.9L230.3 2.4L232.9 2.2L235.9 1.9L236.7 2.1L238.9 1.6L240.8 1.6L242.0 0.7L244.4 0.3L246.1 0.6L244.7 0.9L247.0 1.0L248.2 1.3L251.1 1.3L253.3 1.8L254.1 2.2L253.9 2.7L252.8 3.0L250.2 3.5L249.4 3.8L250.6 4.0L252.1 4.2L253.0 4.0L253.5 4.7L255.6 4.2L258.8 4.4L263.2 5.0L263.3 4.3L265.4 4.4L267.0 4.4L268.6 5.0L269.1 5.6L268.5 6.0L269.7 6.8L271.3 7.2L272.3 6.2L273.9 6.6L275.6 6.3L277.5 6.7L278.2 6.4L279.9 6.5L279.1 5.6L280.5 5.2L289.5 5.8L290.4 6.4L293.0 7.2L297.0 7.0L299.0 7.1L299.8 7.5L299.7 8.3L300.9 8.6L302.3 8.4L304.1 8.3L305.9 8.5L307.8 8.4L309.6 9.3L310.8 9.0L310.0 8.3L313.6 8.2L315.7 8.1L318.6 8.6L-40.0 9.0ZM189.1 36.7L189.6 37.4L190.4 37.7L189.6 37.8L189.4 38.6L188.9 39.2L189.2 40.4L190.1 40.6L190.8 41.1L192.3 41.3L193.8 41.0L193.7 40.1L193.9 39.0L193.1 38.7L193.4 38.0L192.7 38.0L192.9 37.1L193.9 37.4L194.7 37.0L194.0 36.4L193.7 35.9L192.9 36.1L192.8 36.9L192.5 36.2L192.7 35.6L191.3 34.9L190.9 34.0L190.3 33.7L191.3 33.5L191.3 32.8L192.2 32.6L193.0 32.7L193.2 31.8L193.0 31.1L192.0 31.2L191.2 31.0L190.0 31.4L189.1 31.6L188.6 32.2L187.7 32.4L186.7 33.4L187.6 34.3L187.5 35.0L188.6 36.2L189.1 36.7ZM44.4 8.9L43.7 9.2L42.4 8.9L41.6 9.0L40.2 8.6L41.1 8.3L41.8 7.9L42.8 8.1L43.4 8.3L44.4 8.9ZM-40.0 6.5L-39.0 6.4L-37.6 6.7L-38.7 7.1L-40.0 7.2L-40.0 6.5ZM49.5 8.5L49.5 9.5L50.8 8.7L52.0 9.4L51.7 10.1L52.7 10.8L53.7 10.1L54.4 9.2L54.5 8.1L55.9 8.2L57.4 8.3L58.7 8.8L58.0 9.9L58.7 10.4L56.7 11.6L55.3 11.7L54.2 11.4L53.9 11.9L53.0 12.8L51.5 13.9L50.1 14.0L49.3 14.4L49.2 15.0L48.1 15.2L46.8 16.0L45.8 17.1L45.4 17.9L45.3 19.1L46.8 19.2L47.2 20.2L47.7 20.9L49.1 20.7L51.0 21.1L52.0 21.5L52.7 22.0L53.9 22.3L55.0 22.7L56.6 22.8L57.7 22.9L57.6 23.7L57.9 24.7L58.6 25.8L60.1 26.8L60.9 26.5L61.4 25.4L60.9 23.9L60.2 23.3L61.8 22.9L62.9 22.2L63.5 21.5L63.4 20.8L62.7 19.9L61.5 19.2L62.7 18.1L62.2 17.2L61.9 15.7L62.6 15.4L64.3 15.7L65.3 15.8L66.2 15.6L67.1 15.9L68.3 16.5L70.4 16.9L70.4 17.8L70.7 19.0L71.6 19.2L72.3 19.8L73.8 19.2L74.8 18.1L75.4 17.7L76.2 18.6L77.5 19.8L78.6 21.0L78.2 21.7L79.5 22.2L80.4 22.8L82.0 23.1L82.7 23.4L83.1 24.2L83.8 24.4L84.3 25.9L83.6 26.2L82.9 26.6L81.2 26.9L80.0 27.8L78.3 27.9L76.1 27.7L74.6 27.7L73.6 27.8L72.8 28.5L71.5 28.9L70.0 30.3L68.9 31.2L69.7 31.0L71.3 29.7L73.4 28.9L74.9 28.8L75.8 29.3L74.9 29.9L75.2 31.0L75.5 31.8L76.8 32.3L78.5 32.1L79.5 31.0L79.5 31.7L80.2 32.1L79.0 32.7L76.7 33.3L75.8 33.7L74.6 34.5L73.9 34.4L73.8 33.5L75.6 32.7L74.0 32.7L72.9 32.9L72.0 33.7L70.9 34.0L69.9 34.3L69.3 35.0L69.2 35.7L69.5 36.2L70.1 36.1L69.4 36.5L68.1 36.7L67.1 36.8L66.3 37.1L67.8 36.9L66.7 37.4L66.0 37.4L65.8 38.3L65.1 39.1L64.5 38.5L64.7 39.0L64.9 39.6L64.1 40.8L64.3 40.1L63.8 39.7L63.6 38.9L63.7 39.9L63.0 39.8L63.7 40.1L63.7 41.0L64.3 42.4L63.6 43.2L62.6 43.5L61.9 44.1L61.4 44.1L60.9 44.5L59.7 45.5L59.1 46.0L58.7 46.6L58.5 47.3L58.7 48.0L59.0 48.8L59.5 49.5L59.9 51.1L59.9 51.8L59.6 52.8L58.8 52.8L58.3 52.1L57.8 51.3L57.3 50.5L57.3 49.4L57.1 48.9L56.3 48.1L54.9 48.4L54.2 47.8L53.6 47.6L52.5 47.7L51.6 47.6L50.8 47.7L50.6 48.5L49.8 48.9L49.1 48.9L48.4 48.3L47.5 48.4L46.8 48.2L46.2 48.3L45.3 48.5L44.4 49.3L43.4 49.7L42.9 50.2L42.6 51.3L42.9 52.1L42.5 53.0L42.3 53.7L42.2 55.1L42.3 56.1L42.8 57.4L43.5 58.1L43.7 58.7L45.2 59.4L46.5 59.6L47.2 59.5L48.0 59.3L48.6 59.1L49.2 58.7L49.5 58.1L49.5 57.3L50.4 56.7L51.5 56.5L52.3 56.5L52.9 56.5L53.2 57.2L52.6 57.7L52.4 58.4L52.4 59.0L52.2 59.7L51.7 60.4L51.7 60.9L51.6 61.5L51.1 62.1L51.8 62.3L52.4 62.1L53.1 62.2L53.9 62.1L54.6 62.1L55.5 62.1L56.2 62.6L56.9 63.0L56.8 63.7L56.5 64.4L56.5 65.1L56.4 65.7L56.3 66.4L56.2 66.9L56.6 67.6L57.5 68.4L57.8 69.0L58.6 69.2L59.5 68.9L60.1 68.7L61.0 68.4L61.5 68.6L62.3 69.1L63.2 69.4L63.9 68.7L64.5 67.4L65.1 66.9L65.7 66.9L66.6 66.8L67.4 66.3L68.2 65.6L68.9 65.9L68.6 66.5L68.1 66.6L68.4 67.6L67.9 68.1L68.3 68.9L69.0 68.1L68.6 67.0L69.8 66.6L70.1 65.8L70.4 66.5L71.1 66.6L71.8 67.1L72.7 67.5L73.8 67.4L74.3 67.8L75.1 67.9L75.7 67.6L76.9 67.3L78.1 67.3L77.3 67.6L78.4 68.1L79.2 68.6L79.3 69.4L79.8 69.4L80.9 70.0L81.5 70.7L81.5 71.2L82.5 71.7L84.1 72.2L85.0 72.0L86.0 72.2L87.1 72.6L88.2 73.4L88.7 73.8L88.9 74.4L89.5 76.1L90.0 76.3L90.1 77.0L89.3 77.8L91.4 78.2L91.4 79.2L92.2 78.6L93.4 78.9L95.1 79.6L95.6 80.1L95.4 80.7L96.6 80.4L98.5 80.9L100.0 80.9L101.5 81.7L102.8 82.8L103.5 83.1L104.4 83.1L105.1 84.7L105.3 85.3L104.9 87.0L104.4 87.6L103.0 89.0L102.3 90.2L101.6 91.0L101.0 91.8L101.1 93.7L100.8 95.2L100.7 95.9L100.2 97.6L99.2 98.9L99.1 99.9L98.2 100.4L98.0 101.0L96.9 101.0L95.4 101.4L94.6 101.8L93.5 102.1L92.4 102.9L91.5 103.9L91.4 104.6L91.5 105.2L91.3 106.2L90.4 107.2L89.3 109.0L88.4 109.8L87.7 110.2L87.3 111.2L86.6 111.8L86.2 112.4L85.1 113.0L84.3 112.8L83.8 112.9L82.9 112.4L82.2 112.5L81.6 111.9L81.5 112.4L82.8 113.3L82.6 114.0L83.3 114.4L82.3 116.2L80.8 116.7L78.8 116.9L77.7 116.8L77.9 117.4L77.7 118.2L77.9 118.7L77.3 119.0L76.2 119.2L75.3 118.8L75.0 120.1L75.7 120.4L76.2 120.0L76.5 120.6L75.6 120.9L74.8 121.5L74.7 122.5L74.4 123.0L73.5 123.0L72.7 123.6L72.4 124.3L73.4 125.0L74.4 125.2L74.0 126.1L72.8 126.7L72.2 127.9L71.3 128.3L71.2 129.8L71.8 130.4L70.5 130.3L69.2 130.9L69.0 131.8L67.4 131.5L66.3 130.8L65.1 130.3L64.7 129.6L65.0 129.0L64.5 128.4L64.4 126.7L64.8 125.7L65.9 124.9L64.4 124.6L65.3 123.8L65.6 122.1L66.8 122.5L67.3 120.4L66.6 120.1L66.3 121.4L65.7 121.2L66.0 119.8L66.3 117.9L66.8 117.3L66.5 116.3L66.4 115.2L67.4 113.5L68.1 111.9L68.6 110.4L68.3 108.9L68.6 108.1L68.5 106.9L69.1 105.6L69.3 103.7L69.6 101.6L69.9 99.4L69.8 97.8L69.6 96.3L68.6 95.8L66.6 94.4L64.8 93.3L64.0 92.6L63.6 91.8L62.9 90.2L61.9 88.4L61.0 86.4L60.2 85.2L59.5 84.5L58.7 84.1L58.6 82.7L58.9 82.0L59.7 81.4L60.2 80.7L59.6 80.7L59.0 80.2L59.1 79.1L59.6 78.3L60.0 77.6L60.5 77.0L61.1 76.6L61.3 75.7L62.1 75.3L62.5 74.7L62.9 74.2L62.7 73.3L62.5 72.4L62.5 71.3L62.1 70.8L61.6 69.9L61.4 69.3L60.4 69.1L59.8 69.7L60.0 70.5L59.1 70.8L58.9 70.2L58.3 69.9L57.6 69.7L57.0 69.8L56.5 69.6L56.4 68.9L55.7 68.5L55.0 67.9L54.9 68.4L54.3 68.1L54.2 67.6L54.3 66.9L53.5 66.2L52.8 65.5L52.3 65.1L51.5 64.8L50.7 64.5L50.2 64.5L49.4 64.1L48.8 64.1L47.8 63.5L46.6 62.4L46.1 62.1L45.3 61.8L44.7 61.9L43.9 62.2L43.4 62.3L42.7 62.1L42.0 61.9L41.1 61.4L40.3 61.3L39.2 60.8L38.3 60.4L37.5 60.0L36.5 59.7L35.0 58.7L34.5 58.1L34.6 57.5L34.7 56.9L34.4 56.1L34.0 55.2L33.1 54.2L32.1 53.5L31.6 52.8L30.7 52.4L30.7 51.6L30.2 51.3L29.6 50.8L29.4 50.1L28.8 50.1L28.2 49.5L27.7 48.7L27.2 48.0L26.8 47.2L26.1 46.4L25.2 46.2L25.2 47.1L25.3 47.8L26.4 48.9L26.9 49.6L27.2 50.2L27.8 50.8L28.4 51.3L28.7 52.3L29.3 53.2L29.3 53.7L30.2 54.2L30.6 54.8L30.0 55.2L29.7 54.6L29.0 54.0L28.3 53.5L27.8 53.3L27.8 52.5L27.7 52.0L26.5 51.2L25.5 50.9L24.9 50.3L25.8 49.9L25.1 48.7L24.5 48.4L24.1 47.8L23.7 47.2L23.3 46.4L22.9 45.5L22.7 45.0L22.1 44.4L21.5 44.0L20.9 43.9L19.6 43.6L19.3 42.8L18.3 41.8L17.5 40.4L17.0 39.9L16.3 39.0L16.1 38.2L15.6 37.7L15.8 36.9L15.8 36.0L15.5 35.2L15.9 34.3L16.1 32.5L15.9 31.1L15.6 30.3L15.4 29.6L16.9 30.0L17.4 30.9L17.5 29.8L17.2 29.0L15.1 28.0L14.4 27.6L12.6 27.2L12.0 26.3L12.2 25.7L10.9 25.2L10.7 24.4L9.5 23.7L9.5 23.2L8.9 22.8L8.0 22.5L7.8 21.6L6.5 20.8L5.9 19.9L5.0 19.8L3.4 19.8L2.2 19.5L0.1 18.5L-0.8 18.3L-2.6 17.9L-4.0 18.0L-5.9 17.5L-7.1 17.1L-8.2 17.3L-8.0 18.0L-8.6 18.1L-9.7 18.3L-10.6 18.6L-11.7 18.8L-11.9 18.3L-11.4 17.3L-10.3 17.0L-11.9 17.3L-12.6 17.9L-14.0 18.6L-13.3 19.1L-14.2 19.9L-15.3 20.3L-16.3 20.6L-18.1 21.5L-19.6 22.4L-20.3 22.4L-21.2 22.6L-22.2 23.0L-23.1 23.3L-24.8 23.6L-23.8 23.0L-22.9 22.7L-21.8 22.1L-20.6 22.0L-18.7 21.0L-17.7 20.4L-17.6 19.7L-17.0 19.1L-18.2 19.4L-19.1 19.6L-19.7 19.1L-20.4 18.9L-21.4 19.3L-22.0 19.3L-22.1 18.7L-22.5 18.0L-23.8 18.2L-24.7 17.7L-25.3 17.5L-25.4 16.9L-26.1 16.5L-25.7 15.9L-24.9 15.4L-24.6 14.9L-23.8 14.8L-23.1 14.9L-22.3 14.5L-21.5 14.5L-20.8 14.2L-21.5 13.6L-20.8 13.2L-21.4 13.2L-22.5 13.4L-23.5 13.4L-25.0 13.6L-26.4 13.3L-28.1 12.3L-26.7 11.9L-24.5 11.4L-23.7 11.4L-21.7 11.9L-22.5 11.3L-23.7 10.9L-24.4 10.4L-25.4 10.0L-26.8 9.6L-26.2 9.1L-24.4 9.1L-23.2 8.6L-21.9 7.7L-20.9 7.6L-19.0 7.1L-18.1 7.2L-16.6 6.6L-15.1 6.9L-14.3 7.3L-12.2 7.2L-10.7 7.6L-9.7 7.5L-7.6 7.8L-5.7 7.9L-4.9 8.0L-3.6 7.8L-2.1 8.1L-1.0 8.3L0.9 8.5L2.5 9.0L3.5 9.1L4.4 8.7L5.6 8.4L7.1 8.5L8.6 8.1L10.2 7.8L10.9 8.2L11.6 8.0L12.6 7.6L14.2 8.5L15.6 7.8L15.7 8.6L16.9 8.4L18.5 8.2L20.1 8.6L22.4 9.0L23.8 9.2L24.8 9.1L26.1 9.6L24.7 10.1L26.5 10.3L29.2 10.2L30.1 10.0L31.1 10.6L32.2 10.1L31.2 9.7L31.8 9.3L33.0 9.3L33.9 9.2L34.7 9.4L35.7 10.0L36.8 9.9L38.5 10.4L40.1 10.2L41.6 10.2L41.4 9.6L42.3 9.4L43.9 9.8L43.9 10.7L44.5 9.9L45.3 9.9L45.8 8.9L44.7 8.3L43.5 7.9L43.6 6.8L44.8 6.1L46.1 6.2L47.1 6.7L48.5 7.8L47.6 8.3L49.5 8.5ZM25.8 4.9L25.3 5.3L27.6 5.0L28.9 5.5L30.1 5.0L31.0 5.4L31.8 6.3L32.3 5.9L31.6 4.9L32.5 4.8L33.5 4.9L34.6 5.3L35.2 6.3L35.5 7.0L37.2 7.5L39.0 8.0L37.3 8.5L37.9 8.9L35.8 9.1L34.0 8.8L32.9 8.9L31.0 9.2L28.0 9.4L26.7 9.5L26.1 9.0L24.8 8.7L23.9 8.8L22.7 8.0L23.3 7.9L24.9 7.8L26.3 7.8L27.6 7.6L25.7 7.4L23.5 7.5L22.1 7.5L21.6 7.1L23.9 6.7L22.3 6.7L20.6 6.4L21.4 5.7L22.1 5.3L24.8 4.7L25.8 4.9ZM35.5 4.6L34.6 5.2L33.1 4.5L34.7 4.4L35.5 4.6ZM63.7 4.9L62.7 5.1L61.6 5.1L60.5 5.3L59.1 4.7L59.6 4.2L61.9 4.3L63.7 4.9ZM53.4 4.8L54.2 5.5L55.1 4.7L57.7 4.2L59.4 5.3L59.2 5.9L61.2 5.6L62.2 5.2L64.4 5.8L65.8 6.2L67.8 6.4L68.8 7.1L71.2 7.5L72.1 7.9L73.0 8.8L71.2 9.3L73.5 9.9L75.1 10.2L76.6 11.1L78.1 11.1L77.8 11.8L76.1 13.0L74.9 12.6L73.3 11.6L72.0 11.7L71.9 12.3L72.9 12.9L74.3 13.4L75.3 14.6L75.0 15.3L73.7 15.1L71.2 14.3L72.6 15.1L73.7 15.7L71.1 15.7L69.0 15.1L67.8 14.6L66.6 13.8L65.2 13.3L62.3 13.8L61.4 13.4L62.1 12.7L64.0 12.7L66.0 12.5L66.1 11.7L67.3 10.7L66.7 9.9L65.2 9.4L63.1 9.1L63.8 8.9L62.7 8.2L61.8 8.2L61.0 7.8L60.5 8.1L58.7 8.3L55.1 8.0L52.9 7.7L51.3 7.6L50.5 7.2L51.5 6.8L50.1 6.8L49.8 5.8L50.6 4.9L51.6 4.5L54.2 4.2L53.4 4.8ZM39.6 4.2L40.8 4.4L42.6 4.2L41.9 5.0L43.5 5.4L43.3 6.3L41.6 6.7L40.7 6.6L40.0 6.3L37.5 5.5L39.6 5.3L38.5 4.6L39.6 4.2ZM283.6 4.8L282.1 4.8L280.0 4.7L280.8 4.2L282.1 4.1L283.5 4.5ZM46.8 5.2L45.7 6.0L44.6 5.9L44.0 5.1L44.5 4.1L45.5 3.9L47.6 3.9L49.5 4.1L48.0 5.0L46.8 5.2ZM19.5 6.6L16.9 7.1L16.4 6.7L14.1 6.1L15.2 5.0L16.1 4.3L15.1 3.7L18.5 3.6L19.9 3.8L22.4 3.8L23.4 4.1L24.5 4.5L23.2 4.8L20.8 5.5L19.5 6.2ZM290.7 2.9L289.6 3.3L288.0 3.2L286.1 2.8L288.2 2.7L290.7 2.9ZM46.4 3.0L45.8 3.4L44.4 3.3L43.2 3.1L43.7 2.6L45.1 2.4L46.0 2.7ZM285.1 2.4L284.3 3.2L280.6 3.2L279.0 3.4L277.0 2.7L277.5 2.1L278.8 1.9L281.5 1.9L285.1 2.4ZM41.5 1.3L42.3 1.7L42.3 2.3L41.8 3.0L40.2 3.1L39.1 2.9L39.1 2.4L37.5 2.4L37.4 1.7L38.5 1.7L40.0 1.4L41.4 1.4ZM31.8 1.8L33.1 2.0L34.1 2.0L33.7 3.0L30.3 3.1L27.8 3.6L26.3 3.6L28.2 2.8L23.7 3.0L22.3 2.8L23.7 1.8L24.6 1.5L27.4 1.9L29.2 2.5L30.9 2.5L29.5 1.6L30.4 1.2L31.4 1.3ZM197.5 7.3L196.9 7.4L193.7 7.2L191.6 6.5L191.5 6.0L192.5 5.8L192.4 5.2L194.4 4.4L193.5 4.2L195.9 3.4L197.9 2.4L201.2 1.7L204.5 1.6L206.2 1.2L208.2 1.1L208.9 1.5L208.2 1.8L204.6 2.3L201.6 2.7L198.5 3.7L197.0 4.7L195.4 5.6L195.6 6.5L197.5 7.3ZM45.3 0.9L46.4 1.2L48.4 1.2L49.3 1.5L50.2 2.2L50.8 2.4L52.2 2.4L53.6 2.5L55.2 2.3L57.2 2.2L58.9 2.3L59.9 2.7L59.5 3.3L58.1 3.6L56.8 3.4L53.9 3.6L51.9 3.6L50.2 3.5L47.6 3.2L47.2 2.6L46.1 1.7L44.0 1.6L42.9 1.2L45.3 0.9ZM23.8 0.4L23.7 1.1L22.9 1.5L22.0 1.5L20.1 1.9L18.5 2.1L17.1 1.9L18.8 1.1L20.9 0.5L22.4 0.5L23.8 0.4ZM29.8 0.3L27.9 0.6L26.5 0.3L27.3 -0.1L28.7 -0.2L30.1 0.0ZM164.7 0.1L162.5 0.6L160.7 0.3L161.4 0.1L160.8 -0.3L162.9 -0.5L164.7 0.1ZM44.2 -0.1L42.7 0.2L41.9 -0.1L41.4 -0.9L42.7 -0.8L43.2 -0.8L44.4 -0.4ZM39.9 -0.3L38.7 -0.0L37.1 -0.3L34.8 -0.4L35.8 -0.7L34.6 -0.9L36.5 -1.2L39.2 -0.8L39.9 -0.3ZM245.1 -0.3L239.4 0.1L241.3 -1.2L242.1 -1.3L242.8 -1.3L245.4 -0.7ZM158.3 -1.7L161.5 -1.0L159.0 -0.6L158.5 0.2L157.6 0.4L157.1 1.2L155.9 1.2L153.8 0.6L154.7 0.3L153.2 -0.0L151.2 -0.9L150.4 -1.7L153.2 -2.0L153.7 -1.7L155.1 -1.7L157.0 -2.1L158.3 -1.7ZM71.5 -5.1L74.2 -5.0L76.3 -4.9L78.1 -4.6L75.7 -3.9L73.2 -3.7L72.3 -3.5L74.5 -3.5L72.2 -2.9L70.5 -2.6L68.8 -1.8L66.8 -1.6L66.1 -1.4L63.1 -1.3L64.5 -1.2L63.8 -1.0L64.6 -0.5L63.7 -0.2L62.1 0.1L60.2 0.8L62.1 1.0L59.4 1.8L56.8 1.5L53.9 1.7L52.4 1.6L50.5 1.5L52.2 0.8L51.7 0.1L52.4 0.0L55.0 0.5L53.7 -0.2L52.0 -0.4L52.8 -0.8L54.6 -1.0L53.5 -1.7L53.1 -2.3L55.8 -2.2L56.6 -2.1L58.2 -2.5L55.9 -2.6L52.4 -2.5L50.6 -2.9L49.8 -3.3L48.6 -3.6L49.9 -4.1L51.1 -4.1L53.0 -4.3L54.5 -4.7L55.7 -4.6L56.8 -4.3L57.6 -4.9L58.9 -5.0L60.7 -5.1L63.7 -5.2L64.3 -5.1L67.2 -5.2L69.3 -5.2L71.5 -5.1ZM112.9 -5.5L119.2 -4.7L117.3 -4.3L113.5 -4.3L108.1 -4.2L108.6 -4.0L112.1 -4.1L115.2 -3.8L117.1 -4.1L117.9 -3.7L116.8 -3.2L119.4 -3.5L124.2 -3.9L127.2 -3.7L127.8 -3.3L123.7 -2.6L123.2 -2.3L120.0 -2.2L122.3 -2.1L121.1 -1.4L120.3 -0.8L120.3 0.4L121.5 1.0L120.0 1.1L118.3 1.4L120.2 1.9L120.4 2.8L119.3 2.8L120.6 3.7L118.4 3.8L119.6 4.2L117.8 4.7L116.4 4.7L117.7 5.4L115.7 5.4L115.2 5.7L116.6 5.9L117.9 6.5L118.2 7.3L116.5 7.5L115.7 7.1L114.5 6.6L114.8 7.2L113.6 7.8L116.3 7.8L117.7 7.9L115.0 8.7L112.3 9.5L109.3 9.9L108.2 9.9L107.2 10.3L105.8 11.3L103.6 12.0L103.0 12.1L101.6 12.3L100.2 12.5L99.3 13.2L99.3 13.9L98.8 14.5L97.2 15.3L97.6 16.1L97.1 16.9L96.6 17.9L95.2 18.0L93.7 17.1L91.7 17.1L90.8 16.6L90.1 15.6L88.4 14.4L87.9 13.7L87.7 12.8L86.3 11.9L86.7 11.2L86.0 10.8L87.0 9.6L88.5 9.3L89.1 8.1L88.0 8.4L87.4 8.6L86.5 8.7L85.3 8.4L85.2 7.7L85.6 7.2L86.6 7.2L88.6 7.4L86.9 6.8L86.0 6.5L85.0 6.6L84.2 6.3L85.3 5.4L84.7 5.0L83.9 4.3L82.7 3.3L81.4 2.9L78.7 1.9L76.6 1.8L73.9 1.9L71.5 1.9L70.3 1.6L68.6 1.0L71.2 0.7L73.2 0.6L69.0 0.4L66.7 -0.0L70.6 -0.9L74.3 -1.4L72.0 -2.1L72.9 -2.5L76.3 -3.2L77.8 -3.3L79.7 -4.0L82.8 -4.2L85.9 -4.2L87.0 -3.9L89.6 -4.4L92.0 -4.1L93.4 -4.0L95.5 -3.7L93.1 -4.2L96.6 -5.2L100.1 -5.2L101.4 -5.5L104.9 -5.6L112.9 -5.5Z";
-  var LON0 = -142, LAT0 = 78, MW = 328, MH = 128;
-  function px(lon){ return lon - LON0; }
-  function py(lat){ return LAT0 - lat; }
-
-  /* ---------- zoom dan geser peta ---------- */
-  var ZONA = [
-    ["dunia","Dunia",        null, null, MW],
-    ["eropa","Eropa",          14,   50,  70],
-    ["timteng","Timur Tengah", 52,   36,  70],
-    ["asiatimur","Asia Timur",122,   32,  55],
-    ["asiatenggara","Asia Tenggara",112, 6, 55],
-    ["amerika","Amerika",     -90,   42,  90],
-    ["oseania","Oseania",     152,  -32,  70]
-  ];
-  var vbox = { x:0, y:0, w:MW };   // kotak tampilan dalam satuan viewBox
-  var zonaAktif = "dunia";
-
-  function vh(){ return vbox.w * MH / MW; }
-  function zoomNya(){ return MW / vbox.w; }
-  function rapikan(){
-    vbox.w = Math.max(24, Math.min(MW, vbox.w));
-    var h = vh();
-    vbox.x = Math.max(-8, Math.min(MW - vbox.w + 8, vbox.x));
-    vbox.y = Math.max(-8, Math.min(MH - h + 8, vbox.y));
+  function pill(it){
+    var s = st(it), kira = !it.pasti || it.presisi === "bulan";
+    return '<span class="pill st-' + s + (kira && s !== "closed" ? " est" : "") + '">'
+      + ic(ST_ICON[s]) + esc(hitungMundur(it, true)) + "</span>";
   }
-  function pusatkan(lon, lat, lebar){
-    vbox.w = lebar;
-    vbox.x = px(lon) - lebar / 2;
-    vbox.y = py(lat) - vh() / 2;
-    rapikan();
+  function hl(s){
+    var e = esc(s);
+    if (!cari) return e;
+    cari.toLowerCase().split(/\s+/).filter(Boolean).forEach(function(q){
+      e = e.replace(new RegExp("(" + esc(q).replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "\u0001$1\u0002");
+    });
+    return e.split("\u0001").join("<mark>").split("\u0002").join("</mark>");
   }
-  function keZona(key){
-    var z = null;
-    ZONA.forEach(function(a){ if (a[0] === key) z = a; });
-    if (!z) return;
-    zonaAktif = key;
-    if (key === "dunia"){ vbox = { x:0, y:0, w:MW }; return; }
-    pusatkan(z[2], z[3], z[4]);
-  }
-  function zoomKe(faktor){
-    var cx = vbox.x + vbox.w / 2, cy = vbox.y + vh() / 2;
-    vbox.w = vbox.w * faktor;
-    vbox.x = cx - vbox.w / 2;
-    vbox.y = cy - vh() / 2;
-    rapikan();
-    zonaAktif = Math.abs(vbox.w - MW) < 1 ? "dunia" : "";
-  }
-
-  function negaraStat(list){
-    var g = {};
-    (list || state.items).forEach(function(it){
-      var k = it.negara || "Lainnya";
-      if (!g[k]) g[k] = { negara:k, region:it.region, total:0, buka:0, penuh:0, items:[] };
-      g[k].total++;
-      if (statusOf(it) === "buka") g[k].buka++;
-      if (it.tipe === "penuh") g[k].penuh++;
-      g[k].items.push(it);
-    });
-    /* kartu negara diurutkan abjad supaya gampang dicari di antara 38 negara.
-       Besar-kecilnya peluang sudah terbaca dari ukuran lingkaran di peta. */
-    return Object.keys(g).sort(function(a,b){ return a.localeCompare(b, "id"); })
-      .map(function(k){ return g[k]; });
-  }
-
-  function petaHtml(list){
-    var negs = negaraStat(list);
-    if (!negs.length) return kosongHtml();
-    var maxT = negs.reduce(function(m,n){ return Math.max(m, n.total); }, 1);
-
-    var z = zoomNya(), bisaGeser = z > 1.02;
-
-    var h = '<div class="map"><div class="mapctl"><b>Zoom ke</b>';
-    ZONA.forEach(function(a){
-      h += '<button class="zb" aria-pressed="' + (zonaAktif === a[0]) + '" data-zona="' + a[0] + '">' + esc(a[1]) + "</button>";
-    });
-    h += '<span class="kanan">'
-      + '<button class="zb ikon" data-zoom="out" aria-label="Perkecil"' + (z <= 1.02 ? " disabled" : "") + '>&minus;</button>'
-      + '<button class="zb ikon" data-zoom="in" aria-label="Perbesar">+</button>'
-      + "</span></div>";
-
-    h += '<div class="mapwrap' + (bisaGeser ? " bisageser" : "") + '">'
-      + '<svg viewBox="' + vbox.x.toFixed(1) + " " + vbox.y.toFixed(1) + " " + vbox.w.toFixed(1) + " " + vh().toFixed(1)
-      + '" style="--z:' + z.toFixed(3) + '" role="img" aria-label="Peta negara tujuan beasiswa">'
-      + '<rect class="ocean" x="-20" y="-20" width="' + (MW + 40) + '" height="' + (MH + 40) + '"/>'
-      + '<path class="land" d="' + LAND + '"/>';
-
-    for (var lon = -120; lon <= 180; lon += 30)
-      h += '<line class="grat" x1="' + px(lon) + '" y1="0" x2="' + px(lon) + '" y2="' + MH + '"/>';
-    for (var lat = 75; lat >= -45; lat -= 15)
-      h += '<line class="' + (lat === 0 ? "eqline" : "grat") + '" x1="0" y1="' + py(lat) + '" x2="' + MW + '" y2="' + py(lat) + '"/>';
-
-    /* lingkaran proporsional: yang besar digambar duluan supaya yang kecil tetap terlihat di atasnya */
-    var unplotted = [];
-    var titik = negs.filter(function(n){
-      if (KOORD[n.negara]) return true;
-      unplotted.push(n.negara); return false;
-    }).sort(function(a,b){ return b.total - a.total; });
-
-    titik.forEach(function(n){
-      var k = KOORD[n.negara];
-      var r = (2.2 + 2.4 * Math.sqrt(n.total / maxT)) / Math.pow(z, 0.72);
-      var x = px(k[1]), y = py(k[0]);
-      var on = mapNegara === n.negara;
-      h += '<g class="' + regionCls({ region:n.region }) + '">'
-        + '<circle class="bub' + (on ? " on" : "") + (n.buka === 0 ? " mati" : "") + '" cx="' + x.toFixed(1)
-        + '" cy="' + y.toFixed(1) + '" r="' + r.toFixed(2) + '" data-neg="' + esc(n.negara) + '">'
-        + "<title>" + esc(n.negara) + ": " + n.total + " beasiswa, " + n.buka + " sedang dibuka</title></circle>"
-        + '<text class="bubn" x="' + x.toFixed(1) + '" y="' + (y + 1.2 / z).toFixed(2) + '">' + n.total + "</text>";
-      /* nama negara baru muat kalau sudah di-zoom */
-      if (z >= 1.8) h += '<text class="bubl" x="' + x.toFixed(1) + '" y="' + (y - r - 1.4 / z).toFixed(2) + '">' + esc(n.negara) + "</text>";
-      h += "</g>";
-    });
-    h += "</svg>"
-      + (bisaGeser ? '<span class="zoomtip">seret untuk menggeser</span>' : "")
-      + "</div>";
-
-    h += '<div class="mapkey"><span>Besar lingkaran = jumlah beasiswa</span><span>Warna = wilayah</span>'
-      + "<span>Abu = tidak ada yang sedang dibuka</span>"
-      + "<span>Titik Eropa saling tumpang tindih karena jaraknya memang rapat, klik daftar di bawah kalau sulit</span>"
-      + (unplotted.length ? "<span>Tidak dipetakan: " + esc(unplotted.join(", ")) + ", karena tidak terikat satu lokasi</span>" : "") + "</div>";
-
-    h += '<div class="negs">';
-    negs.forEach(function(n){
-      h += '<button class="neg ' + regionCls({ region:n.region }) + '" aria-pressed="' + (mapNegara === n.negara)
-        + '" data-neg="' + esc(n.negara) + '"><b>' + esc(n.negara) + "</b>"
-        + "<span>" + n.total + " beasiswa"
-        + (n.buka ? ', <em>' + n.buka + " dibuka</em>" : ", tidak ada yang buka")
-        + "</span></button>";
-    });
-    h += "</div></div>";
-
-    var pilih = mapNegara ? negs.filter(function(n){ return n.negara === mapNegara; })[0] : null;
-    var daftar = (pilih ? pilih.items.slice() : (list || state.items).slice()).sort(urutkan);
-
-    h += '<div class="mapsel"><h3>' + (pilih ? esc(pilih.negara) : "Semua negara") + "</h3>"
-      + "<span>" + daftar.length + " beasiswa</span>"
-      + (pilih ? '<button class="btn sm" data-neg="">Tampilkan semua</button>' : "") + "</div>";
-
-    h += '<div class="list">';
-    daftar.forEach(function(it){
-      h += rowHtml(it, "tutup");
-      if (editing && formFor === it.id) h += formHtml(it);
-    });
-    return h + "</div>";
+  function editActs(it){
+    if (!editing) return "";
+    return '<div class="acts"><button class="btn sm" data-act="edit" data-id="' + esc(it.id) + '">' + ic("edit") + "Ubah</button>"
+      + '<button class="btn sm dgr" data-act="del" data-id="' + esc(it.id) + '">Hapus</button></div>';
   }
 
   /* ---------- cari, saring, urutkan ---------- */
@@ -889,17 +623,13 @@ mark{background:color-mix(in srgb,var(--brand-2) 55%,transparent);color:inherit;
     else if (g === "pasti") filterPasti = v;
     else if (g === "negara") filterNegara = v;
   }
-
   function teksCari(it){
     return [it.nama, it.org, it.negara, (it.jenjang||[]).join(" "), it.catatan, (it.syarat||[]).join(" ")]
       .join(" ").toLowerCase();
   }
   function lolosFilter(it, g, nilai){
     if (nilai === "semua") return true;
-    if (g === "status"){
-      var s = statusOf(it);
-      return nilai === "aktif" ? s !== "tutup" : s === nilai;
-    }
+    if (g === "status"){ var s = statusOf(it); return nilai === "aktif" ? s !== "tutup" : s === nilai; }
     if (g === "jenjang") return (it.jenjang || []).indexOf(nilai) > -1;
     if (g === "dana")    return it.tipe === nilai;
     if (g === "sumber")  return it.sumber === nilai;
@@ -907,11 +637,9 @@ mark{background:color-mix(in srgb,var(--brand-2) 55%,transparent);color:inherit;
     if (g === "negara")  return it.negara === nilai;
     return true;
   }
-  /* abaikan: nama facet yang dilewati, dipakai untuk menghitung angka di tiap chip */
   function cocok(it, abaikan){
     if (cari){
-      var q = cari.toLowerCase().split(/\s+/).filter(Boolean);
-      var t = teksCari(it);
+      var q = cari.toLowerCase().split(/\s+/).filter(Boolean), t = teksCari(it);
       for (var i = 0; i < q.length; i++) if (t.indexOf(q[i]) === -1) return false;
     }
     for (var g in FILTER){
@@ -932,137 +660,479 @@ mark{background:color-mix(in srgb,var(--brand-2) 55%,transparent);color:inherit;
     if (urut === "jauh") return y[0] - x[0] || y[1] - x[1];
     return x[0] - y[0] || x[1] - y[1];
   }
-  function tersaring(){
-    return state.items.filter(function(it){ return cocok(it); }).sort(urutkan);
+  function tersaring(){ return state.items.filter(function(it){ return cocok(it); }).sort(urutkan); }
+  function jumlahFilter(){
+    var n = 0;
+    if (filterStatus !== "aktif") n++;
+    [filterJenjang, filterDana, filterSumber, filterPasti, filterNegara].forEach(function(v){ if (v !== "semua") n++; });
+    return n;
   }
-  function adaFilter(){
-    return cari !== "" || filterStatus !== "aktif" || filterJenjang !== "semua"
-      || filterDana !== "semua" || filterSumber !== "semua" || filterPasti !== "semua"
-      || filterNegara !== "semua";
-  }
-  function hl(s){
-    var e = esc(s);
-    if (!cari) return e;
-    cari.toLowerCase().split(/\s+/).filter(Boolean).forEach(function(q){
-      e = e.replace(new RegExp("(" + q.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + ")", "ig"), "\u0001$1\u0002");
-    });
-    return e.split("\u0001").join("<mark>").split("\u0002").join("</mark>");
-  }
+  function adaFilter(){ return cari !== "" || jumlahFilter() > 0 || mapNegara !== null; }
+  function byId(id){ return state.items.filter(function(x){ return x.id === id; })[0] || null; }
 
-  function toolsHtml(){
-    var hasil = tersaring().length;
-    var negaraOpts = ['<option value="semua">Semua negara (' + state.items.length + ")</option>"];
-    var daftarNeg = {};
-    state.items.forEach(function(it){ daftarNeg[it.negara] = 1; });
-    Object.keys(daftarNeg).sort().forEach(function(n){
-      var c = hitung("negara", n);
-      negaraOpts.push('<option value="' + esc(n) + '"' + (filterNegara === n ? " selected" : "")
-        + (c === 0 ? " disabled" : "") + ">" + esc(n) + " (" + c + ")</option>");
-    });
-
-    var h = '<div class="tools"><div class="tools-top">'
-      + '<div class="cari"><input id="q" type="search" placeholder="Cari beasiswa, negara, atau syarat" value="'
-        + esc(cari) + '" autocomplete="off" aria-label="Cari beasiswa">'
-      + (cari ? '<button type="button" data-act="hapus-cari" aria-label="Hapus pencarian">&times;</button>'
-              : '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>')
-      + "</div>"
-      + '<div class="urut"><label for="urut">Urutkan</label><select id="urut">'
-      + ["dekat|Tenggat terdekat","jauh|Tenggat terjauh","nama|Nama A sampai Z","negara|Negara A sampai Z"]
-          .map(function(o){ var p = o.split("|");
-            return '<option value="' + p[0] + '"' + (urut === p[0] ? " selected" : "") + ">" + p[1] + "</option>"; }).join("")
-      + "</select></div>"
-      + '<div class="urut"><label for="fneg">Negara</label><select id="fneg">' + negaraOpts.join("") + "</select></div>"
-      + "</div>";
-
-    h += '<div class="facets">'
-      + grup("status", "Status", [["aktif","Aktif"],["buka","Dibuka"],["nanti","Belum buka"],["tutup","Sudah tutup"],["semua","Semua"]])
-      + grup("jenjang", "Jenjang", [["semua","Semua"],["S1","S1"],["S2","S2"],["S3","S3"]])
-      + grup("dana", "Pendanaan", [["semua","Semua"],["penuh","Beasiswa penuh"],["parsial","Parsial"]])
-      + grup("sumber", "Penyelenggara", [["semua","Semua"],["pemerintah","Pemerintah"],["kampus","Kampus"],["yayasan","Yayasan / swasta"]])
-      + grup("pasti", "Keandalan tanggal", [["semua","Semua"],["ya","Dikonfirmasi resmi"],["tidak","Perkiraan"]])
-      + "</div>";
-
-    var ya = 0, tidak = 0;
-    tersaring().forEach(function(it){ if (it.pasti) ya++; else tidak++; });
-    h += '<div class="hasil">Menampilkan <b>' + hasil + "</b> dari <b>" + state.items.length + "</b> beasiswa"
-      + '<span class="pisah">' + ya + " tanggal dikonfirmasi, " + tidak + " masih perkiraan</span>"
-      + (adaFilter() ? '<button class="btn sm" data-act="reset">Hapus semua filter</button>' : "")
-      + "</div></div>";
+  /* ---------- bagian atas ---------- */
+  function heroHtml(){
+    var buka = state.items.filter(function(i){ return statusOf(i) === "buka"; })
+      .sort(function(a,b){ return days(TODAY,a.tutup) - days(TODAY,b.tutup); });
+    var negs = {};
+    state.items.forEach(function(i){ if (NEG[i.negara]) negs[NEG[i.negara][1]] = 1; });
+    var h = '<div class="stats">'
+      + '<div class="stat"><b>' + state.items.length + "</b><span>beasiswa</span></div>"
+      + '<div class="stat"><b>' + Object.keys(negs).length + "</b><span>negara</span></div>"
+      + '<div class="stat go"><b>' + buka.length + "</b><span>sedang dibuka</span></div></div>";
+    var p = buka[0], n = p ? days(TODAY, p.tutup) : null;
+    if (p && n !== null && n <= 14){
+      h += '<div class="nearest">' + ic("error") + "<div><b>" + esc(p.nama) + "</b> tutup "
+        + (n <= 0 ? "hari ini" : "dalam " + n + " hari") + " (" + esc(fmtS(p.tutup, p.presisi)) + ")"
+        + (p.jam ? ", " + esc(p.jam) : "") + '. <button data-lihat="' + esc(p.id) + '">Lihat syarat</button></div></div>';
+    }
     return h;
   }
 
+  function ebandHtml(){
+    if (!canWrite) return "";
+    var h = '<div class="eband"><div class="wrap"><p>' + (editing
+        ? (dirty ? "Ada perubahan. Klik Salin data.json lalu tempel ke GitHub supaya pengunjung melihatnya." : "Mode edit aktif. Hanya kamu yang melihat panel ini, karena alamatnya diakhiri #edit.")
+        : "Mode edit tersedia. Pengunjung biasa tidak melihat tombol ini.") + "</p>"
+      + '<button class="btn" data-act="toggle-edit">' + (editing ? "Selesai" : "Edit kalender") + "</button>";
+    if (editing){
+      h += '<button class="btn" data-act="add">+ Tambah beasiswa</button>'
+        + '<button class="btn" data-act="kontak">Kontak</button>'
+        + '<button class="btn dark" data-act="salin">Salin data.json</button>'
+        + '<button class="btn" data-act="unduh">Unduh</button>';
+    }
+    h += "</div></div>";
+    return h;
+  }
+  function toastHtml(){
+    var h = "";
+    if (toast) h += '<div class="wrap"><div class="toast ' + esc(toast.kind) + '">' + esc(toast.text) + "</div></div>";
+    if (showJson) h += '<div class="wrap jsonbox"><textarea id="jsonout" readonly spellcheck="false">' + esc(JSON.stringify(state, null, 2)) + "</textarea></div>";
+    return h;
+  }
+
+  function popHtml(){
+    var negOpts = ['<option value="semua">Semua negara</option>'], ada = {};
+    state.items.forEach(function(it){ ada[it.negara] = 1; });
+    Object.keys(ada).sort(function(a,b){ return a.localeCompare(b, "id"); }).forEach(function(n){
+      var c = hitung("negara", n);
+      negOpts.push('<option value="' + esc(n) + '"' + (filterNegara === n ? " selected" : "") + (c === 0 ? " disabled" : "")
+        + ">" + esc(n) + " (" + c + ")</option>");
+    });
+    return '<div class="row2">'
+      + '<div class="grp"><label class="cap" for="fneg">Negara</label><select id="fneg">' + negOpts.join("") + "</select></div>"
+      + grup("status", "Status", [["aktif","Aktif"],["buka","Sedang dibuka"],["nanti","Belum dibuka"],["tutup","Sudah tutup"],["semua","Semua"]])
+      + "</div>"
+      + '<div class="row2 sep">'
+      + grup("jenjang", "Jenjang", [["semua","Semua"],["S1","S1"],["S2","S2"],["S3","S3"]])
+      + grup("dana", "Tipe pendanaan", [["semua","Semua"],["penuh","Penuh"],["parsial","Parsial"]])
+      + "</div>"
+      + '<div class="row2 sep">'
+      + grup("sumber", "Penyelenggara", [["semua","Semua"],["pemerintah","Pemerintah"],["kampus","Kampus"],["yayasan","Yayasan"]])
+      + grup("pasti", "Keandalan tanggal", [["semua","Semua"],["ya","Dikonfirmasi"],["tidak","Perkiraan"]])
+      + "</div>"
+      + '<div class="foot"><button class="reset" data-act="reset">' + ic("restart_alt") + "Atur ulang</button>"
+      + '<button class="btn dark" data-act="tutup-pop">Lihat ' + tersaring().length + " hasil</button></div>";
+  }
   function grup(g, label, opsi){
-    var h = '<div class="fgrp"><b>' + esc(label) + "</b>";
-    opsi.forEach(function(o){ h += chip(g, o[0], o[1]); });
+    var h = '<div class="grp"><span class="cap">' + esc(label) + '</span><div class="chips">';
+    opsi.forEach(function(o){
+      var aktif = FILTER[g]() === o[0], n = hitung(g, o[0]);
+      h += '<button class="chip" aria-pressed="' + aktif + '" data-filter="' + g + '" data-val="' + esc(o[0]) + '"'
+        + (n === 0 && !aktif ? " disabled" : "") + ">" + esc(o[1]) + '<span class="n">' + n + "</span></button>";
+    });
+    return h + "</div></div>";
+  }
+
+  function hasilHtml(list){
+    var ya = 0, tidak = 0;
+    list.forEach(function(it){ if (it.pasti) ya++; else tidak++; });
+    return "<span>Menampilkan <b>" + list.length + "</b> dari <b>" + state.items.length + "</b> beasiswa</span>"
+      + '<span class="pisah">' + ya + " tanggal dikonfirmasi resmi, " + tidak + " masih perkiraan</span>"
+      + (adaFilter() ? '<button class="btn sm" data-act="reset">Hapus semua filter</button>' : "");
+  }
+  function kosongHtml(){
+    return '<div class="empty"><h3>Tidak ada beasiswa yang cocok</h3><p>'
+      + (cari ? "Coba kata kunci yang lebih pendek, atau hapus filternya." : "Coba longgarkan filternya.")
+      + '</p><button class="btn" data-act="reset">Hapus semua filter</button></div>';
+  }
+
+  /* ---------- kalender 12 bulan ---------- */
+  function calHtml(list){
+    var ws = winY + "-" + pad(winM + 1) + "-01";
+    var ey = winY + Math.floor((winM + 12) / 12), em = (winM + 12) % 12;
+    var we = ey + "-" + pad(em + 1) + "-01";
+    var total = days(ws, we);
+    var bulan = [];
+    for (var i = 0; i < 12; i++){
+      var y = winY + Math.floor((winM + i) / 12), m = (winM + i) % 12;
+      bulan.push({ y:y, m:m, d:new Date(Date.UTC(y, m + 1, 0)).getUTCDate() });
+    }
+    var nowKey = TODAY.slice(0,7);
+    var dalam = list.filter(function(it){ return valid(it.buka) && valid(it.tutup) && it.tutup >= ws && it.buka < we; });
+    var luar = list.length - dalam.length;
+    var b0 = bulan[0], b11 = bulan[11];
+
+    var h = '<div class="legend"><div class="l"><h2>' + BLN[b0.m] + " " + b0.y + " – " + BLN[b11.m] + " " + b11.y + "</h2>"
+      + '<span class="cntb">' + dalam.length + " program</span>"
+      + '<span class="nav"><button data-geser="-3" aria-label="Mundur 3 bulan">' + ic("chevron_left") + "</button>"
+      + '<button class="wide" data-geser="0">Hari ini</button>'
+      + '<button data-geser="3" aria-label="Maju 3 bulan">' + ic("chevron_right") + "</button></span></div>"
+      + '<div class="keys">'
+      + '<span><i style="background:var(--open)"></i>Dibuka</span>'
+      + '<span><i style="background:var(--closing)"></i>Tutup ≤14 hari</span>'
+      + '<span><i style="background:var(--soon)"></i>Belum dibuka</span>'
+      + '<span><i style="background:var(--closed)"></i>Sudah tutup</span>'
+      + '<span><i class="dash"></i>Tanggal perkiraan</span></div></div>';
+
+    if (!dalam.length){
+      h += list.length
+        ? '<div class="empty"><h3>Tidak ada pendaftaran di rentang ini</h3><p>' + luar + " beasiswa yang cocok ada di luar 12 bulan ini. Geser kalendernya, atau lihat tampilan Daftar.</p></div>"
+        : kosongHtml();
+      return h;
+    }
+
+    h += '<div class="tl"><div class="tl-in"><div class="tl-head"><div class="tl-lab"><span class="cap">Program beasiswa</span></div><div class="tl-months">';
+    var grid = "";
+    bulan.forEach(function(b, i){
+      var key = b.y + "-" + pad(b.m + 1), now = key === nowKey ? " now" : "";
+      h += '<div class="' + now + '" style="flex-grow:' + b.d + '">' + BLN[b.m]
+        + ((i === 0 || b.m === 0) ? "<small>" + b.y + "</small>" : "<small>&nbsp;</small>") + "</div>";
+      grid += '<div class="' + now + '" style="flex-grow:' + b.d + '"></div>';
+    });
+    var tOff = days(ws, TODAY), adaHariIni = tOff >= 0 && tOff < total;
+    if (adaHariIni) h += '<span class="today-h" style="left:' + (tOff / total * 100).toFixed(3) + '%">Hari ini</span>';
+    h += "</div></div>";
+
+    h += '<div class="tl-body"><div class="tl-grid">' + grid
+      + (adaHariIni ? '<div class="today" style="left:' + (tOff / total * 100).toFixed(3) + '%"></div>' : "")
+      + "</div>";
+
+    var tampil = calSemua ? dalam : dalam.slice(0, CAL_BATAS);
+    tampil.forEach(function(it){
+      var a = days(ws, it.buka), b = days(ws, it.tutup) + 1;
+      var cutl = a < 0, cutr = b > total;
+      a = Math.max(0, a); b = Math.min(total, b);
+      var l = a / total * 100, w = Math.max((b - a) / total * 100, 0.9);
+      var s = st(it), kira = !it.pasti;
+      var label = "";
+      if (w > 12) label = kira ? "perkiraan" : (s === "soon" ? "buka " + fmtS(it.buka, it.presisi, true) : "tutup " + fmtS(it.tutup, it.presisi, true));
+      var judul = it.nama + " · " + periode(it) + " · " + ST_LABEL[s] + (kira ? " (perkiraan)" : "");
+      h += '<button class="tl-row" data-sel="' + esc(it.id) + '" aria-current="' + (it.id === selId) + '" title="' + esc(judul) + '">'
+        + '<span class="tl-name"><b>' + hl(it.nama) + "</b><span>" + flag(it.negara) + esc(it.negara) + " · " + esc((it.jenjang || []).join("/")) + "</span></span>"
+        + '<span class="tl-track"><span class="barx st-' + s + (kira ? " est" : "") + (cutl ? " cutl" : "") + (cutr ? " cutr" : "")
+        + '" style="left:' + l.toFixed(3) + "%;width:" + w.toFixed(3) + '%">'
+        + (w > 4 ? ic(ST_ICON[s]) : "") + (label ? "<span>" + esc(label) + "</span>" : "")
+        + (w > 6 && !kira ? ic("check") : "") + "</span></span></button>";
+    });
+    h += "</div></div></div>";
+    if (dalam.length > CAL_BATAS)
+      h += '<div class="tl-more"><button class="btn" data-act="cal-semua">'
+        + (calSemua ? "Ringkas lagi ke " + CAL_BATAS + " teratas" : "Tampilkan semua " + dalam.length + " program" + ic("expand_more")) + "</button></div>";
+    if (luar > 0) h += '<div class="tl-note">' + luar + " beasiswa lain yang cocok dengan filter ada di luar rentang 12 bulan ini. Geser kalender dengan tombol panah, atau buka tampilan Daftar.</div>";
+    return h;
+  }
+
+  function detailHtml(it){
+    if (!it) return '<div class="dcard"><div class="empty" style="padding:24px 8px"><h3>Pilih satu beasiswa</h3><p>Klik baris di kalender untuk melihat tenggat dan syaratnya di sini.</p></div></div>';
+    var s = st(it), kira = !it.pasti || it.presisi === "bulan";
+    var h = '<article class="dcard"><div class="dhead"><div class="dtop"><span class="neg">' + flag(it.negara) + esc(it.negara) + "</span>" + rel(it) + "</div>"
+      + '<h2 class="dname">' + esc(it.nama) + "</h2>"
+      + (it.org ? '<div class="dorg">' + esc(it.org) + "</div>" : "")
+      + '<div class="chips">' + tagsHtml(it) + "</div></div>";
+    h += '<div class="cdbox st-' + s + (kira && s !== "closed" ? " est" : "") + '"><div class="cdtop"><span class="cap">Tenggat pendaftaran</span>'
+      + '<span class="s">' + ic(ST_ICON[s]) + ST_LABEL[s] + "</span></div>"
+      + '<div class="cdbig">' + esc(hitungMundur(it, false)) + "</div>"
+      + '<div class="cdper">Periode: ' + esc(periode(it)) + "</div>"
+      + (it.jam ? '<div class="cdper">Jam tutup: ' + esc(it.jam) + "</div>" : "")
+      + (kira ? '<div class="cdnote">Tanggal ini perkiraan dari pola tahun lalu, belum diumumkan resmi. Cek situs penyelenggara.</div>' : "")
+      + "</div>";
+    if (it.syarat && it.syarat.length){
+      h += '<div class="dsec"><h3 class="cap">Syarat ringkas</h3><ul>';
+      it.syarat.forEach(function(x){ h += "<li>" + hl(x) + "</li>"; });
+      h += '</ul><p class="fine">Ringkasan, bukan daftar resmi.</p></div>';
+    }
+    if (it.catatan) h += '<p class="dnote">' + esc(it.catatan) + "</p>";
+    var url = safeUrl(it.link);
+    h += '<div class="dfoot">' + (url ? '<a class="btn dark full" href="' + esc(url) + '" target="_blank" rel="noopener">Buka situs resmi' + ic("open_in_new") + "</a>" : "")
+      + editActs(it) + "</div></article>";
+    return h;
+  }
+
+  /* ---------- daftar ---------- */
+  function daftarHtml(list){
+    var h = '<div class="dl-head"><h2>Daftar beasiswa <span class="cntb">' + list.length + " program</span></h2>"
+      + '<div class="sort"><label class="cap" for="urut">Urutkan</label><select id="urut">'
+      + ["dekat|Tenggat terdekat","jauh|Tenggat terjauh","nama|Nama A sampai Z","negara|Negara A sampai Z"].map(function(o){
+          var p = o.split("|"); return '<option value="' + p[0] + '"' + (urut === p[0] ? " selected" : "") + ">" + p[1] + "</option>";
+        }).join("") + "</select></div></div>";
+    if (!list.length) return h + kosongHtml();
+    h += '<div class="dl-cols cap"><span>Program &amp; negara</span><span>Jenjang</span><span>Pendanaan</span><span>Sumber</span><span>Tenggat</span><span>Hitungan mundur</span><span>Keandalan</span><span></span></div>';
+    list.forEach(function(it){
+      var open = openId === it.id;
+      h += '<div class="dl-item' + (open ? " open" : "") + '"><button class="dl-row" data-buka="' + esc(it.id) + '" aria-expanded="' + open + '">'
+        + '<span class="nm"><b>' + hl(it.nama) + '</b><span class="neg">' + flag(it.negara) + esc(it.negara) + "</span></span>"
+        + '<span class="c-j chips">' + (it.jenjang || []).map(function(j){ return '<span class="tag">' + esc(j) + "</span>"; }).join("") + "</span>"
+        + '<span class="c-d">' + (it.tipe === "penuh" ? '<span class="tag pc">Penuh</span>' : '<span class="tag pl">Parsial</span>') + "</span>"
+        + '<span class="c-s">' + esc(SUMBER[it.sumber] || "") + "</span>"
+        + '<span class="mono"><span class="lbl-m">Tenggat </span>' + esc(fmtS(it.tutup, it.presisi)) + "</span>"
+        + "<span>" + pill(it) + "</span>"
+        + "<span>" + rel(it) + "</span>"
+        + '<span class="chev">' + ic("expand_more") + "</span></button>";
+      if (open){
+        var url = safeUrl(it.link);
+        h += '<div class="dl-x"><div><div class="meta"><span class="cap">Syarat ringkas</span><span class="mono">Periode: ' + esc(periode(it)) + "</span>"
+          + (it.jam ? '<span class="mono">Jam: ' + esc(it.jam) + "</span>" : "") + '<span class="chips">' + tagsHtml(it) + "</span></div>";
+        if (it.syarat && it.syarat.length){
+          h += "<ul>"; it.syarat.forEach(function(x){ h += "<li>" + hl(x) + "</li>"; }); h += "</ul>";
+        }
+        if (it.catatan) h += '<p class="fine">' + esc(it.catatan) + "</p>";
+        h += '</div><div class="side">' + (url ? '<a class="btn dark" href="' + esc(url) + '" target="_blank" rel="noopener">Buka situs resmi' + ic("open_in_new") + "</a>" : "")
+          + editActs(it) + "</div></div>";
+        if (editing && formFor === it.id) h += '<div style="padding:0 20px 16px">' + formHtml(it) + "</div>";
+      }
+      h += "</div>";
+    });
+    return h;
+  }
+
+  /* ---------- peta ---------- */
+  var BINS = [[1,1,"#b6d5f8"],[2,3,"#84b9f3"],[4,6,"#519ced"],[7,10,"#2370cd"],[11,9999,"#0e3d7e"]];
+  var ZONA = [
+    ["Dunia",         [[-45,-130],[68,165]]],
+    ["Eropa",         [[42,-6],[58,30]]],
+    ["Timur Tengah",  [[14,25],[52,75]]],
+    ["Asia Timur",    [[18,98],[46,146]]],
+    ["Asia Tenggara", [[-11,94],[22,128]]],
+    ["Amerika",       [[14,-130],[62,-55]]],
+    ["Oseania",       [[-48,110],[-8,180]]]
+  ];
+  function warnaBin(n){
+    for (var i = 0; i < BINS.length; i++) if (n >= BINS[i][0] && n <= BINS[i][1]) return BINS[i][2];
+    return null;
+  }
+  function statNegara(list){
+    var byIso = {}, lain = {};
+    list.forEach(function(it){
+      var n = NEG[it.negara];
+      if (!n){ lain[it.negara] = (lain[it.negara] || 0) + 1; return; }
+      var k = n[1];
+      if (!byIso[k]) byIso[k] = { iso:k, nama:it.negara, total:0, buka:0, lat:n[2], lon:n[3] };
+      byIso[k].total++;
+      if (statusOf(it) === "buka") byIso[k].buka++;
+    });
+    return { byIso:byIso, lain:lain };
+  }
+  function mhHtml(sn){
+    var nNeg = Object.keys(sn.byIso).length;
+    var h = '<div class="t"><h2>Sebaran negara tujuan</h2><p>' + nNeg + " negara cocok dengan filter. Klik negara di peta untuk menyaring program di bawah.</p></div>"
+      + '<div class="row"><div class="bins"><span class="cap" style="margin-right:2px">Jumlah beasiswa</span>';
+    BINS.forEach(function(b){
+      h += "<span><i style=\"background:" + b[2] + '"></i>' + (b[0] === b[1] ? b[0] : (b[1] > 999 ? b[0] + "+" : b[0] + "–" + b[1])) + "</span>";
+    });
+    h += '</div><div class="zona" aria-label="Zoom ke wilayah">';
+    ZONA.forEach(function(z, i){ h += '<button data-zona="' + i + '">' + z[0] + "</button>"; });
+    return h + "</div></div>";
+  }
+  function mfHtml(sn){
+    var nama = Object.keys(sn.lain);
+    var h = "";
+    if (nama.length){
+      h += '<span class="cap">Tidak terikat satu negara</span>';
+      nama.sort().forEach(function(n){
+        h += '<button class="chip" data-neg="' + esc(n) + '" aria-pressed="' + (mapNegara === n) + '">' + flag(n) + esc(n) + '<span class="n">' + sn.lain[n] + "</span></button>";
+      });
+    }
+    h += '<span style="margin-left:auto">Angka di lingkaran = jumlah beasiswa. Gunakan tombol + dan − untuk zoom.</span>';
+    return h;
+  }
+  function cardsHtml(list){
+    var daftar = mapNegara ? list.filter(function(it){ return it.negara === mapNegara || (NEG[it.negara] && NEG[mapNegara] && NEG[it.negara][1] === NEG[mapNegara][1]); }) : list;
+    var h = '<div class="selbar"><h2>' + (mapNegara ? flag(mapNegara) + esc(mapNegara) : "Semua negara") + "</h2>"
+      + '<span class="cntb">' + daftar.length + " program</span>"
+      + (mapNegara ? '<button class="btn sm" data-neg="">' + ic("close") + "Tampilkan semua negara</button>" : "") + "</div>";
+    if (!daftar.length) return h + '<div class="card">' + kosongHtml() + "</div>";
+    if (editing && formFor && byId(formFor)) h += formHtml(byId(formFor));
+    h += '<div class="cards">';
+    daftar.forEach(function(it){
+      var url = safeUrl(it.link);
+      var syarat = (it.syarat && it.syarat[0]) ? it.syarat.slice(0, 2).join(". ") : (it.catatan || "");
+      h += '<article class="pcard"><div class="dtop"><span class="neg">' + flag(it.negara) + esc(it.negara) + "</span>" + rel(it) + "</div>"
+        + "<h3>" + hl(it.nama) + "</h3>" + (it.org ? '<div class="org">' + esc(it.org) + "</div>" : "")
+        + '<div class="chips">' + tagsHtml(it, true) + "</div>"
+        + "<div>" + pill(it) + "</div>"
+        + (syarat ? "<p>" + hl(syarat.length > 170 ? syarat.slice(0, 167) + "..." : syarat) + "</p>" : "")
+        + editActs(it)
+        + '<div class="bot"><span class="mono">' + esc(periode(it)) + "</span>"
+        + (url ? '<a href="' + esc(url) + '" target="_blank" rel="noopener">Situs resmi' + ic("open_in_new") + "</a>" : "") + "</div></article>";
+    });
     return h + "</div>";
   }
 
-  function chip(grup, nilai, label){
-    var aktif = FILTER[grup]() === nilai;
-    var n = hitung(grup, nilai);
-    return '<button class="chip" aria-pressed="' + aktif + '" data-filter="' + grup + '" data-val="' + esc(nilai) + '"'
-      + (n === 0 && !aktif ? " disabled" : "") + ">" + esc(label) + '<span class="n">' + n + "</span></button>";
+  /* Leaflet + batas negara Natural Earth (world-atlas), dimuat hanya saat tab Peta dibuka. */
+  var M = { map:null, geo:null, labels:null, loading:false, gagal:false };
+  function muatScript(src){
+    return new Promise(function(res, rej){
+      var s = document.createElement("script"); s.src = src; s.onload = res;
+      s.onerror = function(){ rej(new Error(src)); }; document.head.appendChild(s);
+    });
+  }
+  function siapkanPeta(){
+    if (M.map || M.loading || M.gagal) return;
+    M.loading = true;
+    var css = document.createElement("link");
+    css.rel = "stylesheet"; css.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+    document.head.appendChild(css);
+    Promise.all([
+      muatScript("https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"),
+      muatScript("https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"),
+      fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json").then(function(r){ if (!r.ok) throw new Error("peta " + r.status); return r.json(); })
+    ]).then(function(r){
+      var topo = r[2];
+      var fc = rapikanGaris(topojson.feature(topo, topo.objects.countries));
+      var el = $("map"); el.innerHTML = "";
+      var map = L.map(el, { zoomSnap:1, zoomDelta:1, minZoom:1, maxZoom:7, scrollWheelZoom:false,
+        worldCopyJump:false, maxBounds:[[-75,-210],[88,230]], maxBoundsViscosity:0.8 });
+      /* Peta dasar Esri Light Gray: gratis dengan atribusi, tanpa API key. Nama tempat di lapisan terpisah di atas warna negara. */
+      var ESRI = "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/";
+      L.tileLayer(ESRI + "World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}", {
+        maxZoom:16, attribution:"Peta dasar &copy; Esri, HERE, Garmin, &copy; OpenStreetMap contributors"
+      }).addTo(map);
+      map.createPane("label");
+      map.getPane("label").style.zIndex = 450;
+      map.getPane("label").style.pointerEvents = "none";
+      L.tileLayer(ESRI + "World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}", { maxZoom:16, pane:"label" }).addTo(map);
+      M.geo = L.geoJSON(fc, {
+        style: gayaNegara,
+        onEachFeature: function(f, layer){
+          layer.on("mouseover", function(e){
+            var d = M.stat && M.stat.byIso[+f.id];
+            if (!d) return;
+            layer.setStyle({ weight:2, color:"#0E1626" });
+            layer.bindTooltip("<b>" + esc(d.nama) + "</b>: " + d.total + " beasiswa, " + d.buka + " sedang dibuka",
+              { sticky:true, direction:"top", className:"tip", offset:[0,-6] }).openTooltip(e.latlng);
+          });
+          layer.on("mouseout", function(){ layer.unbindTooltip(); M.geo.resetStyle(layer); });
+          layer.on("click", function(){
+            var d = M.stat && M.stat.byIso[+f.id];
+            if (d) pilihNegara(d.nama);
+          });
+        }
+      }).addTo(map);
+      M.labels = L.layerGroup().addTo(map);
+      M.map = map;
+      M.loading = false;
+      map.fitBounds(ZONA[0][1]);
+      perbaruiPeta();
+    }).catch(function(err){
+      M.loading = false; M.gagal = true;
+      $("map").innerHTML = '<div class="mapmsg">Peta gagal dimuat (' + esc(err.message) + "). Daftar program di bawah tetap bisa dipakai.</div>";
+    });
+  }
+  /* Poligon yang melintasi garis 180 derajat (Rusia, Fiji) digambar sebagai pita melintang.
+     Geser bujur negatifnya +360 supaya tetap satu bentuk. */
+  function rapikanGaris(fc){
+    fc.features.forEach(function(f){
+      var g = f.geometry; if (!g) return;
+      var polys = g.type === "Polygon" ? [g.coordinates] : (g.type === "MultiPolygon" ? g.coordinates : []);
+      polys.forEach(function(poly){
+        var lons = poly[0].map(function(c){ return c[0]; });
+        if (Math.max.apply(null, lons) - Math.min.apply(null, lons) <= 180) return;
+        poly.forEach(function(ring){ ring.forEach(function(c){ if (c[0] < 0) c[0] += 360; }); });
+      });
+    });
+    return fc;
+  }
+  function gayaNegara(f){
+    var d = M.stat && M.stat.byIso[+f.id];
+    var on = d && mapNegara && NEG[mapNegara] && NEG[mapNegara][1] === +f.id;
+    if (!d) return { stroke:false, fill:false };
+    return { fillColor: warnaBin(d.total), fillOpacity: 0.85, color: on ? "#0E1626" : "#FFFFFF", weight: on ? 2.5 : 0.8, opacity:1 };
+  }
+  function perbaruiPeta(){
+    if (!M.map) return;
+    M.geo.setStyle(gayaNegara);
+    M.labels.clearLayers();
+    Object.keys(M.stat.byIso).forEach(function(k){
+      var d = M.stat.byIso[k];
+      var on = mapNegara && NEG[mapNegara] && NEG[mapNegara][1] === d.iso;
+      var size = d.total >= 10 ? 26 : 22;
+      var mk = L.marker([d.lat, d.lon], {
+        icon: L.divIcon({ className:"cnt-ic" + (on ? " on" : ""), html:"<span>" + d.total + "</span>", iconSize:[size,size], iconAnchor:[size/2,size/2] }),
+        title: d.nama + ": " + d.total + " beasiswa, " + d.buka + " sedang dibuka", riseOnHover:true, zIndexOffset: on ? 1000 : 0
+      });
+      mk.on("click", function(){ pilihNegara(d.nama); });
+      M.labels.addLayer(mk);
+    });
+  }
+  function pilihNegara(n){
+    mapNegara = (!n || mapNegara === n) ? null : n;
+    render();
   }
 
-  function rowHtml(it, tipe){
-    var s = statusOf(it), dt = days(TODAY, it.tutup), db = days(TODAY, it.buka);
-    var n, unit, pill;
-    if (tipe === "buka" && s === "nanti"){ n = db === null ? "-" : Math.abs(db); unit = "hari sebelum buka"; pill = "Pendaftaran buka"; }
-    else if (s === "buka"){
-      n = dt === null ? "-" : Math.abs(dt);
-      unit = it.presisi === "bulan" ? "hari (perkiraan)" : (dt === 0 ? "tutup hari ini" : "hari lagi");
-      pill = (dt !== null && dt <= 7) ? "Mendesak" : "Dibuka";
+  /* ---------- promo + footer ---------- */
+  function promoHtml(){
+    var p = state.penawaran;
+    if (!p || !p.paket) return "";
+    var h = '<div class="in"><header>' + (p.eyebrow ? '<span class="cap">' + esc(p.eyebrow) + "</span>" : "")
+      + "<h2>" + esc(p.judul) + "</h2>" + (p.sub ? "<p>" + esc(p.sub) + "</p>" : "") + "</header>";
+    h += '<div class="g2">';
+    p.paket.forEach(function(k){
+      var url = safeUrl(k.link || p.link);
+      h += '<article class="pk' + (k.unggulan ? " best" : "") + '"><div><div class="tg">' + (k.tag ? "<span>" + esc(k.tag) + "</span>" : "<i></i>")
+        + (k.unggulan ? '<span class="g">' + esc(k.label_unggulan || "Paling diminati") + "</span>" : "") + "</div>"
+        + "<h3>" + esc(k.nama) + '</h3><div class="hrg"><b>' + esc(k.harga) + "</b><span>" + esc(k.per || "") + "</span></div><ul>";
+      (k.fitur || []).forEach(function(f){ h += "<li>" + ic("check") + "<span>" + esc(f) + "</span></li>"; });
+      h += "</ul></div>" + (url ? '<a class="btn full ' + (k.unggulan ? "dark" : "line") + '" href="' + esc(url) + '" target="_blank" rel="noopener">Daftar sekarang' + ic("open_in_new") + "</a>" : "") + "</article>";
+    });
+    h += "</div>";
+    if (p.produk && p.produk.length){
+      h += '<div class="g2">';
+      p.produk.forEach(function(k){
+        var url = safeUrl(k.link);
+        h += '<article class="pr"><div><h3>' + ic(k.ikon || "auto_fix_high") + esc(k.nama) + "</h3><p>" + esc(k.teks) + "</p></div>"
+          + (url ? '<a class="btn" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(k.tombol || "Lihat") + ic("open_in_new") + "</a>" : "") + "</article>";
+      });
+      h += "</div>";
     }
-    else if (s === "nanti"){ n = db === null ? "-" : Math.abs(db); unit = "hari sebelum buka"; pill = "Belum buka"; }
-    else { n = dt === null ? "-" : Math.abs(dt); unit = "hari lalu"; pill = "Tutup"; }
-
-    var tags = '<span class="tag negara">' + esc(it.negara) + "</span>";
-    (it.jenjang || []).forEach(function(j){ tags += '<span class="tag">' + esc(j) + "</span>"; });
-    if (it.tipe === "penuh") tags += '<span class="tag penuh">Beasiswa penuh</span>';
-    else if (it.tipe === "parsial") tags += '<span class="tag parsial">Parsial</span>';
-    if (!it.pasti) tags += '<span class="tag est">Perkiraan</span>';
-
-    var h = '<article class="row ' + kelasRow(it) + " " + regionCls(it) + '"><div class="stripe"></div><div class="body">'
-      + '<div class="ttl"><h3>' + hl(it.nama) + '</h3><span class="org">' + hl(it.org) + "</span></div>"
-      + '<div class="tags">' + tags + "</div>"
-      + '<div class="dates"><span>Buka <b>' + esc(fmt(it.buka, it.presisi)) + "</b></span>"
-      + "<span>Tutup <b>" + esc(fmt(it.tutup, it.presisi)) + "</b>" + (it.jam ? " " + esc(it.jam) : "") + "</span></div>";
-
-    if (it.syarat && it.syarat.length){
-      h += '<div class="syarat"><h4>Syarat utama</h4><ul>';
-      it.syarat.forEach(function(x){ h += "<li>" + esc(x) + "</li>"; });
-      h += "</ul><p>Ringkasan, bukan daftar resmi. Cek situs penyelenggara.</p></div>";
-    }
-    if (it.catatan) h += '<p class="note">' + esc(it.catatan) + "</p>";
-    var url = safeUrl(it.link);
-    if (url) h += '<a class="lnk" href="' + esc(url) + '" target="_blank" rel="noopener">Situs resmi</a>';
-    if (editing){
-      h += '<div class="rowacts"><button class="btn sm" data-act="edit" data-id="' + esc(it.id) + '">Ubah</button>'
-        + '<button class="btn sm dgr" data-act="del" data-id="' + esc(it.id) + '">Hapus</button></div>';
-    }
-    return h + '</div><div class="cd"><div class="cd-n">' + esc(n) + '</div><div class="cd-u">' + esc(unit) + "</div>"
-      + '<span class="pill">' + esc(pill) + "</span></div></article>";
+    var ig = state.kontak && state.kontak.ig;
+    h += '<div class="pfoot">' + (safeUrl(p.link) ? '<a class="btn gold" href="' + esc(p.link) + '" target="_blank" rel="noopener">Lihat semua produk' + ic("arrow_forward") + "</a>" : "<span></span>")
+      + (ig ? '<a class="ig" href="https://instagram.com/' + esc(ig) + '" target="_blank" rel="noopener">' + ic("alternate_email") + "@" + esc(ig) + "</a>" : "") + "</div>";
+    return h + "</div>";
+  }
+  function footHtml(){
+    var k = state.kontak || {}, wa = String(k.wa || "").replace(/[^0-9]/g, "");
+    var pesan = (state.penawaran && state.penawaran.wa_pesan) ? "?text=" + encodeURIComponent(state.penawaran.wa_pesan) : "";
+    var h = '<div class="wrap">' + (k.catatan ? "<p><b>" + esc(k.nama) + ".</b> " + esc(k.catatan) + "</p>" : "")
+      + '<div class="k">' + (k.ig ? '<span>Instagram <a href="https://instagram.com/' + esc(k.ig) + '" target="_blank" rel="noopener">@' + esc(k.ig) + "</a></span>" : "")
+      + (wa ? '<span>WhatsApp <a href="https://wa.me/' + esc(wa) + esc(pesan) + '" target="_blank" rel="noopener">+' + esc(wa) + "</a></span>" : "") + "</div>"
+      + "<p>Tanggal dan syarat bertanda <b>Perkiraan</b> belum diumumkan resmi untuk siklus ini dan disusun dari pola sebelumnya. "
+      + "Syarat di halaman ini adalah ringkasan, bukan salinan resmi. Selalu buka situs penyelenggara sebelum mengandalkan apa pun di sini. "
+      + "Halaman ini bukan afiliasi resmi dari penyelenggara beasiswa mana pun.</p></div>";
+    return h;
   }
 
+  /* ---------- formulir edit ---------- */
   function formHtml(it){
-    var v = it || { id:"", nama:"", org:"", negara:"", region:"lain", tipe:"penuh", jenjang:["S2"], buka:"", tutup:"",
+    var v = it || { id:"", nama:"", org:"", negara:"", region:"lain", tipe:"penuh", sumber:"pemerintah", jenjang:["S2"], buka:"", tutup:"",
                     presisi:"hari", pasti:true, jam:"", link:"", syarat:[], catatan:"" };
     function opt(val, label, cur){ return '<option value="' + esc(val) + '"' + (cur === val ? " selected" : "") + ">" + esc(label) + "</option>"; }
     var jch = "";
     JENJANG.forEach(function(j){
-      jch += '<label style="display:inline-flex;gap:5px;align-items:center;font-size:13px;margin-right:12px">'
+      jch += '<label style="display:inline-flex;gap:5px;align-items:center;font-size:13px;margin-right:14px">'
         + '<input type="checkbox" style="width:auto" id="f-j-' + j + '"' + ((v.jenjang||[]).indexOf(j) > -1 ? " checked" : "") + "> " + j + "</label>";
     });
-    return '<div class="form"><h3>' + (it ? "Ubah " + esc(it.nama) : "Beasiswa baru") + '</h3><div class="fgrid">'
+    return '<div class="form" id="theform"><h3>' + (it ? "Ubah " + esc(it.nama) : "Beasiswa baru") + '</h3><div class="fgrid">'
       + '<div class="fld wide"><label for="f-nama">Nama beasiswa</label><input id="f-nama" value="' + esc(v.nama) + '"></div>'
       + '<div class="fld"><label for="f-org">Penyelenggara</label><input id="f-org" value="' + esc(v.org) + '"></div>'
-      + '<div class="fld"><label for="f-negara">Negara tujuan</label><input id="f-negara" value="' + esc(v.negara) + '"></div>'
-      + '<div class="fld"><label for="f-region">Warna wilayah</label><select id="f-region">'
-        + REGIONS.map(function(r){ return opt(r[0], r[1], v.region || "lain"); }).join("")
-        + opt("lain", "Lainnya", v.region || "lain") + "</select></div>"
+      + '<div class="fld"><label for="f-negara">Negara tujuan (contoh: Jerman)</label><input id="f-negara" value="' + esc(v.negara) + '"></div>'
+      + '<div class="fld"><label for="f-region">Wilayah</label><select id="f-region">'
+        + REGIONS.map(function(r){ return opt(r[0], r[1], v.region || "lain"); }).join("") + opt("lain", "Lainnya", v.region || "lain") + "</select></div>"
+      + '<div class="fld"><label for="f-sumber">Penyelenggara jenis</label><select id="f-sumber">'
+        + opt("pemerintah","Pemerintah",v.sumber) + opt("kampus","Kampus",v.sumber) + opt("yayasan","Yayasan / swasta",v.sumber) + "</select></div>"
       + '<div class="fld"><label for="f-tipe">Jenis pendanaan</label><select id="f-tipe">'
         + opt("penuh", "Beasiswa penuh", v.tipe || "penuh") + opt("parsial", "Parsial", v.tipe || "penuh") + "</select></div>"
-      + '<div class="fld wide"><label>Jenjang</label><div>' + jch + "</div></div>"
+      + '<div class="fld"><label>Jenjang</label><div>' + jch + "</div></div>"
       + '<div class="fld"><label for="f-buka">Tanggal buka</label><input id="f-buka" type="date" value="' + esc(v.buka) + '"></div>'
       + '<div class="fld"><label for="f-tutup">Tanggal tutup</label><input id="f-tutup" type="date" value="' + esc(v.tutup) + '"></div>'
       + '<div class="fld"><label for="f-presisi">Presisi tanggal</label><select id="f-presisi">'
@@ -1075,51 +1145,49 @@ mark{background:color-mix(in srgb,var(--brand-2) 55%,transparent);color:inherit;
         + esc((v.syarat || []).join("\n")) + "</textarea></div>"
       + '<div class="fld wide"><label for="f-catatan">Catatan</label><textarea id="f-catatan">' + esc(v.catatan) + "</textarea></div>"
       + "</div>"
-      + '<p class="hint">Pilih Perkiraan kalau tanggalnya belum diumumkan resmi. Baris itu diberi label Perkiraan supaya pembaca tahu harus mengecek sendiri.</p>'
-      + '<div class="formacts"><button class="btn pri" data-act="save" data-id="' + esc(v.id) + '">Simpan ke daftar</button>'
+      + '<p class="hint">Pilih Perkiraan kalau tanggalnya belum diumumkan resmi. Barisnya diberi label Perkiraan supaya pembaca tahu harus mengecek sendiri.</p>'
+      + '<div class="formacts"><button class="btn dark" data-act="save" data-id="' + esc(v.id) + '">Simpan ke daftar</button>'
       + '<button class="btn" data-act="cancel">Batal</button></div></div>';
   }
-
   function kontakHtml(){
     var k = state.kontak;
-    return '<div class="form"><h3>Kontak</h3><div class="fgrid">'
+    return '<div class="form" id="theform"><h3>Kontak</h3><div class="fgrid">'
       + '<div class="fld"><label for="k-nama">Nama</label><input id="k-nama" value="' + esc(k.nama) + '"></div>'
       + '<div class="fld"><label for="k-ig">Instagram (tanpa @)</label><input id="k-ig" value="' + esc(k.ig) + '"></div>'
       + '<div class="fld"><label for="k-wa">WhatsApp (kode negara, tanpa +)</label><input id="k-wa" value="' + esc(k.wa) + '" placeholder="628xxxxxxxxxx"></div>'
       + '<div class="fld wide"><label for="k-catatan">Deskripsi singkat</label><textarea id="k-catatan">' + esc(k.catatan) + "</textarea></div>"
-      + '</div><div class="formacts"><button class="btn pri" data-act="save-kontak">Simpan</button>'
+      + '</div><div class="formacts"><button class="btn dark" data-act="save-kontak">Simpan</button>'
       + '<button class="btn" data-act="cancel">Batal</button></div></div>';
   }
-
   function slug(s){
     return String(s).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,40) || "beasiswa-" + Date.now();
   }
   function readForm(id){
     var jen = [];
-    JENJANG.forEach(function(j){ var c = document.getElementById("f-j-" + j); if (c && c.checked) jen.push(j); });
-    var nama = (document.getElementById("f-nama").value || "").trim();
+    JENJANG.forEach(function(j){ var c = $("f-j-" + j); if (c && c.checked) jen.push(j); });
+    var nama = ($("f-nama").value || "").trim();
     if (!nama){ toast = { kind:"bad", text:"Nama beasiswa tidak boleh kosong." }; return null; }
-    var link = (document.getElementById("f-link").value || "").trim();
+    var link = ($("f-link").value || "").trim();
     if (link && !/^https:\/\//i.test(link)){ toast = { kind:"bad", text:"Link harus diawali https://" }; return null; }
-    var syarat = (document.getElementById("f-syarat").value || "").split("\n")
-      .map(function(x){ return x.trim(); }).filter(Boolean);
-    return {
-      id: id || slug(nama), nama: nama,
-      org: (document.getElementById("f-org").value || "").trim(),
-      negara: (document.getElementById("f-negara").value || "").trim(),
-      region: document.getElementById("f-region").value,
-      tipe: document.getElementById("f-tipe").value,
-      jenjang: jen,
-      buka: document.getElementById("f-buka").value || "",
-      tutup: document.getElementById("f-tutup").value || "",
-      presisi: document.getElementById("f-presisi").value,
-      pasti: document.getElementById("f-pasti").value === "ya",
-      jam: (document.getElementById("f-jam").value || "").trim(),
-      link: link, syarat: syarat,
-      catatan: (document.getElementById("f-catatan").value || "").trim()
-    };
+    var lama = id ? byId(id) : null;
+    var out = lama ? JSON.parse(JSON.stringify(lama)) : {};
+    out.id = id || slug(nama); out.nama = nama;
+    out.org = ($("f-org").value || "").trim();
+    out.negara = ($("f-negara").value || "").trim();
+    out.region = $("f-region").value;
+    out.sumber = $("f-sumber").value;
+    out.tipe = $("f-tipe").value;
+    out.jenjang = jen;
+    out.buka = $("f-buka").value || "";
+    out.tutup = $("f-tutup").value || "";
+    out.presisi = $("f-presisi").value;
+    out.pasti = $("f-pasti").value === "ya";
+    out.jam = ($("f-jam").value || "").trim();
+    out.link = link;
+    out.syarat = ($("f-syarat").value || "").split("\n").map(function(x){ return x.trim(); }).filter(Boolean);
+    out.catatan = ($("f-catatan").value || "").trim();
+    return out;
   }
-
   function salinJson(){
     state.updated = todayISO();
     showJson = true;
@@ -1129,81 +1197,156 @@ mark{background:color-mix(in srgb,var(--brand-2) 55%,transparent);color:inherit;
         ? { kind:"good", text:"data.json tersalin. Buka repo GitHub, klik data.json, klik ikon pensil, pilih semua isinya, tempel, lalu Commit changes." }
         : { kind:"", text:"Tidak bisa menyalin otomatis. Pilih semua teks di kotak di bawah, salin manual, lalu tempel ke data.json di GitHub." };
       render();
-      var ta = document.getElementById("jsonout");
+      var ta = $("jsonout");
       if (ta && !ok){ ta.focus(); ta.select(); }
     };
     if (navigator.clipboard && navigator.clipboard.writeText){
       navigator.clipboard.writeText(txt).then(function(){ done(true); }, function(){ done(false); });
     } else done(false);
   }
-
   function unduhJson(){
     state.updated = todayISO();
     var blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
     var a = document.createElement("a");
-    a.href = URL.createObjectURL(blob);
-    a.download = "data.json";
+    a.href = URL.createObjectURL(blob); a.download = "data.json";
     document.body.appendChild(a); a.click(); document.body.removeChild(a);
     setTimeout(function(){ URL.revokeObjectURL(a.href); }, 2000);
     toast = { kind:"good", text:"data.json terunduh. Unggah file ini menggantikan data.json di repo GitHub-mu." };
     render();
   }
 
-  app.addEventListener("click", function(e){
-    var cell = e.target.closest("[data-date]");
-    if (cell){ selected = cell.dataset.date; render(); return; }
+  /* ---------- render ---------- */
+  function render(){
+    if (!state) return;
+    var list = tersaring();
 
-    var neg = e.target.closest("[data-neg]");
-    if (neg){
-      if (abaikanKlik){ abaikanKlik = false; return; }   // baru selesai menggeser peta
-      var v = neg.getAttribute("data-neg");
-      mapNegara = (!v || mapNegara === v) ? null : v;
-      render(); return;
+    $("upd").textContent = "Diperbarui " + fmtS(state.updated, "hari");
+    if (state.kontak && state.kontak.nama) $("oleh").textContent = "oleh " + state.kontak.nama;
+    $("hero").innerHTML = heroHtml();
+    $("eband").innerHTML = ebandHtml() + toastHtml();
+
+    var nf = jumlahFilter();
+    $("fcnt").hidden = nf === 0; $("fcnt").textContent = nf;
+    $("rst").hidden = !adaFilter();
+    $("qclr").hidden = !cari;
+    if (!$("pop").hidden) $("pop").innerHTML = popHtml();
+    $("hasil").innerHTML = hasilHtml(list);
+
+    var f = "";
+    if (editing && formFor === "__new__") f = formHtml(null);
+    else if (editing && formFor === "__kontak__") f = kontakHtml();
+    else if (editing && formFor && view === "kalender" && byId(formFor)) f = formHtml(byId(formFor));
+    $("forms").innerHTML = f;
+
+    var tabs = document.querySelectorAll(".tab");
+    for (var i = 0; i < tabs.length; i++) tabs[i].setAttribute("aria-selected", tabs[i].dataset.view === view);
+    $("v-kalender").hidden = view !== "kalender";
+    $("v-daftar").hidden = view !== "daftar";
+    $("v-peta").hidden = view !== "peta";
+
+    if (view === "kalender"){
+      if (!selId || !list.some(function(x){ return x.id === selId; })) selId = list.length ? list[0].id : null;
+      $("cal").innerHTML = calHtml(list);
+      $("detail").innerHTML = detailHtml(selId ? byId(selId) : null);
+    } else if (view === "daftar"){
+      $("tbl").innerHTML = daftarHtml(list);
+    } else {
+      var sn = statNegara(list);
+      M.stat = sn;
+      if (mapNegara && !list.some(function(x){ return x.negara === mapNegara; })) mapNegara = null;
+      $("mh").innerHTML = mhHtml(sn);
+      $("mf").innerHTML = mfHtml(sn);
+      $("pcards").innerHTML = cardsHtml(list);
+      siapkanPeta();
+      if (M.map){ M.map.invalidateSize(); perbaruiPeta(); }
     }
 
-    var b = e.target.closest("button");
+    var pr = promoHtml();
+    $("promo").hidden = !pr;
+    if ($("promo").dataset.done !== "1" && pr){ $("promo").innerHTML = pr; $("promo").dataset.done = "1"; }
+    $("foot").innerHTML = footHtml();
+  }
+
+  function resetSemua(){
+    cari = ""; $("q").value = "";
+    filterStatus = "aktif"; filterJenjang = "semua"; filterDana = "semua";
+    filterSumber = "semua"; filterPasti = "semua"; filterNegara = "semua"; mapNegara = null;
+  }
+  function lebarSempit(){ return window.matchMedia("(max-width:1023px)").matches; }
+
+  /* ---------- interaksi ---------- */
+  document.addEventListener("click", function(e){
+    var t = e.target;
+
+    var pop = $("pop");
+    if (!pop.hidden && !t.closest(".fwrap")){ pop.hidden = true; $("fbtn").setAttribute("aria-expanded", "false"); }
+
+    var row = t.closest("[data-sel]");
+    if (row){
+      selId = row.dataset.sel; render();
+      if (lebarSempit()) $("detail").scrollIntoView({ behavior:"smooth", block:"start" });
+      return;
+    }
+    var lihat = t.closest("[data-lihat]");
+    if (lihat){
+      var it0 = byId(lihat.dataset.lihat);
+      if (it0){
+        resetSemua(); view = "kalender"; selId = it0.id;
+        winY = parseInt(TODAY.slice(0,4),10); winM = parseInt(TODAY.slice(5,7),10) - 1;
+        render(); $("detail").scrollIntoView({ behavior:"smooth", block:"start" });
+      }
+      return;
+    }
+    var bk = t.closest("[data-buka]");
+    if (bk){ openId = openId === bk.dataset.buka ? null : bk.dataset.buka; render(); return; }
+    var ng = t.closest("[data-neg]");
+    if (ng){ pilihNegara(ng.getAttribute("data-neg")); return; }
+
+    var b = t.closest("button");
     if (!b) return;
 
-    if (b.dataset.zona){ keZona(b.dataset.zona); render(); return; }
-    if (b.dataset.zoom){ zoomKe(b.dataset.zoom === "in" ? 0.6 : 1 / 0.6); render(); return; }
-
+    if (b.id === "fbtn"){
+      var buka = pop.hidden;
+      pop.hidden = !buka; b.setAttribute("aria-expanded", String(buka));
+      if (buka) pop.innerHTML = popHtml();
+      return;
+    }
+    if (b.id === "qclr"){ cari = ""; $("q").value = ""; $("q").focus(); render(); return; }
     if (b.dataset.view){ view = b.dataset.view; toast = null; showJson = false; render(); return; }
-    if (b.dataset.nav !== undefined){
-      var d = parseInt(b.dataset.nav, 10);
-      if (d === 0){ var t = new Date(); curY = t.getFullYear(); curM = t.getMonth(); }
-      else { curM += d; if (curM < 0){ curM = 11; curY--; } if (curM > 11){ curM = 0; curY++; } }
-      render(); return;
-    }
-    if (b.dataset.jump){
-      curY = parseInt(b.dataset.jump.slice(0,4), 10);
-      curM = parseInt(b.dataset.jump.slice(5,7), 10) - 1;
-      render(); return;
-    }
     if (b.dataset.filter){
       if (b.disabled) return;
-      setFilter(b.dataset.filter, b.dataset.val);
+      setFilter(b.dataset.filter, b.dataset.val); render(); return;
+    }
+    if (b.dataset.geser !== undefined){
+      var d = parseInt(b.dataset.geser, 10);
+      if (d === 0){ winY = parseInt(TODAY.slice(0,4),10); winM = parseInt(TODAY.slice(5,7),10) - 1; }
+      else { var tot = winY * 12 + winM + d; winY = Math.floor(tot / 12); winM = tot % 12; }
       render(); return;
+    }
+    if (b.dataset.zona !== undefined){
+      if (M.map) M.map.flyToBounds(ZONA[+b.dataset.zona][1], { duration:0.6 });
+      return;
     }
 
     var act = b.dataset.act;
     if (!act) return;
+    if (act === "tutup-pop"){ pop.hidden = true; $("fbtn").setAttribute("aria-expanded", "false"); return; }
     toast = null;
 
-    if (act === "reset"){
-      cari = ""; filterStatus = "aktif"; filterJenjang = "semua"; filterDana = "semua";
-      filterSumber = "semua"; filterPasti = "semua"; filterNegara = "semua"; mapNegara = null;
-      render();
-    }
-    else if (act === "hapus-cari"){ cari = ""; fokusCari = true; caret = 0; render(); }
+    if (act === "reset"){ resetSemua(); render(); }
+    else if (act === "cal-semua"){ calSemua = !calSemua; render(); }
     else if (act === "toggle-edit"){ editing = !editing; formFor = null; showJson = false; render(); }
-    else if (act === "add"){ formFor = "__new__"; render(); }
-    else if (act === "edit"){ formFor = b.dataset.id; render(); }
+    else if (act === "add"){ formFor = "__new__"; render(); $("theform").scrollIntoView({ behavior:"smooth" }); }
+    else if (act === "edit"){
+      formFor = b.dataset.id; render();
+      var fm = $("theform"); if (fm) fm.scrollIntoView({ behavior:"smooth", block:"start" });
+    }
     else if (act === "kontak"){ formFor = "__kontak__"; render(); }
     else if (act === "cancel"){ formFor = null; render(); }
     else if (act === "salin"){ salinJson(); }
     else if (act === "unduh"){ unduhJson(); }
     else if (act === "del"){
-      var it = state.items.filter(function(x){ return x.id === b.dataset.id; })[0];
+      var it = byId(b.dataset.id);
       if (!it) return;
       if (b.dataset.sure === "1"){
         state.items = state.items.filter(function(x){ return x.id !== b.dataset.id; });
@@ -1216,18 +1359,18 @@ mark{background:color-mix(in srgb,var(--brand-2) 55%,transparent);color:inherit;
       var data = readForm(b.dataset.id);
       if (!data){ render(); return; }
       var idx = -1;
-      state.items.forEach(function(x,i){ if (x.id === b.dataset.id) idx = i; });
+      state.items.forEach(function(x, i){ if (x.id === b.dataset.id) idx = i; });
       if (idx > -1) state.items[idx] = data; else state.items.push(data);
-      dirty = true; formFor = null;
+      dirty = true; formFor = null; selId = data.id;
       toast = { kind:"", text:"Tersimpan sementara di browser ini. Klik Salin data.json lalu tempel ke GitHub supaya permanen." };
       render();
     }
     else if (act === "save-kontak"){
       state.kontak = {
-        nama: (document.getElementById("k-nama").value || "").trim() || "Kalender Beasiswa",
-        ig: (document.getElementById("k-ig").value || "").trim().replace(/^@/,""),
-        wa: (document.getElementById("k-wa").value || "").replace(/[^0-9]/g,""),
-        catatan: (document.getElementById("k-catatan").value || "").trim()
+        nama: ($("k-nama").value || "").trim() || "Kalender Beasiswa",
+        ig: ($("k-ig").value || "").trim().replace(/^@/,""),
+        wa: ($("k-wa").value || "").replace(/[^0-9]/g,""),
+        catatan: ($("k-catatan").value || "").trim()
       };
       dirty = true; formFor = null;
       toast = { kind:"", text:"Kontak tersimpan sementara. Klik Salin data.json lalu tempel ke GitHub." };
@@ -1235,55 +1378,17 @@ mark{background:color-mix(in srgb,var(--brand-2) 55%,transparent);color:inherit;
     }
   });
 
-  /* ---------- geser peta ---------- */
-  var geser = null, abaikanKlik = false;
-  function pasangViewBox(svg){
-    svg.setAttribute("viewBox", vbox.x.toFixed(1) + " " + vbox.y.toFixed(1) + " " + vbox.w.toFixed(1) + " " + vh().toFixed(1));
-  }
-  app.addEventListener("pointerdown", function(e){
-    var svg = e.target.closest(".mapwrap.bisageser svg");
-    if (!svg) return;
-    var lebar = svg.getBoundingClientRect().width;
-    if (!lebar) return;
-    geser = { x:e.clientX, y:e.clientY, vx:vbox.x, vy:vbox.y, skala:vbox.w / lebar, svg:svg, wrap:svg.parentNode, pindah:false };
-    svg.parentNode.classList.add("geser");
-    try { svg.setPointerCapture(e.pointerId); } catch(err){}
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape" && !$("pop").hidden){ $("pop").hidden = true; $("fbtn").setAttribute("aria-expanded","false"); $("fbtn").focus(); }
   });
-  app.addEventListener("pointermove", function(e){
-    if (!geser) return;
-    var dx = (e.clientX - geser.x) * geser.skala, dy = (e.clientY - geser.y) * geser.skala;
-    if (!geser.pindah && Math.abs(dx) + Math.abs(dy) > 0.6) geser.pindah = true;
-    vbox.x = geser.vx - dx; vbox.y = geser.vy - dy;
-    rapikan();
-    pasangViewBox(geser.svg);
-  });
-  function selesaiGeser(){
-    if (!geser) return;
-    geser.wrap.classList.remove("geser");
-    if (geser.pindah){
-      /* telan HANYA klik yang menyusul pointerup ini, lalu lepas lagi.
-         Tanpa setTimeout, flag-nya nyangkut dan menelan klik negara berikutnya. */
-      abaikanKlik = true;
-      setTimeout(function(){ abaikanKlik = false; }, 0);
-      zonaAktif = "";
-      var bar = geser.wrap.parentNode.querySelectorAll("[data-zona]");
-      for (var i = 0; i < bar.length; i++) bar[i].setAttribute("aria-pressed", "false");
-    }
-    geser = null;
-  }
-  app.addEventListener("pointerup", selesaiGeser);
-  app.addEventListener("pointercancel", selesaiGeser);
 
-  var tundaCari = null;
-  app.addEventListener("input", function(e){
-    if (e.target.id !== "q") return;
-    cari = e.target.value;
-    caret = e.target.selectionStart;
-    fokusCari = true;
-    clearTimeout(tundaCari);
-    tundaCari = setTimeout(render, 160);
+  var tunda = null;
+  $("q").addEventListener("input", function(e){
+    cari = e.target.value.trim();
+    clearTimeout(tunda);
+    tunda = setTimeout(render, 160);
   });
-  app.addEventListener("change", function(e){
+  document.addEventListener("change", function(e){
     if (e.target.id === "urut"){ urut = e.target.value; render(); }
     else if (e.target.id === "fneg"){ filterNegara = e.target.value; render(); }
   });
@@ -1296,24 +1401,18 @@ mark{background:color-mix(in srgb,var(--brand-2) 55%,transparent);color:inherit;
     render();
   });
 
-  function gagal(pesan){
-    app.innerHTML = '<div class="boot">' + esc(pesan) + "</div>";
-  }
-
-  fetch("data.json", { cache: "no-store" })
+  fetch("data.json", { cache:"no-store" })
     .then(function(r){ if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function(d){
       if (!d || !Array.isArray(d.items)) throw new Error("bentuk data salah");
       state = d;
       if (!state.kontak) state.kontak = { nama:"Kalender Beasiswa", ig:"", wa:"", catatan:"" };
-      selected = defaultSelection();
-      curY = parseInt(selected.slice(0,4), 10);
-      curM = parseInt(selected.slice(5,7), 10) - 1;
+      winY = parseInt(TODAY.slice(0,4),10); winM = parseInt(TODAY.slice(5,7),10) - 1;
       render();
     })
     .catch(function(err){
-      gagal("Gagal memuat data.json (" + err.message + "). Kalau kamu membuka file ini langsung dari komputer, "
-        + "jalankan lewat server lokal atau buka versi yang sudah di GitHub Pages.");
+      $("hero").innerHTML = '<div class="boot">Gagal memuat data.json (' + esc(err.message) + "). Kalau kamu membuka file ini langsung dari komputer, "
+        + "jalankan lewat server lokal atau buka versi yang sudah di GitHub Pages.</div>";
     });
 })();
 </script>

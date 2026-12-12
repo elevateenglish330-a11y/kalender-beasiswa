@@ -7,63 +7,58 @@
     "catatan": "Bimbingan Bahasa Inggris dan IELTS bareng tutor lulusan kampus top 10 UK, penerima beasiswa penuh, dengan IELTS 7.5 sampai 8.0."
   },
   "promo": {
-    "aktif": true,
+    "aktif": false,
     "judul": "Promo Paket Private 1-on-1",
     "teks": "Rp 999.000 turun jadi Rp 799.000",
     "mulai": "2026-10-01",
     "sampai": "2026-10-07"
   },
   "penawaran": {
-    "judul": "Mau daftar beasiswa S1 sampai S3 tapi harus ngejar IELTS 6.5+ dalam waktu dekat?",
-    "sub": "Lihat tanggalnya di kalender atas, lalu hitung mundur sendiri. Kalau skormu belum cukup, ini yang kami kerjakan bareng kamu.",
-    "poin": [
-      "Tutor lulusan kampus top 10 UK, penerima beasiswa penuh, IELTS 7.5 sampai 8.0",
-      "Empat skill lengkap: Listening, Reading, Writing, Speaking",
-      "Gratis materi lengkap IELTS dan Grammar",
-      "Bonus diskusi aplikasi beasiswa dan jalur kampus S1 sampai S3",
-      "Group class maksimal 5 orang, 60 menit per sesi"
-    ],
-    "demo": "Gratis demo class 30 menit, kuota terbatas",
+    "eyebrow": "Persiapan IELTS · Elevate English",
+    "judul": "Mau daftar beasiswa S1 sampai S3 tapi IELTS-mu belum 6.5+?",
+    "sub": "Lihat deadline-nya di kalender atas, lalu siapkan IELTS-mu bareng Elevate English.",
+    "link": "https://lynk.id/elevateenglish",
     "paket": [
       {
-        "nama": "Group Class",
-        "warna": "teal",
-        "harga": "Rp 499.000",
-        "coret": "",
-        "per": "per bulan, 5x pertemuan",
+        "nama": "IELTS Basic",
+        "tag": "Untuk mulai dari dasar",
+        "harga": "Rp 400.000",
+        "per": "/ bulan",
         "fitur": [
-          "IELTS all skills",
-          "Maksimal 5 orang per kelas",
-          "Gratis materi IELTS + Grammar",
-          "1x IELTS prediction test + mock up speaking dan writing"
-        ]
+          "8x pertemuan",
+          "1,5 jam per pertemuan"
+        ],
+        "unggulan": false,
+        "link": "https://lynk.id/elevateenglish"
       },
       {
-        "nama": "Private 1-on-1",
-        "warna": "lime",
-        "harga": "Rp 999.000",
-        "coret": "Rp 1.299.000",
-        "per": "per bulan, 5x pertemuan",
+        "nama": "IELTS Advanced",
+        "tag": "Untuk kejar band 6.5+",
+        "harga": "Rp 500.000",
+        "per": "/ bulan",
+        "fitur": [
+          "8x pertemuan",
+          "1,5 jam per pertemuan"
+        ],
         "unggulan": true,
-        "fitur": [
-          "IELTS all skills",
-          "Kelas privat, materi mengikuti kelemahanmu",
-          "Gratis materi IELTS + Grammar",
-          "2x IELTS prediction test + mock up speaking dan writing"
-        ]
+        "label_unggulan": "Paling diminati",
+        "link": "https://lynk.id/elevateenglish"
+      }
+    ],
+    "produk": [
+      {
+        "nama": "engIELTS",
+        "ikon": "auto_fix_high",
+        "teks": "Latihan Writing & Speaking, dikoreksi otomatis. Belajar mandiri kapan aja.",
+        "tombol": "Coba di https://engielts.online",
+        "link": "https://engielts.online"
       },
       {
-        "nama": "Sprint",
-        "warna": "ungu",
-        "harga": "Rp 1.199.000",
-        "coret": "Rp 1.500.000",
-        "per": "2 minggu, 3x per minggu, 90 menit",
-        "fitur": [
-          "Bisa request skill tertentu saja",
-          "Kelas privat 1-on-1",
-          "Gratis materi IELTS + Grammar",
-          "2x IELTS prediction test + mock up speaking dan writing"
-        ]
+        "nama": "Library IELTS di Notion",
+        "ikon": "library_books",
+        "teks": "Semua materi IELTS dalam satu library Notion: rencana belajar, materi per skill, latihan, dan tracker progres.",
+        "tombol": "Lihat di lynk.id",
+        "link": "https://lynk.id/elevateenglish"
       }
     ],
     "wa_pesan": "Halo Elevate English, aku lihat Kalender Beasiswa. Aku mau tanya soal kelas IELTS."

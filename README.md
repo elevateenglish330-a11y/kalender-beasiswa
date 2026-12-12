@@ -48,72 +48,28 @@ Kalau clipboard gagal, tombol **Unduh** memberi file `data.json` yang bisa kamu 
 
 ## Tiga tampilan
 
-- **Kalender**: grid bulanan, klik tanggal untuk melihat syaratnya.
-- **Daftar**: urut dari tenggat terdekat, dengan filter status, jenjang, dan jenis pendanaan.
-- **Peta**: lingkaran proporsional di koordinat asli tiap negara. Besar lingkaran menunjukkan jumlah beasiswa, warna menunjukkan wilayah, abu berarti tidak ada yang sedang dibuka. Klik lingkaran atau kartu negara untuk menyaring.
+- **Kalender**: garis waktu 12 bulan mulai bulan ini. Satu baris satu beasiswa, batangnya = periode pendaftaran. Warna batang = status (hijau dibuka, merah tutup dalam 14 hari, oranye belum dibuka, abu sudah tutup). Batang bergaris putus-putus = tanggal perkiraan. Klik baris untuk melihat syarat di panel kanan. Panah geser 3 bulan.
+- **Daftar**: tabel urut tenggat terdekat. Klik baris untuk membuka syarat.
+- **Peta**: peta dunia asli (Leaflet, peta dasar Esri Light Gray, gratis tanpa API key). Negara diwarnai biru muda sampai tua sesuai jumlah beasiswa, angka di lingkaran = jumlah. Klik negara untuk menyaring kartu di bawah peta.
 
-Kalau kamu menambah beasiswa dengan negara yang belum pernah ada, lingkarannya tidak muncul dan namanya tampil di keterangan peta sebagai "Belum ada di peta". Untuk menambahnya, buka `index.html`, cari `var KOORD = {`, lalu sisipkan satu baris berisi nama negara persis seperti yang kamu tulis di data, diikuti lintang dan bujurnya:
+Semua tampilan memakai satu tombol **Filter** yang sama (negara, status, jenjang, pendanaan, penyelenggara, keandalan tanggal).
+
+## Menambah negara baru ke peta
+
+Kalau kamu menambah beasiswa dengan negara yang belum pernah ada, beasiswanya tetap tampil di Kalender dan Daftar, tapi di Peta masuk ke baris "Tidak terikat satu negara". Untuk memberinya titik di peta, buka `index.html`, cari `var NEG = {`, lalu tambahkan satu baris: nama negara persis seperti di data, kode bendera 2 huruf, kode angka ISO 3166, lintang, bujur.
 
 ```js
-"Vietnam":[16.0,107.8],
+"Vietnam":["vn",704,16.0,107.8],
 ```
 
-Lintang dulu, bujur kemudian. Selatan dan barat bernilai negatif.
+Kode angka ISO bisa dicari di https://en.wikipedia.org/wiki/ISO_3166-1_numeric
 
-## Cari dan saring
+## Mengubah bagian promo (paket IELTS, engIELTS, produk Notion)
 
-Bilah di atas hasil berlaku untuk ketiga tampilan sekaligus. Menyaring di Daftar juga menyaring Kalender dan Peta.
+Isinya ada di `data.json`, bagian `"penawaran"`. Bagian ini tidak ada di formulir edit, jadi ubah langsung di GitHub (klik `data.json`, ikon pensil). Hati-hati dengan tanda kutip dan koma.
 
-- **Kotak cari** menelusuri nama, penyelenggara, negara, jenjang, catatan, dan seluruh teks syarat. Beberapa kata dicari sebagai gabungan, jadi `korea s2` hanya menampilkan yang mengandung keduanya.
-- **Urutkan**: tenggat terdekat, tenggat terjauh, nama A-Z, negara A-Z.
-- **Empat kelompok filter**: status, jenjang, pendanaan, penyelenggara, plus dropdown negara.
-- **Angka di tiap chip** dihitung ulang mengikuti filter lain yang sedang aktif, jadi kamu selalu tahu berapa hasilnya sebelum mengklik. Chip yang hasilnya nol otomatis dimatikan supaya tidak ada klik buntu.
+- `paket`: kartu harga. Ganti `harga`, `fitur`, atau `unggulan: true` untuk kartu yang diberi pita emas.
+- `produk`: kartu kecil (engIELTS dan produk Notion). Ganti `nama`, `teks`, `tombol`, `link`.
+- `link`: tujuan tombol "Lihat semua produk" (lynk.id).
 
-Field `sumber` di data.json mengisi filter Penyelenggara, isinya `pemerintah`, `kampus`, atau `yayasan`.
-
-## Soal label Perkiraan
-
-Setiap beasiswa punya penanda `pasti`:
-
-- `"pasti": true` berarti tanggalnya sudah diumumkan resmi oleh penyelenggara.
-- `"pasti": false` memunculkan label **Perkiraan** di halaman.
-
-Isi `false` untuk apa pun yang belum diumumkan. Kredibilitas halaman ini bergantung pada pembaca bisa membedakan mana yang pasti dan mana yang tebakan. Satu orang yang kelewatan deadline karena percaya tanggal karangan akan merusak reputasimu lebih lama daripada manfaat sepuluh orang yang terbantu.
-
-Field `presisi` mengatur tampilan tanggal: `"hari"` menampilkan tanggal penuh, `"bulan"` hanya menampilkan bulan dan tahun.
-
-## Yang masih perlu kamu kerjakan
-
-- **Isi nomor WhatsApp.** Buka mode edit, klik **Kontak**. Selama kosong, halaman ini tidak punya jalur menghubungi siapa pun.
-- **Verifikasi Gates Cambridge dan Clarendon.** Dua entri itu ditandai BELUM DIVERIFIKASI di catatannya. Tanggalnya mengikuti deadline kursus per departemen, bukan satu tanggal tunggal.
-- **Jangan tambahkan angka IPK atau batas usia ke LPDP** sampai buku panduan 2027 terbit.
-
-## Domain sendiri (opsional, nanti)
-
-Domain `.my.id` sekitar Rp 50 sampai 100 ribu per tahun di registrar lokal. Setelah beli:
-
-1. Di DNS registrar, buat 4 record A ke `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`.
-2. Di repo, Settings, Pages, isi Custom domain, lalu centang Enforce HTTPS.
-
-Hosting tetap gratis. Yang kamu bayar hanya nama domainnya.
-
-## Catatan jujur soal SEO
-
-Kalender sepuluh baris tidak akan mengalahkan Kobi atau Schoters di hasil pencarian. Mereka punya ratusan artikel yang sudah bertahun-tahun terindeks. Nilai nyata memindahkan ini ke domain sendiri ada di tiga hal: link yang kamu miliki sendiri, pratinjau yang rapi saat dibagikan di WhatsApp, dan fondasi kalau suatu saat kamu benar-benar menulis artikel per beasiswa. Peringkat pencarian datang dari tulisan, bukan dari tabel tanggal.
-
-## Tautan langsung
-
-Tambahkan di belakang alamat situs:
-
-| Akhiran | Hasil |
-|---|---|
-| `#kalender` | buka langsung di tampilan kalender |
-| `#daftar` | buka langsung di tampilan daftar |
-| `#peta` | buka langsung di tampilan peta |
-| `#edit` | munculkan panel edit (hanya untukmu) |
-
-Berguna saat membagikan di grup: kirim `#peta` kalau ingin orang melihat sebaran negara, `#daftar` kalau ingin mereka langsung melihat tenggat terdekat.
-
-## Sumber data peta
-
-Batas daratan berasal dari Natural Earth 110m (domain publik), didekode dari TopoJSON dan diproyeksikan equirectangular langsung ke dalam `index.html`. Tidak ada peta pihak ketiga, tidak ada tile server, tidak ada pustaka eksternal. Peta tetap tampil walau jaringan lambat.
+Setelah commit, buka situsnya dan pastikan halaman masih tampil. Kalau kosong, berarti ada koma atau kutip yang salah: buka lagi file-nya dan perbaiki.
