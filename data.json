@@ -4,7 +4,8 @@
     "nama": "Elevate English",
     "ig": "elevate.english.id",
     "wa": "62895640233033",
-    "catatan": "Bimbingan Bahasa Inggris dan IELTS bareng tutor lulusan kampus top 10 UK, penerima beasiswa penuh, dengan IELTS 7.5 sampai 8.0."
+    "catatan": "Bimbingan Bahasa Inggris dan IELTS bareng tutor lulusan kampus top 10 UK, penerima beasiswa penuh, dengan IELTS 7.5 sampai 8.0.",
+    "threads": "elevate.english.id"
   },
   "promo": {
     "aktif": false,
@@ -32,7 +33,7 @@
           "Prediction test IELTS + mock Speaking dan Writing",
           "Feedback tertulis untuk setiap Writing",
           "Rekaman setiap pertemuan",
-          "Gratis akses Library IELTS di Notion",
+          "Gratis akses IELTS 3-Month Study Library (Notion)",
           "Bonus diskusi aplikasi beasiswa dan jalur kampus S1 sampai S3"
         ],
         "unggulan": false,
@@ -52,7 +53,7 @@
           "Prediction test IELTS + mock Speaking dan Writing",
           "Feedback tertulis untuk setiap Writing",
           "Rekaman setiap pertemuan",
-          "Gratis akses Library IELTS di Notion",
+          "Gratis akses IELTS 3-Month Study Library (Notion)",
           "Bonus diskusi aplikasi beasiswa dan jalur kampus S1 sampai S3"
         ],
         "unggulan": true,
@@ -65,20 +66,29 @@
       {
         "nama": "engIELTS",
         "ikon": "auto_fix_high",
-        "teks": "Latihan Writing & Speaking, dikoreksi otomatis. Belajar mandiri kapan aja.",
+        "label": "Gratis",
+        "teks": "Cek mandiri Writing dan Speaking IELTS-mu secara detail: skor per kriteria, koreksi kalimat, dan contoh jawaban yang lebih baik.",
         "tombol": "Coba di https://engielts.online",
-        "link": "https://engielts.online"
+        "link": "https://engielts.online",
+        "gambar": "https://cdn.lynkid.my.id/products/16-11-2026/1794808438563_8985891.webp"
       },
       {
-        "nama": "Library IELTS di Notion",
+        "nama": "IELTS 3-Month Study Library",
         "ikon": "library_books",
-        "teks": "Semua materi IELTS dalam satu library Notion: rencana belajar, materi per skill, latihan, dan tracker progres.",
+        "label": "Rp 79.000",
+        "teks": "Template Notion untuk belajar IELTS 3 bulan, pilih jalur Basic atau Advanced: rencana belajar, materi per skill, latihan, dan tracker progres.",
         "tombol": "Lihat di lynk.id",
-        "link": "https://lynk.id/elevateenglish"
+        "link": "https://lynk.id/elevateenglish/zvmdr8mmv3m5",
+        "gambar": "https://cdn.lynkid.my.id/products/16-11-2026/1794768107400_3731158.webp"
       }
     ],
     "wa_pesan": "Halo Elevate English, aku lihat Kalender Beasiswa. Aku mau tanya soal kelas IELTS.",
-    "tutor": "Tutor lulusan kampus top 10 UK, penerima beasiswa penuh, IELTS 7.5 sampai 8.0"
+    "tutor": "Tutor lulusan kampus top 10 UK, penerima beasiswa penuh, IELTS 7.5 sampai 8.0",
+    "alumni": [
+      "LPDP",
+      "Garuda",
+      "Chevening"
+    ]
   },
   "items": [
     {
